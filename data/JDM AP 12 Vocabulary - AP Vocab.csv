@@ -1,0 +1,181 @@
+Week,Word,Synonym/s,Antonym/s
+1,Accrue,"To increase, accumulate, gain",To lose
+1,Feckless,"Useless, unproductive","Useful, productive"
+1,Misanthrope,Hating mankind,philanthropic
+1,Raiment,Clothing garments,"Exposed, to be w/out clothing"
+1,Bucolic,"Rustic, countryside or its people",Urban
+2,Allay,To relieve,To burden
+2,Cacophonous,Having a harsh sound,Melodious
+2,Moribund,"Dying, about to die","About to be born, expecting"
+2,Temporize,To postpone a decision,Precipitate a decision
+2,Colloquial,"Conversational, informal",Formal language
+3,Aphasia,Unable to comprehend language,"understand, comprehend"
+3,Cynosure,"Serving as a guide, focus, center",Hindrance
+3,Vulpine,"Resembling a fox, sly, cunning","Clumsy, conspicuous"
+3,Interloper,"Invader, spy","Friend, companion"
+3,Capitulate,"To surrender, give up, acquiesce","To fight, dominate, oppose"
+4,Assiduous,"Diligent, active, constant","Negligent, lazy, casual"
+4,Desiccate,"Arid, dull","Lively, effervescent"
+4,Perspicacious,"Aware, keen, discerning",Incompetent
+4,Vituperate,"Rebuke, berate","Commend, extol"
+4,Contingency,"Uncertainty, possibility","Certainty, assurance"
+5,Captious,"Fault finding, entrapping","Agreeable, supportive, tolerant"
+5,Emanate,"Arise, issue forth","Terminate, absorb"
+5,Lassitude,"A state of weakness, tired, worn out","Energetic, vibrant"
+5,Nepotism,Favoritism shown towards relatives,"Fair, objective"
+5,Diaphanous,"Translucent, filmy, vague, insubstantial",Opaque
+6,Complacent,"Self-satisfied, pleased","Worried, concerned"
+6,Complaisant,Showing a desire or willingness to please,Uncaring
+6,Propinquity,"Proximity, nearness","Distance, far away"
+6,Exculpatory,Clear from fault or guilt,"Damn, condemn"
+6,Ductile,Easily molded or shaped,"Inflexible, unyielding"
+7,Concomitant,"Companion, mate",Enemy
+7,Importune,"Plead, urge, question",Ignore
+7,Pretentious,"Showy, inflated, overblown","Modest, unaffected"
+7,Unadulterated,"Pure, virginal",Contaminated
+7,Equanimity,"Composure, sangfroid","Fluster, anxiety"
+8,Contravene,"Violate, breach",Protect
+8,Tutelage,"Guardianship, protection, instruction",Ignorance
+8,Licentious,"Lustful, carnal, salacious","Chaste, moral"
+8,Immanent,Inherent,Developing
+8,Imminent,"Impending, approaching","Dormant, distant, far away"
+9,Dictum,"Formal pronouncement, declaration",Informal lecture
+9,Abeyance,"hiatus, suspension","Continuance, revival"
+9,Obeisance,"Attitude of deference, honor, loyalty",Insubordination
+9,Incorporeal,Intangible,Tangible
+9,Exhume,"To remove from a grave, expose, reveal","Bury, cover"
+10,Discrete,"separate, distinct, unique","connected, common"
+10,Discreet,"modest, prudent, judicious",careless
+10,Sonority,pleasant sounding,"discordant, strident, harsh"
+10,Jurisprudence,"decision making, judgments, law","Anarchy, without law or judgment"
+10,Redolent,"aromatic, fragrant, sweet smelling,","pungent, stinky, smelly, acrid"
+11,Educe,"to draw out, evoke, elicit, derive","cover up, hide, mask"
+11,Preempt,"to arrogate, seize, take, usurp, occupy","release, give, support"
+11,Subterfuge,"trick, ruse, ploy, deception","genuine, direct, honest"
+11,Miscegenation,mixed race marriage,marriage within the same race
+11,Unwonted,"unusual, unique, special, atypical","common, customary, regular"
+12,Redundancy,"Repetitious, prolix, verbose, pleonastic, long-winded, verbosity","Direct, succinct, brief"
+12,Abjure,To denounce under oath,"To endorse, or support, to concur"
+12,Tenacious,"Committed, unyielding, mulishness, obstinacy, doggedness, pertinacity","Compliant, yielding, tractable, docile"
+12,Nefarious,"Markedly evil, wicked","Kind, caring, helpful, gentle"
+12,Phlegmatic,"Slow, lethargic, listless, stolid, unresponsive, impassive","Energetic, lively, emotional, responsive"
+13,Exigency,"Emergency, compelling, dire, imperative, urgent, pressing, demanding, onerous, formidable","Trivial, inconsequential, minor, trifling, marginal, negligible"
+13,Adjudicate,"To judge, determine, arbitrate, referee, umpire","Bystander, undecided, neutral, ambivalent"
+13,Undulant,"Wave-like, serpentine, sway","Straight, direct, rigid"
+13,Peripatetic,"Nomadic, wandering, roving, walking","Planted, unmoving, stationary, rooted"
+13,Emolument,"Payment, compensation, fee, remuneration, stipend, wage, salary",debt
+14,Refulgent,"Shining, radiating, effulgent, lambent, lucent, luminous, brilliant","Dull, lackluster, dreary, tedious, boring, muted, faded, insipid, obtuse"
+14,Amnesty,"Pardon, reprieve, forgiveness","Damned, condemned"
+14,Sardonic,"Sarcastic, mocking, scornful, grimly","Sincere, supportive, mild, nice"
+14,Peruse,"To examine carefully, to scrutinize, evaluate","Skim, scan, browse"
+14,Pontificate,"To preach, dogmatic, officious, sound off, grandstand","Liberal ,flexible, laissez-faire, freethinking"
+15,Wizened,Wrinkled,"Plump, full, smooth"
+15,Philanthropy,"Altruistic, benevolent, charitable","Egocentric, unconcerned, selfish, nastiness, wicked, evil"
+15,Abstruse,"Difficult, obscure, perplexing, complex, mysterious","Simple, pedestrian, sophomoric"
+15,Postprandial,After dinner,"Aperitif, appetizer, before dinner"
+15,Extirpation,"Annihilation, éradication, extermination, liquidation, oblitération",protection
+16,Nubile,"Marriageable, eligible","Ineligible, off the market, divorced"
+16,Vacuous,"Mindless, clueless, lacking intelligence","Brilliant, intelligent, insightful"
+16,Asperity,"Severity, brusqueness, curtness","Softness, gentleness, quietness"
+16,Pusillanimous,"Cowardly, timid, spineless","Brave, valiant, brazen, machismo"
+16,Iconoclast,A destroyer of religion,"Zealot, supporter, patron"
+17,Foist,"pass off as genuine, dupe, trick","real, genuine"
+17,Castigate,"to scold harshly, vituperate, admonish","praise, herald"
+17,Calumniate,"slander, lie about someone",tell the truth about someone
+17,Remonstrance,"protest, to block, counter","support, endorse"
+17,Incursion,"to invade, infiltrate",to defend
+18,Exonerate,"forgive, free from guilt",condemn
+18,Complicity,"accomplice, share in responsibility",unconnected
+18,Decimate,"to wipe out completely, destroy",create
+18,Sedulous,"Dedicated, committed, driven","Lazy, uncommitted, unconcerned"
+18,Magniloquent,"great speaker, fluent, articulate","mute, quiet, inarticulate"
+19,Fractious,"grumpy, grouchy, irritable, truculent","calm, even tempered, happy"
+19,Conjugal,relating to marriage,"single, divorced"
+19,Desuetude,"state of disuse, retired, antiquated","used, working, productive, new"
+19,Specious,"false, erroneous, baseless, fallacious, unfounded, phony, spurious","genuine, sincere, accurate, founded, valid, correct"
+19,Miscreant,"a troublemaker, imp, rascal, gremlin","benefactor, helpmate, helper"
+20,Ignominious,"dishonorable, humiliating, shameful","proud, prideful, honorable"
+20,Credulous,"gullible, naïve, trusting, innocent","shrewd, suspecting, critical"
+20,Enervate,"to sap energy, drain, exhaust","enliven, bolster, support"
+20,Diffident,"shy, demur, timid, reticent, unobtrusive, self-effacing","outgoing, extroverted"
+20,Superfluous,"Unnecessary, redundant, excess","Requisite, necessary, singular"
+21,Impecunious,"poor, lacking","rich, plenary, full"
+21,Indignant,"angry, resentful, incensed, annoyed",pleasant
+21,Indigent,"poor, lacking, impecunious","rich, wealthy, posh"
+21,Lugubrious,"Sad, doleful, gloomy, ennui","Excited, energetic"
+21,Plethora,"many, excess, overabundance, surfeit, glut, superfluity","lacking, paucity, poor, without"
+22,Interdict,"veto, prohibition, bar, injunction, embargo, sanction, remonstrance","endorse, support, back, approval"
+22,Schism,"Disunity, division, unharmonious","Unified, united"
+22,Meretricious,"insincere, vulgar, relating to or resembling a prostitute, sleazy","modest, demure, proper, prudish, upright"
+22,Tenet,"credo, belief, theory, ideology, view",disbelief
+22,Predilection,"penchant, partiality, fondness","distaste, dislike, disdain"
+23,Pedantic,"Precisionist, dogmatic, scrupulous, precise","Imprecise, simple, general, inexact"
+23,Efficacious,"effective, working","ineffective, useless"
+23,Opprobrium,"a state of shame, disgraceful, ignominy","shameless, full of grace"
+23,Venal,"corruptible, open to bribery, vacillating","strong, resolute, stalwart"
+23,Venial,"easily excused, pardonable, forgivable","unforgivable, unpardonable"
+24,Misogyny,hatred toward women,love of women
+24,Overt,"obvious, unconcealed, explicit, blatant","covert, clandestine, hidden"
+24,Absolve,forgive,"condemn, damn"
+24,Vociferous,"loud, raucous, strident, volubile, noisy, bellicose","quiet, mute, silent"
+24,Querulous,"argumentative, prone to fighting, truculent","compliant, contented, amiable, cordial"
+25,Obsequious,"willing compliance, servile, fawning","obstinate, assertive"
+25,Puissant,"power, might, strength","weak, cowardly"
+25,Admonitory,"scolding, castigate, vituperate","praise, support, extol, commend, congratulate"
+25,Acuity,"keenness, acumen, insight",dullness
+25,Obsequies,funeral rites/rituals,birth rites/rituals
+26,Perquisite,"bonus, perk, gratuity, freebie","debt, charge"
+26,Surrogate,substitute,original
+26,Anodyne,soothing agent,irritant
+26,Morass,"mess, quagmire, tangle, knot, chaos","sorted, organized, structured"
+26,Superannuated,"very old, retired, state of disuse","young, vibrant, lively, useful"
+27,Poignant,"emotionally painful, wrenching, turbulent, difficult","easy, painless, smooth"
+27,Wreak,"to inflict, induce, cause","withhold, stop, ease"
+27,Apposite,"appropriate, apt, relevant, suitable, pertinent","irrelevant, inappropriate"
+27,Chary,"wary, skiddish, suspicious, mindful","trusting, lacking discretion"
+27,Munificent,"generous, liberal, magnanimous, bountiful","tight-fisted, cheap, miserly"
+28,Prodigal,"wasteful, wayward, wild","frugal, obedient, modest"
+28,Cognoscenti,a person of marked intelligence,"a dullard, an idiot, stupid, obtuse, dense, thick"
+28,Benignant,"kind-hearted, nice, considerate","rude, inconsiderate, boorish"
+28,Demur,"object, protest, balk, reluctant, showing doubt","agree, inclined, eager"
+28,Demure,"shy, modest, decorous, reserved, diffident","bold, outgoing, brash"
+29,Erudite,"Scholarly, informed, intelligent","Dull, uninformed, simple"
+29,Plenary,"ample, many, full, complete","empty, devoid, few"
+29,Cognition,"to know, recognize, understand","clueless, lacking understanding"
+29,Ebullient,"bubbly, effervescent, energetic, sad","depressed, draining, sad"
+29,Tortuous,"twisted, meandering, winding, circuitous, Byzantine, labyrinthine","straight, aligned, direct, focused"
+30,Sacrosanct,"sacred, holy, consecrated, sanctified",secular
+30,Husbandry,"managing a farm or livestock, economical, careful management of resources, economy","wasteful, careless, mismanagement"
+30,Renege,"to take back, break a promise",to keep a promise
+30,Exacerbate,"to irritate, make worse, antagonize","to ease, soften , relieve, sooth"
+30,Voluble,"loud, talkative, strident","quiet, whispering"
+31,Sensuous,"opulent, rich, luxurious, sumptuous","ascetic, uncomfortable, stark"
+31,Calumny,"slander, defamation, denigration, lie, slur, smear","compliment, truth"
+31,Fecund,"Fertile, able to impregnate","Sterile, barren"
+31,Niggling,"Negligible, nugatory, paltry, picayune, petty, piddling, trifling, cavil","Important, consequential, influential, significant"
+31,Ubiquitous,"Surrounding, common, found everywhere","Rare, unique, sparse"
+32,Surfeit,"surplus, plenary",shortage
+32,Explicate,"explain, elucidate, clarify, expound","confound, confuse"
+32,Meliorate,"to improve, amend, modernize, restructure, remodel",break
+32,Paucity,"poor, penniless",rich
+32,Accoutrements,"Raiment, clothing, gear, habiliments","Nude, bare, exposed"
+33,Tangential,touching,"disjointed, unconnected"
+33,Germane,"relevant, useful, connected",irrelevant
+33,Dilatory,"slow, tardy, remiss, slack, negligent","responsible, timely"
+33,Accede,"to agree, assent, consent, comply",reject
+33,Concatenation,"Linked, series of events","disjointed, unconnected"
+34,Truculent,"argumentative, prone to fighting",agreeable
+34,Imbibe,"to drink, to take in, absorb","dehydrated, dry"
+34,Disparage,"to insult, harangue",praise
+34,Adumbrate,"to hint, imply,",
+34,Eclectic,"varied, assortment, catholic","uniform, singular"
+35,Veracity,truth,lie
+35,Incipient,"embryonic, budding, initial, developing, early",late
+35,Egress,"to exit, door, outlet",entrance
+35,Anomaly,"an unusual event, glitch, incongruity, abnormality","normal, usual, common"
+35,Felicitous,"fortunate, lucky, blessed","luckless, unfortunate"
+36,Abrogate,"annul, dismiss, denounce","endorse, support, bind"
+36,Intransigent,"inflexible, stubborn, obdurate","flexible, pliable, accommodate"
+36,Exhortation,"catchphrase, refrain, buzz word",in depth explanation
+36,Ascribe,"to attribute to, credit, attribute","to discredit, plagiarize"
+36,Inure,grow accustomed to unpleasant situations,"unaccustomed, unable to endure"

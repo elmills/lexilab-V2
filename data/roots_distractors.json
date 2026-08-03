@@ -1,0 +1,3942 @@
+[
+    {
+        "word": "Acro (fr. Akros)",
+        "distractors": {
+            "meaning": [
+                "related to the sea or water",
+                "related to the sky or air",
+                "related to sound or hearing",
+                "related to the earth or land",
+                "related to time or duration",
+                "small or microscopic",
+                "self or individual"
+            ],
+            "example_words": [
+                "acoustic",
+                "acrylic",
+                "accurate",
+                "acrimonious",
+                "acclimate",
+                "acreage",
+                "acquisition"
+            ]
+        }
+    },
+    {
+        "word": "Act (fr. Agree)",
+        "distractors": {
+            "meaning": [
+                "A performance on a stage, such as a play or skit.",
+                "A sudden, impulsive deed or behavior.",
+                "The process of coming to a mutual understanding or resolution.",
+                "A formal agreement or treaty between nations.",
+                "The physical execution of a task or duty.",
+                "A section or division within a theatrical production.",
+                "A document outlining the initial proposals for a new policy."
+            ],
+            "example_words": [
+                "Performance",
+                "Contract",
+                "Treaty",
+                "Scene",
+                "Pledge",
+                "Manifesto",
+                "Verdict"
+            ]
+        }
+    },
+    {
+        "word": "Aer",
+        "distractors": {
+            "meaning": [
+                "Earth",
+                "Water",
+                "Fire",
+                "Sound",
+                "Light",
+                "Life",
+                "Heat"
+            ],
+            "example_words": [
+                "Area",
+                "Arise",
+                "Arbor",
+                "Erase",
+                "Error",
+                "Azure",
+                "Argon"
+            ]
+        }
+    },
+    {
+        "word": "Alb (fr. Albus)",
+        "distractors": {
+            "meaning": [
+                "A type of ancient Roman currency.",
+                "A small, migratory bird found in alpine regions.",
+                "A unit of measurement for light intensity.",
+                "A protective covering for a knight's arm.",
+                "A high-pitched musical instrument, similar to an oboe.",
+                "A traditional Scandinavian folk dance.",
+                "A rare gemstone known for its deep blue color."
+            ],
+            "example_words": [
+                "Alchemy",
+                "Algebra",
+                "Albatross",
+                "Almanac",
+                "Altitude",
+                "Algorithm",
+                "Alacrity"
+            ]
+        }
+    },
+    {
+        "word": "Am (fr. Amare)",
+        "distractors": {
+            "meaning": [
+                "To go",
+                "To be",
+                "To hear",
+                "To walk",
+                "To send",
+                "To call",
+                "To see"
+            ],
+            "example_words": [
+                "Amplify",
+                "Ambition",
+                "Ambulance",
+                "Amplitude",
+                "Amnesia",
+                "Ambidextrous",
+                "Amorphous"
+            ]
+        }
+    },
+    {
+        "word": "Ample(fr. Amplus)",
+        "distractors": {
+            "meaning": [
+                "Limited or restricted",
+                "Insufficient or scarce",
+                "Narrow or confined",
+                "Precise or exact",
+                "Fragile or delicate",
+                "Complex or intricate",
+                "Subtle or understated"
+            ],
+            "example_words": [
+                "Ambiguous",
+                "Pliant",
+                "Applicable",
+                "Ancillary",
+                "Complacent",
+                "Simple",
+                "Sparse"
+            ]
+        }
+    },
+    {
+        "word": "Ann (fr. Annus)",
+        "distractors": {
+            "meaning": [
+                "Pertaining to the act of speaking or declaring.",
+                "A small, ring-shaped object or structure.",
+                "Relating to the number one or a single entity.",
+                "To cause something to cease to exist; to destroy completely.",
+                "Pertaining to a deep, resonant sound.",
+                "Concerning the process of attachment or joining.",
+                "A period marking the beginning of a cycle."
+            ],
+            "example_words": [
+                "Announce",
+                "Annihilate",
+                "Annoy",
+                "Annex",
+                "Annotation",
+                "Annular",
+                "Anodyne"
+            ]
+        }
+    },
+    {
+        "word": "Archy",
+        "distractors": {
+            "meaning": [
+                "A type of ancient curved architectural structure.",
+                "The study of ancient artifacts and civilizations.",
+                "A preserved collection of historical documents or records.",
+                "The primary and most significant example of something.",
+                "A person who designs buildings and supervises their construction.",
+                "A specific type of old or outdated language.",
+                "A classification of marine organisms with shell-like structures."
+            ],
+            "example_words": [
+                "Architecture",
+                "Archaeology",
+                "Archaic",
+                "Archive",
+                "Architect",
+                "Archipelago",
+                "Archway"
+            ]
+        }
+    },
+    {
+        "word": "Athl",
+        "distractors": {
+            "meaning": [
+                "pertaining to the human body",
+                "related to an organized event",
+                "requiring great physical effort",
+                "the act of winning a prize",
+                "a strong and healthy physique",
+                "the pursuit of physical excellence",
+                "involving intense mental focus"
+            ],
+            "example_words": [
+                "Atheism",
+                "Anthology",
+                "Pathology",
+                "Marathon",
+                "Gymnasium",
+                "Agility",
+                "Catharsis"
+            ]
+        }
+    },
+    {
+        "word": "Bell",
+        "distractors": {
+            "meaning": [
+                "A sudden, loud burst of sound or laughter.",
+                "A traditional, often wide-brimmed hat.",
+                "A type of wild plant with delicate, trumpet-shaped flowers.",
+                "A small, sweet-tasting, fleshy fruit.",
+                "A deep, hollow depression or cavity in a surface.",
+                "A metallic sound produced by striking a solid object.",
+                "A sudden, often surprising, insight or idea."
+            ],
+            "example_words": [
+                "Belle",
+                "Ball",
+                "Belly",
+                "Bill",
+                "Well",
+                "Dell",
+                "Cell"
+            ]
+        }
+    },
+    {
+        "word": "Bibli, biblio",
+        "distractors": {
+            "meaning": [
+                "Pertaining to life or living organisms",
+                "Relating to the act of writing or recording",
+                "Concerning sight or vision",
+                "Indicating a collection of knowledge",
+                "The study of a particular subject",
+                "Connected with paper or parchment",
+                "Referring to stories or narratives"
+            ],
+            "example_words": [
+                "Bilingual",
+                "Biology",
+                "Biography",
+                "Bicameral",
+                "Biosphere",
+                "Bifurcate",
+                "Biscotti"
+            ]
+        }
+    },
+    {
+        "word": "Bio",
+        "distractors": {
+            "meaning": [
+                "related to the Earth or its geological processes",
+                "pertaining to the study of light or photography",
+                "denoting a chemical substance or process",
+                "referring to the natural environment or habitat",
+                "indicating a mechanical or physical force",
+                "concerning the movement or change of matter",
+                "related to the study of sound or hearing"
+            ],
+            "example_words": [
+                "Geology",
+                "Chemistry",
+                "Optics",
+                "Botany",
+                "Zoology",
+                "Physics",
+                "Meteorology"
+            ]
+        }
+    },
+    {
+        "word": "Cad, cas, cid",
+        "distractors": {
+            "meaning": [
+                "To cut or kill",
+                "To sing or chant",
+                "To hold or seize",
+                "To burn or glow",
+                "To give or grant",
+                "To hide or conceal",
+                "To break or shatter"
+            ],
+            "example_words": [
+                "Concede",
+                "Incision",
+                "Captive",
+                "Recant",
+                "Candle",
+                "Decipher",
+                "Fracture"
+            ]
+        }
+    },
+    {
+        "word": "Cal, cha(fr. Calere)",
+        "distractors": {
+            "meaning": [
+                "Pertaining to the act of writing or inscribing.",
+                "Related to the process of precise measurement.",
+                "Describing a state of extreme cold or freezing.",
+                "Signifying the duration or passage of time.",
+                "Associated with the act of speaking or calling out.",
+                "Indicating a state of being empty or hollow.",
+                "Connected to the concept of light or illumination."
+            ],
+            "example_words": [
+                "Calligraphy",
+                "Calibrate",
+                "Calculate",
+                "Challenge",
+                "Chalice",
+                "Chagrin",
+                "Caliber"
+            ]
+        }
+    },
+    {
+        "word": "Cam, cham",
+        "distractors": {
+            "meaning": [
+                "Relating to the act of covering or concealing.",
+                "A system for recording visual images.",
+                "The process of bringing something to a state of peace or tranquility.",
+                "Pertaining to a smooth, flat surface.",
+                "A type of durable, woven textile.",
+                "To divide into distinct sections or compartments.",
+                "Associated with the act of fighting or competing."
+            ],
+            "example_words": [
+                "Chamber",
+                "Camouflage",
+                "Campaign",
+                "Champion",
+                "Camphor",
+                "Chameleon",
+                "Camera"
+            ]
+        }
+    },
+    {
+        "word": "Cant, chant",
+        "distractors": {
+            "meaning": [
+                "A secret code used by spies.",
+                "A type of ancient, sacred text.",
+                "The rhythmic beating of a drum.",
+                "A quick, sharp, and decisive command.",
+                "A protective barrier or enclosure.",
+                "A spontaneous, joyful outburst of sound.",
+                "The art of elegant and persuasive public speaking."
+            ],
+            "example_words": [
+                "Whisper",
+                "Sermon",
+                "Monologue",
+                "Recitation",
+                "Proclamation",
+                "Ballad",
+                "Anecdote"
+            ]
+        }
+    },
+    {
+        "word": "Cap (fr. Caput)",
+        "distractors": {
+            "meaning": [
+                "A small, usually circular, mark or indentation.",
+                "The main body or central part of something.",
+                "A sudden, sharp increase or decrease.",
+                "A protective outer layer, often for an animal.",
+                "A quick, informal discussion or exchange of ideas.",
+                "A financial instrument representing ownership in a company.",
+                "The act of bringing something to a successful conclusion."
+            ],
+            "example_words": [
+                "Captivate",
+                "Caprice",
+                "Capability",
+                "Capacious",
+                "Captious",
+                "Capsule",
+                "Caption"
+            ]
+        }
+    },
+    {
+        "word": "Cen",
+        "distractors": {
+            "meaning": [
+                "A central point or core.",
+                "Half or partially complete.",
+                "To cause to happen or produce.",
+                "Relating to time or a specific era.",
+                "A collection of one thousand items.",
+                "The quality of being new or original.",
+                "Pertaining to ten units or parts."
+            ],
+            "example_words": [
+                "Centrifuge",
+                "Centralize",
+                "Cremation",
+                "Censor",
+                "Generate",
+                "Cinderella",
+                "Decennial"
+            ]
+        }
+    },
+    {
+        "word": "Clam",
+        "distractors": {
+            "meaning": [
+                "A type of large, predatory fish known for its vibrant scales.",
+                "A loud, boisterous person who enjoys being the center of attention.",
+                "A sudden, unpleasant, and disruptive noise or clang.",
+                "A small, brightly colored tropical bird found in coastal regions.",
+                "A sturdy, protective covering for a book or valuable item.",
+                "An ancient, intricate form of knot used in sailing.",
+                "A tool designed for prying open stubborn containers or lids."
+            ],
+            "example_words": [
+                "Oyster",
+                "Mussel",
+                "Scallop",
+                "Conch",
+                "Periwinkle",
+                "Abalone",
+                "Limpet"
+            ]
+        }
+    },
+    {
+        "word": "Clos, clued, clus",
+        "distractors": {
+            "meaning": [
+                "To open, disclose",
+                "To attach, connect",
+                "To illuminate, clarify",
+                "To spread, disperse",
+                "To remember, recall",
+                "To build, construct",
+                "To move, transport"
+            ],
+            "example_words": [
+                "Cluster",
+                "Clutch",
+                "Clamor",
+                "Clown",
+                "Cloud",
+                "Cleave",
+                "Clique"
+            ]
+        }
+    },
+    {
+        "word": "Cor",
+        "distractors": {
+            "meaning": [
+                "A central or innermost part.",
+                "Relating to the body or a collective group.",
+                "The outer layer or bark of a tree.",
+                "A small, rounded particle or cell.",
+                "A musical ensemble or a part of a song.",
+                "Pertaining to a bright, vivid hue.",
+                "A measure of agreement or harmony."
+            ],
+            "example_words": [
+                "Corporeal",
+                "Corrode",
+                "Cortex",
+                "Corroborate",
+                "Corona",
+                "Corpuscle",
+                "Corridor"
+            ]
+        }
+    },
+    {
+        "word": "Corp",
+        "distractors": {
+            "meaning": [
+                "Related to a group or collective entity.",
+                "Describing something that is solid or firm.",
+                "Pertaining to a specific location or place.",
+                "Indicating a short, abrupt sound or action.",
+                "Relating to the act of cutting or severing.",
+                "Suggesting something that is artificial or manufactured.",
+                "An abbreviation for a military rank."
+            ],
+            "example_words": [
+                "Cortex",
+                "Corral",
+                "Corrupt",
+                "Crop",
+                "Coronet",
+                "Corridor",
+                "Cohort"
+            ]
+        }
+    },
+    {
+        "word": "Cred",
+        "distractors": {
+            "meaning": [
+                "A system for tracking financial transactions.",
+                "The ability to perform a physical task with skill.",
+                "A formal agreement or contract.",
+                "The amount of money owed by an individual or entity.",
+                "A measure of physical strength or endurance.",
+                "The act of believing something without proof.",
+                "A sudden, strong feeling of relief or joy."
+            ],
+            "example_words": [
+                "Creed",
+                "Crest",
+                "Crumb",
+                "Crude",
+                "Crept",
+                "Crypt",
+                "Craft"
+            ]
+        }
+    },
+    {
+        "word": "Crit",
+        "distractors": {
+            "meaning": [
+                "A severe and negative judgment or analysis.",
+                "A point of intense danger or decisive importance.",
+                "The main subject or core idea of an argument.",
+                "A sudden, sharp, and high-pitched sound.",
+                "A small, hard fragment, often of rock or metal.",
+                "The act of carefully evaluating and providing feedback.",
+                "A specific set of standards used for judgment."
+            ],
+            "example_words": [
+                "Critique",
+                "Criterion",
+                "Cryptic",
+                "Credit",
+                "Cringe",
+                "Crisis",
+                "Clutch"
+            ]
+        }
+    },
+    {
+        "word": "Cur, curr, curs",
+        "distractors": {
+            "meaning": [
+                "to care for or attend to",
+                "to heal or restore health",
+                "to bend or form into an arc",
+                "to shorten or cut off",
+                "to show bravery or spirit",
+                "to gather or collect",
+                "to make or produce"
+            ],
+            "example_words": [
+                "curious",
+                "curtain",
+                "curb",
+                "curry",
+                "cure",
+                "curt",
+                "curve"
+            ]
+        }
+    },
+    {
+        "word": "Cycl",
+        "distractors": {
+            "meaning": [
+                "related to a type of energy or force",
+                "pertaining to a state of being solitary or unique",
+                "indicating a process of rapid change or transformation",
+                "referring to the study of mental processes",
+                "denoting something that is very small or microscopic",
+                "describing a sudden, forceful impact or blow",
+                "associated with a deep or complex thought"
+            ],
+            "example_words": [
+                "Cynical",
+                "Psychiatry",
+                "Sycamore",
+                "Cystic",
+                "Cymbal",
+                "Syllable",
+                "Silicon"
+            ]
+        }
+    },
+    {
+        "word": "De",
+        "distractors": {
+            "meaning": [
+                "A prefix indicating negation",
+                "A conjunction connecting two verbs in sequence",
+                "A preposition indicating direction or destination",
+                "A particle indicating completed action or change of state",
+                "A suffix forming adverbs of manner",
+                "A particle indicating potential or result of an action",
+                "A question particle at the end of a sentence"
+            ],
+            "example_words": [
+                "\u6162\u6162\u5730\u8dd1 (m\u00e0nm\u00e0n de p\u01ceo)",
+                "\u5403\u5f97\u9971 (ch\u012b de b\u01ceo)",
+                "\u4ed6\u559c\u6b22\u770b\u4e66 (t\u0101 x\u01d0huan k\u00e0n sh\u016b)",
+                "\u5f88\u9ad8\u5174\u8ba4\u8bc6\u4f60 (h\u011bn g\u0101ox\u00ecng r\u00e8nshi n\u01d0)",
+                "\u8d70\u51fa\u53bb (z\u01d2u ch\u016b q\u00f9)",
+                "\u6211\u662f\u5b66\u751f (w\u01d2 sh\u00ec xu\u00e9sheng)",
+                "\u8c22\u8c22\u4f60 (xi\u00e8xie n\u01d0)"
+            ]
+        }
+    },
+    {
+        "word": "Dic, dict",
+        "distractors": {
+            "meaning": [
+                "to write",
+                "to see",
+                "to lead",
+                "to carry",
+                "to build",
+                "to bend",
+                "to hold"
+            ],
+            "example_words": [
+                "addict",
+                "dedicate",
+                "meditate",
+                "eradicate",
+                "replicate",
+                "vindicate",
+                "syndicate"
+            ]
+        }
+    },
+    {
+        "word": "Dox",
+        "distractors": {
+            "meaning": [
+                "To officially certify or approve a document.",
+                "To create a digital replica of an object or person.",
+                "To perform an exhaustive search for forgotten historical records.",
+                "To encrypt data to protect it from unauthorized access.",
+                "To formally introduce a new concept or product to the public.",
+                "To remove private information from a document before public release.",
+                "To engage in a debate or discussion about a controversial topic online."
+            ],
+            "example_words": [
+                "Encrypt",
+                "Redact",
+                "Archive",
+                "Validate",
+                "Anonymize",
+                "Censor",
+                "Digitize"
+            ]
+        }
+    },
+    {
+        "word": "Ego",
+        "distractors": {
+            "meaning": [
+                "The innate, primitive, and instinctual part of the mind.",
+                "The moral component of the personality that incorporates social standards.",
+                "A strong desire for material possessions or wealth.",
+                "The ability to understand and share the feelings of another.",
+                "An intense feeling of anxiety or apprehension.",
+                "The external manifestation of one's personality or character.",
+                "A philosophical concept referring to the absolute self or ultimate reality."
+            ],
+            "example_words": [
+                "Altruism",
+                "Humility",
+                "Empathy",
+                "Conscience",
+                "Id",
+                "Superego",
+                "Selflessness"
+            ]
+        }
+    },
+    {
+        "word": "Endo",
+        "distractors": {
+            "meaning": [
+                "Pertaining to the outer surface or exterior.",
+                "Describing something that is beyond or above.",
+                "Indicating a process of joining or connecting.",
+                "Referring to a state of being separate or apart.",
+                "Signifying a movement across or through.",
+                "Relating to the beginning or initial stage.",
+                "Meaning 'outside' or 'external'."
+            ],
+            "example_words": [
+                "Exoskeleton",
+                "Envelope",
+                "Endorse",
+                "Ending",
+                "Enamel",
+                "Encounter",
+                "Endanger"
+            ]
+        }
+    },
+    {
+        "word": "Equi",
+        "distractors": {
+            "meaning": [
+                "Half",
+                "Opposite",
+                "Unique",
+                "Different",
+                "Together",
+                "Separate",
+                "Part of"
+            ],
+            "example_words": [
+                "Equity",
+                "Equipment",
+                "Aquatic",
+                "Acquire",
+                "Quiver",
+                "Liquid",
+                "Quality"
+            ]
+        }
+    },
+    {
+        "word": "Eu",
+        "distractors": {
+            "meaning": [
+                "A prefix meaning 'good' or 'well'",
+                "The common abbreviation for the European Union",
+                "A personal pronoun meaning 'I' in Portuguese",
+                "An abbreviation for the continent of Europe",
+                "A type of ancient Greek musical scale",
+                "A unit of measurement for light intensity",
+                "A philosophical concept of self-identity"
+            ],
+            "example_words": [
+                "Eulogy",
+                "Euphoria",
+                "Euphemism",
+                "Eukaryote",
+                "Euthanasia",
+                "Euphony",
+                "Eugenics"
+            ]
+        }
+    },
+    {
+        "word": "Exo",
+        "distractors": {
+            "meaning": [
+                "within or internal",
+                "around or surrounding",
+                "across or beyond",
+                "below or under",
+                "above or over",
+                "before or prior to",
+                "together or with"
+            ],
+            "example_words": [
+                "endogenous",
+                "intramural",
+                "periscope",
+                "transatlantic",
+                "circumference",
+                "hypotenuse",
+                "entomology"
+            ]
+        }
+    },
+    {
+        "word": "Fac, fic",
+        "distractors": {
+            "meaning": [
+                "To see or observe",
+                "To speak or say",
+                "To bend or shape",
+                "To hold or contain",
+                "To break or fragment",
+                "To throw or cast",
+                "To shine or light"
+            ],
+            "example_words": [
+                "Facade",
+                "Facial",
+                "Facet",
+                "Pacific",
+                "Fracture",
+                "Suffix",
+                "Felicity"
+            ]
+        }
+    },
+    {
+        "word": "Fid",
+        "distractors": {
+            "meaning": [
+                "A small, swift-moving fish found in freshwater streams.",
+                "A traditional Scottish folk dance performed with intricate footwork.",
+                "A type of ancient Roman coin, typically made of bronze.",
+                "A narrow, winding path or track, often found in dense forests.",
+                "A small, decorative pin or brooch, often worn on clothing.",
+                "A precise measurement unit used in historical cartography.",
+                "A short, sharp cry of alarm or pain."
+            ],
+            "example_words": [
+                "Fief",
+                "Fissure",
+                "Fillet",
+                "Frit",
+                "Flit",
+                "Fad",
+                "Fib"
+            ]
+        }
+    },
+    {
+        "word": "Flect, flex",
+        "distractors": {
+            "meaning": [
+                "To flow or melt",
+                "To break or fracture",
+                "To spread out or flatten",
+                "To hold or grasp",
+                "To strengthen or fortify",
+                "To cut or sever",
+                "To build or construct"
+            ],
+            "example_words": [
+                "Affect",
+                "Defect",
+                "Infect",
+                "Perfect",
+                "Refrain",
+                "Confine",
+                "Complex"
+            ]
+        }
+    },
+    {
+        "word": "Fort",
+        "distractors": {
+            "meaning": [
+                "A large, open area of land, typically used for farming.",
+                "A formal social gathering, often involving dancing.",
+                "A type of fast-moving river current.",
+                "A detailed and comprehensive written report or study.",
+                "A measurement of depth, typically in water.",
+                "A small, furry animal known for burrowing.",
+                "A sudden, strong feeling of fear or anxiety."
+            ],
+            "example_words": [
+                "Effort",
+                "Port",
+                "Sport",
+                "Comfort",
+                "Report",
+                "Fjord",
+                "Forte"
+            ]
+        }
+    },
+    {
+        "word": "Fract",
+        "distractors": {
+            "meaning": [
+                "To pull or drag.",
+                "To make or do.",
+                "To build or construct.",
+                "To write or record.",
+                "To see or observe.",
+                "To hold or keep.",
+                "To bend or curve."
+            ],
+            "example_words": [
+                "Factor",
+                "Tractor",
+                "Traction",
+                "Practise",
+                "Manufacture",
+                "Factoid",
+                "Abstract"
+            ]
+        }
+    },
+    {
+        "word": "Frat",
+        "distractors": {
+            "meaning": [
+                "A type of highly decorative, formal tie.",
+                "A small, enclosed space for storing valuable items.",
+                "A deep, resonant sound, often associated with a growl.",
+                "A sudden, brief period of intense cold.",
+                "A person who is overly boastful or self-important.",
+                "To argue or quarrel over trivial matters.",
+                "A specialized tool used in carpentry for fine detail work."
+            ],
+            "example_words": [
+                "Sorority",
+                "Clique",
+                "Guild",
+                "Lodge",
+                "Syndicate",
+                "Consortium",
+                "Fellowship"
+            ]
+        }
+    },
+    {
+        "word": "Gnos",
+        "distractors": {
+            "meaning": [
+                "To see or observe",
+                "To hear or listen",
+                "To feel or perceive",
+                "To write or record",
+                "To speak or communicate",
+                "To learn or acquire information",
+                "To believe or have faith"
+            ],
+            "example_words": [
+                "Ignite",
+                "Cognition",
+                "Magnanimous",
+                "Agonize",
+                "Regnant",
+                "Signals",
+                "Designate"
+            ]
+        }
+    },
+    {
+        "word": "Grat",
+        "distractors": {
+            "meaning": [
+                "to cause irritation or annoyance",
+                "a large, heavy structure",
+                "to scrape or rub together harshly",
+                "a sense of profound importance",
+                "to gather or accumulate gradually",
+                "a narrow, confining space",
+                "to speak in a harsh, guttural tone"
+            ],
+            "example_words": [
+                "integrated",
+                "greatly",
+                "gratingly",
+                "gravitate",
+                "regretful",
+                "graduate",
+                "agrarian"
+            ]
+        }
+    },
+    {
+        "word": "Gress, grad",
+        "distractors": {
+            "meaning": [
+                "To write, to record",
+                "To hear, to listen",
+                "To break, to shatter",
+                "To send, to throw",
+                "To build, to construct",
+                "To carry, to bear",
+                "To cut, to divide"
+            ],
+            "example_words": [
+                "Aggravate",
+                "Gracious",
+                "Fragrant",
+                "Gratitude",
+                "Grammar",
+                "Graphic",
+                "Engrave"
+            ]
+        }
+    },
+    {
+        "word": "Hetero",
+        "distractors": {
+            "meaning": [
+                "same",
+                "half",
+                "before",
+                "again",
+                "above",
+                "many",
+                "within"
+            ],
+            "example_words": [
+                "Homogeneous",
+                "Hemisphere",
+                "Hyperbole",
+                "Hypothesis",
+                "Monarchy",
+                "Recalibrate",
+                "Polymath"
+            ]
+        }
+    },
+    {
+        "word": "Hostil",
+        "distractors": {
+            "meaning": [
+                "Hospitable and welcoming",
+                "Characterized by generosity and giving",
+                "Easy to manage or control",
+                "Relating to a person who is a guest",
+                "Marked by strong affection and warmth",
+                "Quick to offer comfort or solace",
+                "Pertaining to someone who provides lodging"
+            ],
+            "example_words": [
+                "Hostage",
+                "Hostel",
+                "Hospital",
+                "Hostess",
+                "Humble",
+                "Fertile",
+                "Versatile"
+            ]
+        }
+    },
+    {
+        "word": "Hyper",
+        "distractors": {
+            "meaning": [
+                "Less than normal or insufficient",
+                "Between or among multiple things",
+                "The process of becoming",
+                "Relating to the Earth or ground",
+                "Beneath or below a standard",
+                "In a sequence, following after",
+                "A state of complete stillness"
+            ],
+            "example_words": [
+                "Hypnosis",
+                "Hypotenuse",
+                "Hypothesis",
+                "Hysteria",
+                "Hypocrisy",
+                "Hydrant",
+                "Hygiene"
+            ]
+        }
+    },
+    {
+        "word": "Jeal, zeal",
+        "distractors": {
+            "meaning": [
+                "A strong feeling of disappointment or regret.",
+                "The highest point or culmination of something.",
+                "A state of complete and utter confusion.",
+                "A sudden urge to travel or explore.",
+                "Persistent and diligent effort; industriousness.",
+                "An intense feeling of suspicion or mistrust.",
+                "A state of being overly cautious or hesitant."
+            ],
+            "example_words": [
+                "Jubilant",
+                "Jeopardy",
+                "Jaded",
+                "Jargon",
+                "Joust",
+                "Jocund",
+                "Jejune"
+            ]
+        }
+    },
+    {
+        "word": "Join, junct",
+        "distractors": {
+            "meaning": [
+                "To separate or disconnect",
+                "To analyze in detail",
+                "To build or erect",
+                "To move swiftly",
+                "To understand thoroughly",
+                "To spread out or disperse",
+                "To finish or bring to an end"
+            ],
+            "example_words": [
+                "adjourn",
+                "conjure",
+                "puncture",
+                "project",
+                "adjust",
+                "injure",
+                "judgment"
+            ]
+        }
+    },
+    {
+        "word": "Jur, jus",
+        "distractors": {
+            "meaning": [
+                "to hear, sound",
+                "earth, land",
+                "water, liquid",
+                "light, to shine",
+                "to move, to go",
+                "time, duration",
+                "life, living"
+            ],
+            "example_words": [
+                "journal",
+                "juniper",
+                "jubilant",
+                "juncture",
+                "juggernaut",
+                "juxtapose",
+                "jury-rigged"
+            ]
+        }
+    },
+    {
+        "word": "Juv",
+        "distractors": {
+            "meaning": [
+                "To combine or join",
+                "Relating to the law or justice",
+                "To move swiftly",
+                "Pertaining to light or brightness",
+                "To celebrate or express joy",
+                "Relating to the mind or thought",
+                "To push or propel"
+            ],
+            "example_words": [
+                "Junction",
+                "Juxtaposition",
+                "Judicial",
+                "Jubilant",
+                "Journey",
+                "Javelin",
+                "Jovial"
+            ]
+        }
+    },
+    {
+        "word": "Lat",
+        "distractors": {
+            "meaning": [
+                "A type of specialized medical device.",
+                "An ancient Roman measuring unit for length.",
+                "A condition characterized by chronic fatigue.",
+                "A small, furry nocturnal mammal.",
+                "A sudden, sharp pain in the lower back.",
+                "The process of converting raw materials into finished goods.",
+                "A highly contagious viral infection."
+            ],
+            "example_words": [
+                "Lattices",
+                "Lament",
+                "Lather",
+                "Lariat",
+                "Latent",
+                "Later",
+                "Latest"
+            ]
+        }
+    },
+    {
+        "word": "Lev",
+        "distractors": {
+            "meaning": [
+                "A traditional Middle Eastern garment.",
+                "The highest peak in the Carpathian Mountains.",
+                "A type of ancient Roman tax.",
+                "A unit of land measurement in medieval Europe.",
+                "A fermented dairy product from Eastern Europe.",
+                "The official language of a small Balkan nation.",
+                "A philosophical concept meaning 'the void'."
+            ],
+            "example_words": [
+                "Dinar",
+                "Grosz",
+                "Krona",
+                "Pence",
+                "Guilder",
+                "Leu",
+                "Forint"
+            ]
+        }
+    },
+    {
+        "word": "Lingu",
+        "distractors": {
+            "meaning": [
+                "Pertaining to the art of cooking or cuisine",
+                "Describing something that is very large or extensive",
+                "Referring to the act of binding or tying together",
+                "Indicating a connection to light or illumination",
+                "Associated with the concepts of time or duration",
+                "Concerning the measurement of distances or angles",
+                "Relating to the study of the earth's crust"
+            ],
+            "example_words": [
+                "Magnum",
+                "Cognition",
+                "Ignite",
+                "Magnify",
+                "Regimen",
+                "Fragment",
+                "Integral"
+            ]
+        }
+    },
+    {
+        "word": "Litho",
+        "distractors": {
+            "meaning": [
+                "Relating to light or illumination.",
+                "Describing something fluid or liquid.",
+                "Pertaining to life or living organisms.",
+                "Indicating a small size or minute quantity.",
+                "Associated with language, words, or speech.",
+                "Referring to the process of writing or inscription.",
+                "Concerning sound or hearing."
+            ],
+            "example_words": [
+                "Lighthouse",
+                "Litigation",
+                "Lethargy",
+                "Liturgy",
+                "Luminous",
+                "Latitude",
+                "Literacy"
+            ]
+        }
+    },
+    {
+        "word": "Loc(fr. Locus)",
+        "distractors": {
+            "meaning": [
+                "To speak",
+                "Light",
+                "Time",
+                "Movement",
+                "Sound",
+                "Logic",
+                "To see"
+            ],
+            "example_words": [
+                "Locust",
+                "Lock",
+                "Eloquent",
+                "Lucid",
+                "Logic",
+                "Loquacious",
+                "Locket"
+            ]
+        }
+    },
+    {
+        "word": "Logos",
+        "distractors": {
+            "meaning": [
+                "The appeal to emotion and passion in an argument.",
+                "The perceived credibility or ethical character of the speaker.",
+                "A sudden, profound realization or insight.",
+                "The art of persuasive speaking or writing.",
+                "A deep sense of empathy or shared suffering.",
+                "The study of symbols and their interpretation.",
+                "The emotional connection established between an audience and a message."
+            ],
+            "example_words": [
+                "Ethos",
+                "Pathos",
+                "Syllogism",
+                "Rhetoric",
+                "Paradigm",
+                "Dialectic",
+                "Cognition"
+            ]
+        }
+    },
+    {
+        "word": "Loqu, loc",
+        "distractors": {
+            "meaning": [
+                "to follow or pursue",
+                "to place or locate",
+                "to see or look",
+                "to bend or curve",
+                "to shine or light",
+                "to write or record",
+                "to move or travel"
+            ],
+            "example_words": [
+                "allocate",
+                "locality",
+                "locomotion",
+                "logic",
+                "luminous",
+                "solstice",
+                "obliterate"
+            ]
+        }
+    },
+    {
+        "word": "Luc, lum",
+        "distractors": {
+            "meaning": [
+                "earth, ground",
+                "water",
+                "time",
+                "sound",
+                "life",
+                "to speak, tell",
+                "to break"
+            ],
+            "example_words": [
+                "ludicrous",
+                "lament",
+                "lunar",
+                "lurid",
+                "loquacious",
+                "lugubrious",
+                "lacerate"
+            ]
+        }
+    },
+    {
+        "word": "Lud, lus",
+        "distractors": {
+            "meaning": [
+                "To praise or commend.",
+                "To speak or talk eloquently.",
+                "To shine or give off light.",
+                "To wash or cleanse.",
+                "To be sad or mournful.",
+                "To love or desire intensely.",
+                "To bind or tie together."
+            ],
+            "example_words": [
+                "Luminous",
+                "Laudable",
+                "Luster",
+                "Illustrate",
+                "Loquacious",
+                "Elucidate",
+                "Lugubrious"
+            ]
+        }
+    },
+    {
+        "word": "Luna",
+        "distractors": {
+            "meaning": [
+                "The Roman goddess of dawn",
+                "A type of ancient Roman coin",
+                "A bright, exotic flower native to the Mediterranean",
+                "A specific astrological constellation visible in winter",
+                "The scientific term for the Earth's magnetic field",
+                "A mythical creature that guards the night sky",
+                "A unit of measurement for astronomical distances"
+            ],
+            "example_words": [
+                "Stellar",
+                "Solar",
+                "Galactic",
+                "Terrestrial",
+                "Cosmological",
+                "Celestial",
+                "Orbital"
+            ]
+        }
+    },
+    {
+        "word": "Macro",
+        "distractors": {
+            "meaning": [
+                "A type of small, intricate detail",
+                "Relating to microscopic organisms",
+                "A quick, short-term solution",
+                "Focusing on individual components",
+                "Describing something extremely rare",
+                "A unit of measurement for light",
+                "Pertaining to spiritual or abstract concepts"
+            ],
+            "example_words": [
+                "Microscope",
+                "Magnify",
+                "Manuscript",
+                "Machine",
+                "Maximum",
+                "Manageable",
+                "Monochromatic"
+            ]
+        }
+    },
+    {
+        "word": "Man(fr. Manere)",
+        "distractors": {
+            "meaning": [
+                "To handle or control",
+                "To send or deliver",
+                "To build or construct",
+                "To command or order",
+                "To measure or assess",
+                "To teach or instruct",
+                "To move or transport"
+            ],
+            "example_words": [
+                "Mandate",
+                "Manual",
+                "Manifest",
+                "Manage",
+                "Maneuver",
+                "Manufacture",
+                "Magnanimous"
+            ]
+        }
+    },
+    {
+        "word": "Mand, mandate",
+        "distractors": {
+            "meaning": [
+                "A strong, innate desire or impulse.",
+                "To carefully repair or restore something broken.",
+                "A complex and often visually intricate design.",
+                "The act of systematically gathering and analyzing information.",
+                "To make something less severe, intense, or painful.",
+                "A formal agreement or pact between two or more parties.",
+                "The process of meticulously examining an object or situation."
+            ],
+            "example_words": [
+                "Manual",
+                "Manacle",
+                "Manage",
+                "Manifest",
+                "Manipulate",
+                "Mankind",
+                "Manufacture"
+            ]
+        }
+    },
+    {
+        "word": "Mater",
+        "distractors": {
+            "meaning": [
+                "A primary or main subject of study.",
+                "To manage or control effectively.",
+                "A substance from which something is made.",
+                "A seasoned and respected teacher.",
+                "A numerical unit of length.",
+                "To become fully grown or developed.",
+                "A large body of water, such as a sea."
+            ],
+            "example_words": [
+                "Metric",
+                "Mastery",
+                "Materialize",
+                "Maritime",
+                "Maturity",
+                "Meditation",
+                "Magisterial"
+            ]
+        }
+    },
+    {
+        "word": "Mis",
+        "distractors": {
+            "meaning": [
+                "again",
+                "not",
+                "before",
+                "after",
+                "between",
+                "over",
+                "under"
+            ],
+            "example_words": [
+                "Mission",
+                "Mistletoe",
+                "Miserable",
+                "Mystery",
+                "Misogyny",
+                "Misanthrope",
+                "Miscellany"
+            ]
+        }
+    },
+    {
+        "word": "Mis, miss",
+        "distractors": {
+            "meaning": [
+                "to do again",
+                "before something",
+                "lacking or without",
+                "completely",
+                "between or among",
+                "beyond or above",
+                "beneath or below"
+            ],
+            "example_words": [
+                "mission",
+                "mistake (as in 'to make a mistake')",
+                "mister",
+                "missing",
+                "mist",
+                "mistletoe",
+                "missile"
+            ]
+        }
+    },
+    {
+        "word": "Mon, monit",
+        "distractors": {
+            "meaning": [
+                "to observe or watch closely",
+                "to prove or demonstrate",
+                "to follow or track",
+                "to send or transmit",
+                "to remember or recall",
+                "to form or shape",
+                "to speak or declare"
+            ],
+            "example_words": [
+                "Minim",
+                "Moment",
+                "Mantle",
+                "Mentor",
+                "Manufacture",
+                "Monday",
+                "Mental"
+            ]
+        }
+    },
+    {
+        "word": "Mono",
+        "distractors": {
+            "meaning": [
+                "Indicating a pair or duality.",
+                "Pertaining to sound or auditory perception.",
+                "Referring to a gradual increase.",
+                "Meaning \"many\" or \"multiple\".",
+                "Denoting the absence of color.",
+                "Suggesting incomplete or partial.",
+                "Relating to a group of three."
+            ],
+            "example_words": [
+                "Monsoon",
+                "Monitor",
+                "Montana",
+                "Monument",
+                "Bipartisan",
+                "Triangle",
+                "Polyglot"
+            ]
+        }
+    },
+    {
+        "word": "Morph",
+        "distractors": {
+            "meaning": [
+                "To arrange elements into a specific order.",
+                "To combine two distinct entities into a single, new form.",
+                "To analyze the structural components of something.",
+                "To create an exact duplicate or replica.",
+                "To enhance the visual clarity of an image.",
+                "To break down a complex system into smaller, manageable parts.",
+                "To establish a clear and distinct boundary."
+            ],
+            "example_words": [
+                "Amorphous",
+                "Morpheme",
+                "Morphism",
+                "Morphine",
+                "Metamorphosis",
+                "Morose",
+                "Mortify"
+            ]
+        }
+    },
+    {
+        "word": "Omni",
+        "distractors": {
+            "meaning": [
+                "relating to a single, specific instance",
+                "pertaining to a large, empty space",
+                "indicating something that is partially complete",
+                "suggesting a state of being alone or solitary",
+                "denoting something that is beyond human comprehension",
+                "referring to a small, insignificant part",
+                "describing a state of constant motion or change"
+            ],
+            "example_words": [
+                "Omen",
+                "Omission",
+                "Ominous",
+                "Omicron",
+                "Ombudsman",
+                "Omelet",
+                "Optimus"
+            ]
+        }
+    },
+    {
+        "word": "Ov, ovi",
+        "distractors": {
+            "meaning": [
+                "Relating to sheep or wool",
+                "Pertaining to the eye or sight",
+                "Meaning 'over' or 'above'",
+                "Indicating something new or novel",
+                "Signifying 'round' or 'circular' (referring to shape, not the object)",
+                "Referring to an opening or mouth",
+                "Concerning birds or flight"
+            ],
+            "example_words": [
+                "Ovation",
+                "Novel",
+                "Obvious",
+                "Overcome",
+                "Provide",
+                "Devotion",
+                "Governor"
+            ]
+        }
+    },
+    {
+        "word": "Pac, pax",
+        "distractors": {
+            "meaning": [
+                "To bind or tie together",
+                "To walk or move at a certain speed",
+                "A formal agreement or treaty between parties",
+                "To divide into sections or parts",
+                "To suffer or endure hardships",
+                "To exert control or authority over others",
+                "A container or bundle for carrying items"
+            ],
+            "example_words": [
+                "impact",
+                "compassion",
+                "compact",
+                "embrace",
+                "telepathy",
+                "package",
+                "palpable"
+            ]
+        }
+    },
+    {
+        "word": "Par",
+        "distractors": {
+            "meaning": [
+                "The act of trimming or peeling the outer layer of something.",
+                "A sudden, sharp, and painful spasm.",
+                "A heavy, protective barrier or railing.",
+                "A unit of measurement for atmospheric pressure.",
+                "The practice of setting things in pairs.",
+                "A state of complete and utter stillness.",
+                "A large, open-air marketplace or fair."
+            ],
+            "example_words": [
+                "Parallel",
+                "Pardon",
+                "Partake",
+                "Peril",
+                "Parchment",
+                "Parade",
+                "Parameter"
+            ]
+        }
+    },
+    {
+        "word": "Pat",
+        "distractors": {
+            "meaning": [
+                "To firmly press down on a surface.",
+                "A sudden, loud burst of sound.",
+                "To completely cover or spread over.",
+                "A continuous, rapid succession of small beats.",
+                "To cautiously explore or feel one's way.",
+                "An intense, throbbing sensation.",
+                "To forcefully remove something by striking."
+            ],
+            "example_words": [
+                "Pad",
+                "Pact",
+                "Plait",
+                "Pit",
+                "Pot",
+                "Punt",
+                "Spat"
+            ]
+        }
+    },
+    {
+        "word": "Path",
+        "distractors": {
+            "meaning": [
+                "A sudden, loud noise or burst of energy.",
+                "A large, open expanse of water.",
+                "A state of deep thought or meditation.",
+                "The outermost layer or surface of an object.",
+                "A strong, unpleasant odor or scent.",
+                "The act of delaying or postponing an event.",
+                "A fundamental principle or belief."
+            ],
+            "example_words": [
+                "Pail",
+                "Plaque",
+                "Pith",
+                "Pace",
+                "Patio",
+                "Parrot",
+                "Parchment"
+            ]
+        }
+    },
+    {
+        "word": "Pecus",
+        "distractors": {
+            "meaning": [
+                "A type of ancient Roman coin",
+                "A small, decorative stone used in mosaics",
+                "A Roman official responsible for public works",
+                "A rare medicinal herb native to the Mediterranean",
+                "A high-ranking military officer in the Roman army",
+                "A type of ceremonial Roman chariot",
+                "A sacred grove dedicated to a Roman deity"
+            ],
+            "example_words": [
+                "Pectin",
+                "Peccant",
+                "Petulant",
+                "Peruse",
+                "Pendulous",
+                "Percussion",
+                "Petrichor"
+            ]
+        }
+    },
+    {
+        "word": "Ped (fr. Pais)",
+        "distractors": {
+            "meaning": [
+                "foot",
+                "to teach",
+                "to step",
+                "young animal",
+                "small object",
+                "foundation",
+                "journey"
+            ],
+            "example_words": [
+                "pedal",
+                "pedestrian",
+                "impediment",
+                "quadruped",
+                "podium",
+                "pedestal",
+                "pedigree"
+            ]
+        }
+    },
+    {
+        "word": "Pend, pond, pens",
+        "distractors": {
+            "meaning": [
+                "To cut or divide",
+                "To bind or tie together",
+                "To twist or turn rapidly",
+                "To grow or develop gradually",
+                "To build or construct something",
+                "To speak or utter words",
+                "To flow or pour freely"
+            ],
+            "example_words": [
+                "Compound",
+                "Respond",
+                "Expound",
+                "Proponent",
+                "Ponderosa",
+                "Repent",
+                "Pence"
+            ]
+        }
+    },
+    {
+        "word": "Photo",
+        "distractors": {
+            "meaning": [
+                "A type of sound wave used in communication.",
+                "The process of converting kinetic energy into light.",
+                "A unit of measurement for electromagnetic radiation.",
+                "A digital drawing created using vector graphics.",
+                "A written description or narrative of an event.",
+                "The technique of precise textile weaving.",
+                "A chemical reaction that produces cold."
+            ],
+            "example_words": [
+                "Sonata",
+                "Biography",
+                "Sculpture",
+                "Monologue",
+                "Symphony",
+                "Calligraphy",
+                "Equation"
+            ]
+        }
+    },
+    {
+        "word": "Pius",
+        "distractors": {
+            "meaning": [
+                "Characterized by deep and serious thought.",
+                "Having an excessive sense of one's own importance.",
+                "Marked by a strong sense of duty and loyalty.",
+                "Showing great generosity and benevolence.",
+                "Inclined to be easily persuaded or influenced.",
+                "Someone who is very poor and destitute.",
+                "Having a profound and comprehensive understanding."
+            ],
+            "example_words": [
+                "Ponderous",
+                "Pugnacious",
+                "Punctilious",
+                "Pusillanimous",
+                "Palatial",
+                "Pernicious",
+                "Pompous"
+            ]
+        }
+    },
+    {
+        "word": "Pneum",
+        "distractors": {
+            "meaning": [
+                "Related to new or recent",
+                "Related to the mind or soul",
+                "Related to many or much",
+                "Related to light",
+                "Related to the foot",
+                "Related to sound or hearing",
+                "Related to forming or shaping"
+            ],
+            "example_words": [
+                "Pseudonym",
+                "Plyometric",
+                "Pylon",
+                "Plasticity",
+                "Phenomenon",
+                "Phoneme",
+                "Podiatrist"
+            ]
+        }
+    },
+    {
+        "word": "Pod",
+        "distractors": {
+            "meaning": [
+                "A circular, flat-bottomed container for cooking.",
+                "A system for remotely controlling electronic devices.",
+                "A specific type of knot used in sailing.",
+                "A large, predatory bird of prey.",
+                "A period of deep, restorative sleep.",
+                "A type of ancient musical instrument.",
+                "A distinct, often isolated, geological formation."
+            ],
+            "example_words": [
+                "Pot",
+                "Rod",
+                "Pad",
+                "Pond",
+                "Prod",
+                "Pudding",
+                "Cod"
+            ]
+        }
+    },
+    {
+        "word": "Poly",
+        "distractors": {
+            "meaning": [
+                "one",
+                "two",
+                "all",
+                "new",
+                "above",
+                "small",
+                "half"
+            ],
+            "example_words": [
+                "Monarchy",
+                "Bilateral",
+                "Trilogy",
+                "Multilingual",
+                "Pollster",
+                "Potentate",
+                "Portable"
+            ]
+        }
+    },
+    {
+        "word": "Prehend",
+        "distractors": {
+            "meaning": [
+                "To precede or come before in time.",
+                "To make ready or prepare in advance.",
+                "To perceive with the senses.",
+                "To prevent from occurring.",
+                "To fully understand or grasp mentally.",
+                "To spread out or extend over a surface.",
+                "To enclose within boundaries."
+            ],
+            "example_words": [
+                "Precedent",
+                "Preclude",
+                "Precursor",
+                "Pretext",
+                "Preposterous",
+                "Prevaricate",
+                "Prescribe"
+            ]
+        }
+    },
+    {
+        "word": "Pul, pel",
+        "distractors": {
+            "meaning": [
+                "to pull, to drag",
+                "to feel, to touch",
+                "to fill, to complete",
+                "to separate, to divide",
+                "to speak, to call",
+                "to build, to construct",
+                "to break, to shatter"
+            ],
+            "example_words": [
+                "palpable",
+                "appellation",
+                "pellucid",
+                "pulpit",
+                "impale",
+                "propensity",
+                "reprieve"
+            ]
+        }
+    },
+    {
+        "word": "Quaerere",
+        "distractors": {
+            "meaning": [
+                "To wander",
+                "To conquer",
+                "To praise",
+                "To build",
+                "To carry",
+                "To love",
+                "To fear"
+            ],
+            "example_words": [
+                "Quarrel",
+                "Quarry",
+                "Quirk",
+                "Quiet",
+                "Quality",
+                "Quadrant",
+                "Quench"
+            ]
+        }
+    },
+    {
+        "word": "Qual",
+        "distractors": {
+            "meaning": [
+                "Pertaining to a large amount or number.",
+                "To measure or count precisely.",
+                "Indicating a specific point in time.",
+                "Relating to a high degree or standard.",
+                "To create or construct something new.",
+                "A state of being complete or whole.",
+                "To move or travel quickly."
+            ],
+            "example_words": [
+                "Squall",
+                "Quasar",
+                "Aqualung",
+                "Quadruple",
+                "Quarrel",
+                "Liquid",
+                "Acquire"
+            ]
+        }
+    },
+    {
+        "word": "Quant",
+        "distractors": {
+            "meaning": [
+                "A large, immeasurable amount or quantity.",
+                "A unit of measurement for energy in quantum physics.",
+                "To measure precisely using an advanced instrument.",
+                "The process of assigning numerical values to qualitative data.",
+                "A type of financial instrument that guarantees a fixed return.",
+                "The study of ancient numerical systems and their historical impact.",
+                "A philosophical concept dealing with the nature of existence and quantity."
+            ],
+            "example_words": [
+                "Quantum",
+                "Quanta",
+                "Quadrant",
+                "Quintile",
+                "Quanti",
+                "Quaint",
+                "Grant"
+            ]
+        }
+    },
+    {
+        "word": "Quar",
+        "distractors": {
+            "meaning": [
+                "A state of dispute or disagreement.",
+                "To extract stone or other materials from the earth.",
+                "Indicating a single or unique entity.",
+                "Referring to an act of sudden quivering or trembling.",
+                "Pertaining to something that is divided into three parts.",
+                "Suggesting a deep, guttural, or rattling sound.",
+                "Relating to a sudden, sharp, and piercing sensation."
+            ],
+            "example_words": [
+                "Quarrel",
+                "Quarry",
+                "Quash",
+                "Quarantine",
+                "Quasar",
+                "Quaff",
+                "Quandary"
+            ]
+        }
+    },
+    {
+        "word": "Qui",
+        "distractors": {
+            "meaning": [
+                "What",
+                "When",
+                "Where",
+                "Why",
+                "How",
+                "Whose",
+                "That"
+            ],
+            "example_words": [
+                "Que",
+                "Quoi",
+                "Quand",
+                "Oui",
+                "O\u00f9",
+                "Qui\u00e9tude",
+                "Quintessence"
+            ]
+        }
+    },
+    {
+        "word": "Ras",
+        "distractors": {
+            "meaning": [
+                "A type of ancient Egyptian deity.",
+                "A unit of measurement in astrophysics.",
+                "A specific type of traditional Middle Eastern flatbread.",
+                "A ceremonial head covering worn by high-ranking officials.",
+                "A rapid, turbulent river current.",
+                "An architectural element, often a decorative molding.",
+                "A philosophical concept of ultimate reality."
+            ],
+            "example_words": [
+                "Raja",
+                "Shah",
+                "Earl",
+                "Czar",
+                "Sheik",
+                "Khan",
+                "Viceroy"
+            ]
+        }
+    },
+    {
+        "word": "Radi",
+        "distractors": {
+            "meaning": [
+                "relating to water or rivers",
+                "pertaining to heat or warmth",
+                "signifying sound or hearing",
+                "indicating growth or development",
+                "associated with royalty or power",
+                "referring to wisdom or knowledge",
+                "concerning the earth or ground"
+            ],
+            "example_words": [
+                "Radish",
+                "Radical",
+                "Readily",
+                "Gradient",
+                "Paradigm",
+                "Iridescent",
+                "Rationale"
+            ]
+        }
+    },
+    {
+        "word": "Rex, reg, roy",
+        "distractors": {
+            "meaning": [
+                "Light, shine, bright",
+                "Earth, ground, land",
+                "Water, fluid, liquid",
+                "Build, construct, make",
+                "See, look, view",
+                "Write, record, draw",
+                "Life, living, being"
+            ],
+            "example_words": [
+                "Rectangle",
+                "Regale",
+                "Regret",
+                "Rejuvenate",
+                "Repository",
+                "Rhetoric",
+                "Routinely"
+            ]
+        }
+    },
+    {
+        "word": "Rid, ris",
+        "distractors": {
+            "meaning": [
+                "to free/release",
+                "to break/shatter",
+                "to move quickly/rush",
+                "to shine/gleam",
+                "to cut/divide",
+                "to stare/gaze",
+                "to speak/utter"
+            ],
+            "example_words": [
+                "Rapid",
+                "Rigid",
+                "Riddance",
+                "Rendition",
+                "Incision",
+                "Resilience",
+                "Terrible"
+            ]
+        }
+    },
+    {
+        "word": "Rod, ros",
+        "distractors": {
+            "meaning": [
+                "To rise or grow",
+                "To speak or present",
+                "To fasten or bind",
+                "To illuminate or glow",
+                "To cut or sever",
+                "To ride or travel",
+                "To form or shape"
+            ],
+            "example_words": [
+                "Rodeo",
+                "Rosary",
+                "Rosemary",
+                "Prognosis",
+                "Carousel",
+                "Rotisserie",
+                "Rosacea"
+            ]
+        }
+    },
+    {
+        "word": "Rogare",
+        "distractors": {
+            "meaning": [
+                "To wander aimlessly or without purpose.",
+                "To break apart into small, sharp fragments.",
+                "To boast or brag about one's achievements.",
+                "To speak in a loud, aggressive, or commanding tone.",
+                "To give generously, especially to those in need.",
+                "To block or obstruct a passage or pathway.",
+                "To gather or collect items with great care and precision."
+            ],
+            "example_words": [
+                "Rogue",
+                "Rage",
+                "Roam",
+                "Regale",
+                "Rigor",
+                "Rugged",
+                "Ruminate"
+            ]
+        }
+    },
+    {
+        "word": "Rupt",
+        "distractors": {
+            "meaning": [
+                "To pull or drag",
+                "To build or construct",
+                "To twist or turn",
+                "To hold or keep",
+                "To speak or say",
+                "To cut or divide",
+                "To move quickly"
+            ],
+            "example_words": [
+                "Inscribe",
+                "Dismantle",
+                "Irritable",
+                "Crumble",
+                "Bankroll",
+                "Corrode",
+                "Submerge"
+            ]
+        }
+    },
+    {
+        "word": "Salu",
+        "distractors": {
+            "meaning": [
+                "A type of traditional Indonesian garment.",
+                "To sing a melancholic tune.",
+                "A small, freshwater fish found in Southeast Asia.",
+                "To greet with a formal bow.",
+                "A strong, aromatic spice used in Asian cuisine.",
+                "To prepare a meal quickly.",
+                "A ceremonial offering made to ancestors."
+            ],
+            "example_words": [
+                "Salsa",
+                "Salute",
+                "Salubrious",
+                "Salon",
+                "Sallow",
+                "Salver",
+                "Salvo"
+            ]
+        }
+    },
+    {
+        "word": "Sal",
+        "distractors": {
+            "meaning": [
+                "A type of dance.",
+                "A small, narrow inlet of the sea.",
+                "A rapid, sudden movement.",
+                "A protective covering for the head.",
+                "To make a quick, sharp sound.",
+                "A unit of musical pitch.",
+                "A type of tree with broad leaves."
+            ],
+            "example_words": [
+                "Salvation",
+                "Salmon",
+                "Salute",
+                "Saloon",
+                "Sallow",
+                "Salver",
+                "Salient"
+            ]
+        }
+    },
+    {
+        "word": "Sang",
+        "distractors": {
+            "meaning": [
+                "To speak loudly and clearly.",
+                "To play a musical instrument.",
+                "To compose a piece of music.",
+                "To listen intently to a tune.",
+                "To clap hands rhythmically.",
+                "To shout or yell with strong emotion.",
+                "To recite poetry aloud."
+            ],
+            "example_words": [
+                "Ran",
+                "Rang",
+                "Drank",
+                "Swam",
+                "Sprang",
+                "Clang",
+                "Fang"
+            ]
+        }
+    },
+    {
+        "word": "Scen, scend",
+        "distractors": {
+            "meaning": [
+                "To cut or separate",
+                "To know or understand",
+                "To view or observe",
+                "To flow or move smoothly",
+                "To write or record",
+                "To sound or echo",
+                "To form or shape"
+            ],
+            "example_words": [
+                "Scene",
+                "Science",
+                "Scent",
+                "Scripture",
+                "Ascertain",
+                "Conscience",
+                "Scrutiny"
+            ]
+        }
+    },
+    {
+        "word": "Sci",
+        "distractors": {
+            "meaning": [
+                "To cut",
+                "To see",
+                "To shine",
+                "To write",
+                "To measure",
+                "To grow",
+                "To build"
+            ],
+            "example_words": [
+                "Scrutiny",
+                "Scythe",
+                "Scenery",
+                "Scintillate",
+                "Scribe",
+                "Sculpture",
+                "Scaffold"
+            ]
+        }
+    },
+    {
+        "word": "Secut, sequ",
+        "distractors": {
+            "meaning": [
+                "To cut or divide",
+                "To speak or say",
+                "To hold or keep",
+                "To break or shatter",
+                "To lead or guide",
+                "To see or observe",
+                "To bind or tie"
+            ],
+            "example_words": [
+                "Section",
+                "Secure",
+                "Scribe",
+                "Sedate",
+                "Specter",
+                "Incision",
+                "Eject"
+            ]
+        }
+    },
+    {
+        "word": "Senex, sen",
+        "distractors": {
+            "meaning": [
+                "A wise teacher or mentor",
+                "A formal declaration or decree",
+                "One who is overly serious or severe",
+                "A state of decline or decay",
+                "A person of high rank or authority",
+                "A group of esteemed advisors",
+                "The process of aging or becoming old"
+            ],
+            "example_words": [
+                "Sentinel",
+                "Sense",
+                "Sentient",
+                "Consensus",
+                "Dissent",
+                "Presentiment",
+                "Consent"
+            ]
+        }
+    },
+    {
+        "word": "Sent, sens",
+        "distractors": {
+            "meaning": [
+                "To send",
+                "To cut",
+                "To know",
+                "To write",
+                "To hear",
+                "To see",
+                "To break"
+            ],
+            "example_words": [
+                "Absent",
+                "Present",
+                "Descent",
+                "Recent",
+                "Census",
+                "Intense",
+                "Condensed"
+            ]
+        }
+    },
+    {
+        "word": "Sol",
+        "distractors": {
+            "meaning": [
+                "A type of large, predatory fish found in tropical waters.",
+                "A traditional South American dance performed during harvest festivals.",
+                "A unit of geological time, typically spanning millions of years.",
+                "The lowest point of a valley or depression in a landscape.",
+                "A type of ancient Roman currency made primarily of silver.",
+                "The process of dissolving a solid into a liquid to form a solution.",
+                "A small, nocturnal mammal native to arid regions, known for its keen hearing."
+            ],
+            "example_words": [
+                "Solemn",
+                "Solidarity",
+                "Solicit",
+                "Soliloquy",
+                "Solitaire",
+                "Consolidate",
+                "Solstice"
+            ]
+        }
+    },
+    {
+        "word": "Sole",
+        "distractors": {
+            "meaning": [
+                "The spiritual or immaterial part of a human being, often regarded as immortal.",
+                "To provide comfort or consolation in a time of distress or sadness.",
+                "A type of rich, dark-colored earth or ground, suitable for cultivation.",
+                "To work extremely hard or incessantly at a task or endeavor.",
+                "A deep, mournful sound, often produced by a bell.",
+                "A state of complete isolation or being utterly alone.",
+                "To provide a strong foundation or base for something."
+            ],
+            "example_words": [
+                "Soul",
+                "Soil",
+                "Solace",
+                "Role",
+                "Pole",
+                "Stroll",
+                "Coal"
+            ]
+        }
+    },
+    {
+        "word": "Soph",
+        "distractors": {
+            "meaning": [
+                "Light/brightness",
+                "Sound/hearing",
+                "Love/friendship",
+                "Life/living",
+                "Time/duration",
+                "Earth/land",
+                "New/recent"
+            ],
+            "example_words": [
+                "Sofa",
+                "Soft",
+                "Sophie",
+                "Soprano",
+                "Soporific",
+                "Phosphor",
+                "Topography"
+            ]
+        }
+    },
+    {
+        "word": "Solu, solv",
+        "distractors": {
+            "meaning": [
+                "To bind or tie together securely.",
+                "To grow or expand rapidly over time.",
+                "To remain fixed and unmoving in place.",
+                "To create or invent something original.",
+                "To strengthen or reinforce a weak point.",
+                "To harden or solidify a liquid substance.",
+                "To gather or accumulate various components."
+            ],
+            "example_words": [
+                "Solemn",
+                "Solid",
+                "Solitaire",
+                "Solicit",
+                "Consolation",
+                "Solstice",
+                "Solace"
+            ]
+        }
+    },
+    {
+        "word": "Spect",
+        "distractors": {
+            "meaning": [
+                "to hear",
+                "to carry",
+                "to throw",
+                "to write",
+                "to build",
+                "to break",
+                "to stand"
+            ],
+            "example_words": [
+                "audible",
+                "portable",
+                "eject",
+                "transcript",
+                "construct",
+                "rupture",
+                "constitute"
+            ]
+        }
+    },
+    {
+        "word": "Spir",
+        "distractors": {
+            "meaning": [
+                "to see",
+                "to hear",
+                "to write",
+                "to move",
+                "to speak",
+                "to build",
+                "to break"
+            ],
+            "example_words": [
+                "Spire",
+                "Spin",
+                "Spit",
+                "Spatial",
+                "Spiral",
+                "Spine",
+                "Sponsor"
+            ]
+        }
+    },
+    {
+        "word": "Stinct, stingu",
+        "distractors": {
+            "meaning": [
+                "To stand, to be firm, to establish.",
+                "To bind, to draw tight, to fasten.",
+                "To build, to arrange, to construct.",
+                "To stretch, to extend, to pull.",
+                "To lead, to guide, to draw forth.",
+                "To hold, to grasp, to contain.",
+                "To turn, to bend, to change direction."
+            ],
+            "example_words": [
+                "Constrict",
+                "Instant",
+                "Instigate",
+                "Restrict",
+                "Substance",
+                "Persistent",
+                "Stagnant"
+            ]
+        }
+    },
+    {
+        "word": "Tacit",
+        "distractors": {
+            "meaning": [
+                "Expressed clearly and directly.",
+                "Relating to the sense of touch.",
+                "Characterized by excessive talkativeness.",
+                "Loud and disruptive behavior.",
+                "Quick to understand or perceive.",
+                "Requiring great effort or difficulty.",
+                "Having a strong and unpleasant smell."
+            ],
+            "example_words": [
+                "Explicit",
+                "Verbal",
+                "Noisy",
+                "Tangible",
+                "Articulate",
+                "Overt",
+                "Blatant"
+            ]
+        }
+    },
+    {
+        "word": "Techn",
+        "distractors": {
+            "meaning": [
+                "The study of ancient civilizations.",
+                "A natural phenomenon or occurrence.",
+                "The process of creating written works.",
+                "The measurement of physical quantities.",
+                "A sudden and unexpected change.",
+                "Related to the earth or geology.",
+                "Pertaining to the human mind or thought."
+            ],
+            "example_words": [
+                "Textile",
+                "Tether",
+                "Tectonics",
+                "Terrestrial",
+                "Texture",
+                "Checksum",
+                "Section"
+            ]
+        }
+    },
+    {
+        "word": "Temper",
+        "distractors": {
+            "meaning": [
+                "To create a temporary structure.",
+                "To measure the temperature of something.",
+                "To prepare food by seasoning it heavily.",
+                "To prevent something from happening.",
+                "To carefully arrange items in a sequence.",
+                "To make a situation more difficult or complicated.",
+                "To gently suggest an idea or proposal."
+            ],
+            "example_words": [
+                "Tempo",
+                "Tamper",
+                "Tempest",
+                "Taper",
+                "Tenor",
+                "Tentative",
+                "Temporal"
+            ]
+        }
+    },
+    {
+        "word": "Temp",
+        "distractors": {
+            "meaning": [
+                "A measure of time duration.",
+                "A type of musical speed or rhythm.",
+                "A small, makeshift shelter.",
+                "A brief, fleeting moment.",
+                "A sudden burst of anger.",
+                "A preliminary design or outline.",
+                "A natural, inherent inclination."
+            ],
+            "example_words": [
+                "Template",
+                "Temper",
+                "Tempo",
+                "Tempt",
+                "Temporal",
+                "Tempest",
+                "Tenement"
+            ]
+        }
+    },
+    {
+        "word": "Therm",
+        "distractors": {
+            "meaning": [
+                "A unit of electrical resistance.",
+                "A measure of light intensity.",
+                "A device used to measure pressure.",
+                "A standard unit of length in scientific research.",
+                "The amount of force required to accelerate a given mass.",
+                "A chemical compound used in refrigeration.",
+                "A specific frequency in the electromagnetic spectrum."
+            ],
+            "example_words": [
+                "Theorem",
+                "Terminate",
+                "Thistle",
+                "Threshing",
+                "Thrombus",
+                "Terrestrial",
+                "Tempest"
+            ]
+        }
+    },
+    {
+        "word": "Ten(fr. Tenere)",
+        "distractors": {
+            "meaning": [
+                "To stretch or extend",
+                "To cut or divide",
+                "To touch or feel",
+                "To make or do",
+                "To flow or move fluidly",
+                "To shine or give light",
+                "To bend or turn"
+            ],
+            "example_words": [
+                "Extend",
+                "Tender",
+                "Attention",
+                "Tenuous",
+                "Tendency",
+                "Pretend",
+                "Intense"
+            ]
+        }
+    },
+    {
+        "word": "Terra, terr",
+        "distractors": {
+            "meaning": [
+                "Relating to the sky or heavens.",
+                "Relating to water or oceans.",
+                "Relating to time or duration.",
+                "Relating to fear or dread.",
+                "Relating to light or luminescence.",
+                "Relating to sound or hearing.",
+                "Relating to the mind or thought."
+            ],
+            "example_words": [
+                "Terror",
+                "Terrible",
+                "Temporary",
+                "Therapy",
+                "Terse",
+                "Thermal",
+                "Tear"
+            ]
+        }
+    },
+    {
+        "word": "Tort",
+        "distractors": {
+            "meaning": [
+                "A specific type of pastry or layered cake.",
+                "A large, predatory sea turtle.",
+                "A slow, deliberate movement or action.",
+                "An intricate and difficult puzzle or riddle.",
+                "A legal document authorizing an arrest or search.",
+                "A severe and prolonged period of drought.",
+                "A philosophical concept dealing with the nature of truth."
+            ],
+            "example_words": [
+                "Writ",
+                "Statute",
+                "Indictment",
+                "Precedent",
+                "Jurisdiction",
+                "Testament",
+                "Verdict"
+            ]
+        }
+    },
+    {
+        "word": "Und",
+        "distractors": {
+            "meaning": [
+                "But",
+                "Or",
+                "If",
+                "Because",
+                "Therefore",
+                "However",
+                "Although"
+            ],
+            "example_words": [
+                "Oder",
+                "Aber",
+                "Wenn",
+                "Weil",
+                "Sondern",
+                "Doch",
+                "Weder"
+            ]
+        }
+    },
+    {
+        "word": "Ven, vent",
+        "distractors": {
+            "meaning": [
+                "to see",
+                "to turn",
+                "to hold",
+                "to send",
+                "to build",
+                "to speak",
+                "to carry"
+            ],
+            "example_words": [
+                "Ventilate",
+                "Monument",
+                "Represent",
+                "Comment",
+                "Torrent",
+                "Moment",
+                "Document"
+            ]
+        }
+    },
+    {
+        "word": "Vert, vers",
+        "distractors": {
+            "meaning": [
+                "To see, to look",
+                "Truth, true",
+                "To speak, word",
+                "Life, living",
+                "To carry, to bring",
+                "To throw, to cast",
+                "New, fresh"
+            ],
+            "example_words": [
+                "Verbatim",
+                "Verdict",
+                "Verbal",
+                "Verify",
+                "Vermin",
+                "Veranda",
+                "Verbose"
+            ]
+        }
+    },
+    {
+        "word": "Vid, vis",
+        "distractors": {
+            "meaning": [
+                "to hear",
+                "to write",
+                "to carry",
+                "to send",
+                "to break",
+                "to lead",
+                "to speak"
+            ],
+            "example_words": [
+                "auditorium",
+                "vocalize",
+                "portable",
+                "missive",
+                "dictate",
+                "rupture",
+                "revolve"
+            ]
+        }
+    },
+    {
+        "word": "Vict, vinc",
+        "distractors": {
+            "meaning": [
+                "To see or observe",
+                "To live or keep alive",
+                "To turn or bend",
+                "To call or speak",
+                "To bind or tie",
+                "To cut or divide",
+                "To come or go"
+            ],
+            "example_words": [
+                "vista",
+                "vivid",
+                "vital",
+                "revert",
+                "vocal",
+                "succinct",
+                "Vincent"
+            ]
+        }
+    },
+    {
+        "word": "Vac, void",
+        "distractors": {
+            "meaning": [
+                "To fill completely",
+                "To speak or utter loudly",
+                "To depart suddenly",
+                "To establish or create",
+                "To make valid or legally binding",
+                "To enclose or contain",
+                "To shine or emit light"
+            ],
+            "example_words": [
+                "Vocation",
+                "Advocate",
+                "Invoice",
+                "Avoidance",
+                "Provoke",
+                "Devotion",
+                "Velocity"
+            ]
+        }
+    },
+    {
+        "word": "Vari",
+        "distractors": {
+            "meaning": [
+                "To turn or bend",
+                "To see or observe",
+                "To carry or bear",
+                "To stand or establish",
+                "To speak or say",
+                "To be empty or void",
+                "To move toward"
+            ],
+            "example_words": [
+                "Vanish",
+                "Vanguard",
+                "Vast",
+                "Valiant",
+                "Verify",
+                "Verbose",
+                "Vacate"
+            ]
+        }
+    },
+    {
+        "word": "Ver",
+        "distractors": {
+            "meaning": [
+                "To go",
+                "To speak",
+                "To hear",
+                "To do",
+                "To eat",
+                "To run",
+                "To sleep"
+            ],
+            "example_words": [
+                "Verde",
+                "Verano",
+                "Vernacular",
+                "Vertical",
+                "Veracity",
+                "Verbatim",
+                "Verdict"
+            ]
+        }
+    },
+    {
+        "word": "Viv",
+        "distractors": {
+            "meaning": [
+                "To see or observe",
+                "To call or speak",
+                "Truth or reality",
+                "To come or arrive",
+                "Small or miniature",
+                "Strength or vigor",
+                "To conquer or overcome"
+            ],
+            "example_words": [
+                "Victory",
+                "Vision",
+                "Vocation",
+                "Verify",
+                "Venture",
+                "Valiant",
+                "Navigation"
+            ]
+        }
+    },
+    {
+        "word": "Voc, vok",
+        "distractors": {
+            "meaning": [
+                "To see or observe",
+                "To turn or change",
+                "To wish or desire",
+                "To carry or bring",
+                "To lead or direct",
+                "To stand or establish",
+                "To break or shatter"
+            ],
+            "example_words": [
+                "provident",
+                "revolve",
+                "voluntary",
+                "evade",
+                "convene",
+                "invincible",
+                "advent"
+            ]
+        }
+    },
+    {
+        "word": "Anim",
+        "distractors": {
+            "meaning": [
+                "Water",
+                "Sound",
+                "Light",
+                "Earth",
+                "Change"
+            ],
+            "example_words": [
+                "Annual",
+                "Anarchy",
+                "Anonymous",
+                "Anxiety",
+                "Antonym"
+            ]
+        }
+    },
+    {
+        "word": "Astro",
+        "distractors": {
+            "meaning": [
+                "related to the Earth",
+                "related to life",
+                "related to water",
+                "related to sound",
+                "related to time"
+            ],
+            "example_words": [
+                "geology",
+                "biology",
+                "hydrology",
+                "chronometer",
+                "microscope"
+            ]
+        }
+    },
+    {
+        "word": "Aud (fr. Audire)",
+        "distractors": {
+            "meaning": [
+                "to see",
+                "to speak",
+                "to learn",
+                "to understand",
+                "to feel"
+            ],
+            "example_words": [
+                "visual",
+                "oral",
+                "manual",
+                "avid",
+                "august"
+            ]
+        }
+    },
+    {
+        "word": "Bat (fr. Battuere)",
+        "distractors": {
+            "meaning": [
+                "To move swiftly and quietly through the air.",
+                "To defeat an opponent in a competition.",
+                "To make a loud, reverberating sound.",
+                "To engage in a verbal dispute or argument.",
+                "To construct or build something quickly."
+            ],
+            "example_words": [
+                "Baffle",
+                "Bluster",
+                "Bellow",
+                "Bask",
+                "Boisterous"
+            ]
+        }
+    },
+    {
+        "word": "Cal, chal(fr. Calvi)",
+        "distractors": {
+            "meaning": [
+                "relating to cold or ice",
+                "pertaining to light or illumination",
+                "referring to sound or hearing",
+                "indicating smallness or diminutiveness",
+                "associated with strength or power"
+            ],
+            "example_words": [
+                "calculate",
+                "challenge",
+                "calendar",
+                "caliber",
+                "calligraphy"
+            ]
+        }
+    },
+    {
+        "word": "Cap (fr. Capire)",
+        "distractors": {
+            "meaning": [
+                "To place a limit on something",
+                "To reach the highest point or summit",
+                "To criticize someone harshly",
+                "To finalize an agreement",
+                "To celebrate a great achievement"
+            ],
+            "example_words": [
+                "Comprehend",
+                "Limit",
+                "Climax",
+                "Condemn",
+                "Celebrate"
+            ]
+        }
+    },
+    {
+        "word": "Chron",
+        "distractors": {
+            "meaning": [
+                "Earth",
+                "Life",
+                "Sound",
+                "Color",
+                "Light"
+            ],
+            "example_words": [
+                "Chromatic",
+                "Geography",
+                "Biology",
+                "Phonetic",
+                "Photograph"
+            ]
+        }
+    },
+    {
+        "word": "Cide",
+        "distractors": {
+            "meaning": [
+                "to cut or divide",
+                "to see or observe",
+                "to go or move",
+                "to fall or happen",
+                "to build or construct"
+            ],
+            "example_words": [
+                "outside",
+                "lucid",
+                "preside",
+                "recite",
+                "confide"
+            ]
+        }
+    },
+    {
+        "word": "Cit, civ",
+        "distractors": {
+            "meaning": [
+                "To cut or kill",
+                "To see or observe",
+                "To call or summon",
+                "To build or construct",
+                "To hear or listen"
+            ],
+            "example_words": [
+                "Cite",
+                "Recite",
+                "Solicit",
+                "Incite",
+                "Circuit"
+            ]
+        }
+    },
+    {
+        "word": "Cosm",
+        "distractors": {
+            "meaning": [
+                "A form of elaborate decoration or embellishment.",
+                "The study of human societies and cultures.",
+                "A highly structured and complex system.",
+                "A belief or set of principles guiding behavior.",
+                "The art of creating beautiful and harmonious spaces."
+            ],
+            "example_words": [
+                "Cosset",
+                "Coalesce",
+                "Costume",
+                "Cosign",
+                "Cognizant"
+            ]
+        }
+    },
+    {
+        "word": "Derma",
+        "distractors": {
+            "meaning": [
+                "A type of bone tissue.",
+                "The outer layer of a plant cell.",
+                "A protective covering around the brain.",
+                "The study of internal organs.",
+                "A layer of muscle tissue."
+            ],
+            "example_words": [
+                "Cardiologist",
+                "Neurology",
+                "Osteoporosis",
+                "Gastritis",
+                "Ophthalmology"
+            ]
+        }
+    },
+    {
+        "word": "Doc",
+        "distractors": {
+            "meaning": [
+                "to lead",
+                "to speak",
+                "to carry",
+                "to see",
+                "to build"
+            ],
+            "example_words": [
+                "Ductile",
+                "Paradox",
+                "Docket",
+                "Induce",
+                "Predict"
+            ]
+        }
+    },
+    {
+        "word": "Domin",
+        "distractors": {
+            "meaning": [
+                "To oversee a project",
+                "To provide guidance and support",
+                "To establish a foundation",
+                "To achieve a significant victory",
+                "To share leadership responsibilities"
+            ],
+            "example_words": [
+                "Donation",
+                "Domino",
+                "Nominate",
+                "Determine",
+                "Demonic"
+            ]
+        }
+    },
+    {
+        "word": "Duc",
+        "distractors": {
+            "meaning": [
+                "to speak",
+                "to carry",
+                "to build",
+                "to hold",
+                "to see"
+            ],
+            "example_words": [
+                "durable",
+                "duet",
+                "dunk",
+                "dusk",
+                "Dutch"
+            ]
+        }
+    },
+    {
+        "word": "Dur",
+        "distractors": {
+            "meaning": [
+                "A minor key or scale.",
+                "A slow and solemn musical tempo.",
+                "A harmonic progression that creates tension.",
+                "The lowest frequency a human ear can perceive.",
+                "A type of percussion instrument."
+            ],
+            "example_words": [
+                "Andante",
+                "Minuet",
+                "Fugue",
+                "Arpeggio",
+                "Crescendo"
+            ]
+        }
+    },
+    {
+        "word": "Dys",
+        "distractors": {
+            "meaning": [
+                "against",
+                "good, well",
+                "two, double",
+                "outside of",
+                "under, below"
+            ],
+            "example_words": [
+                "Dismiss",
+                "Diagnosis",
+                "Disrupt",
+                "Dilemma",
+                "Diverse"
+            ]
+        }
+    },
+    {
+        "word": "Fer(ous)",
+        "distractors": {
+            "meaning": [
+                "Relating to heat or intense passion",
+                "Describing something wild or untamed",
+                "Pertaining to rapid movement or speed",
+                "Indicating a state of being firm or stable",
+                "Suggesting a process of growth or development"
+            ],
+            "example_words": [
+                "Feral",
+                "Ferment",
+                "Fervent",
+                "Firm",
+                "Fear"
+            ]
+        }
+    },
+    {
+        "word": "Gam, gamy",
+        "distractors": {
+            "meaning": [
+                "Having a very sweet or sugary taste.",
+                "Characterized by a smooth, unblemished surface.",
+                "Relating to a playful and mischievous attitude.",
+                "A loud, boisterous gathering of friends.",
+                "Having a very spicy or piquant flavor."
+            ],
+            "example_words": [
+                "Piquant",
+                "Insipid",
+                "Acrid",
+                "Succulent",
+                "Zesty"
+            ]
+        }
+    },
+    {
+        "word": "Geo",
+        "distractors": {
+            "meaning": [
+                "Relating to the sun",
+                "Relating to water",
+                "Relating to plants",
+                "Relating to air",
+                "Relating to life"
+            ],
+            "example_words": [
+                "Genealogy",
+                "Genetics",
+                "Genuine",
+                "Geranium",
+                "Gender"
+            ]
+        }
+    },
+    {
+        "word": "Gnor, cogn, noti",
+        "distractors": {
+            "meaning": [
+                "To remember or recall past events.",
+                "To understand or comprehend complex ideas.",
+                "To infer or deduce conclusions from evidence.",
+                "To teach or instruct others.",
+                "To believe or have faith in something."
+            ],
+            "example_words": [
+                "Magnificent",
+                "Ignite",
+                "Noteworthy",
+                "Designate",
+                "Negotiation"
+            ]
+        }
+    },
+    {
+        "word": "Graph",
+        "distractors": {
+            "meaning": [
+                "A written or spoken account of an event.",
+                "A small, simple drawing or symbol.",
+                "A set of instructions for a computer program.",
+                "A curved line that is part of a circle.",
+                "A detailed plan for achieving a goal."
+            ],
+            "example_words": [
+                "Spreadsheet",
+                "Equation",
+                "Algorithm",
+                "Map",
+                "Blueprint"
+            ]
+        }
+    },
+    {
+        "word": "Homo",
+        "distractors": {
+            "meaning": [
+                "different",
+                "many",
+                "below",
+                "heat",
+                "life"
+            ],
+            "example_words": [
+                "heterogeneous",
+                "homage",
+                "hydrology",
+                "hypothermia",
+                "microorganism"
+            ]
+        }
+    },
+    {
+        "word": "Hypo",
+        "distractors": {
+            "meaning": [
+                "above or over",
+                "between or among",
+                "around or about",
+                "many or much",
+                "before or in front of"
+            ],
+            "example_words": [
+                "Hyperactive",
+                "Hypnotize",
+                "Hippopotamus",
+                "Hydroplane",
+                "Hypothesis"
+            ]
+        }
+    },
+    {
+        "word": "Ject",
+        "distractors": {
+            "meaning": [
+                "To carry",
+                "To pull",
+                "To lead",
+                "To write",
+                "To bind"
+            ],
+            "example_words": [
+                "Transport",
+                "Distract",
+                "Conduct",
+                "Describe",
+                "Ligament"
+            ]
+        }
+    },
+    {
+        "word": "Loca",
+        "distractors": {
+            "meaning": [
+                "Pertaining to a specific geographical area.",
+                "The act of discovering the exact position of something.",
+                "A feeling of intense longing or desire.",
+                "Characterized by being loud and attention-seeking.",
+                "A small, enclosed compartment for storage."
+            ],
+            "example_words": [
+                "Local",
+                "Locate",
+                "Locus",
+                "Locker",
+                "Loquacious"
+            ]
+        }
+    },
+    {
+        "word": "Logy",
+        "distractors": {
+            "meaning": [
+                "The process of recording or writing",
+                "A method of measurement or calculation",
+                "The act of speaking or discourse",
+                "A collection or anthology",
+                "The state or condition of something"
+            ],
+            "example_words": [
+                "Dialogue",
+                "Trilogy",
+                "Apology",
+                "Eulogy",
+                "Analogy"
+            ]
+        }
+    },
+    {
+        "word": "Manu(fr. Manus)",
+        "distractors": {
+            "meaning": [
+                "foot",
+                "head",
+                "eye",
+                "mind",
+                "mouth"
+            ],
+            "example_words": [
+                "magnify",
+                "mandate",
+                "many",
+                "mankind",
+                "mantle"
+            ]
+        }
+    },
+    {
+        "word": "Micro",
+        "distractors": {
+            "meaning": [
+                "Large in scale",
+                "Related to sound waves",
+                "Complex in structure",
+                "Pertaining to rapid movement",
+                "Referring to light spectrums"
+            ],
+            "example_words": [
+                "Macroeconomics",
+                "Miniature",
+                "Multitude",
+                "Megabyte",
+                "Minivan"
+            ]
+        }
+    },
+    {
+        "word": "Mort",
+        "distractors": {
+            "meaning": [
+                "A prolonged state of unconsciousness.",
+                "The final stage of a prolonged process or event.",
+                "A feeling of intense sorrow or despair.",
+                "A condition of great weakness and fragility.",
+                "The act of severing ties or connections."
+            ],
+            "example_words": [
+                "Mortgage",
+                "Mortar",
+                "Mordant",
+                "Mirth",
+                "Mote"
+            ]
+        }
+    },
+    {
+        "word": "Ped (fr. Pes)",
+        "distractors": {
+            "meaning": [
+                "Hand",
+                "Head",
+                "Child",
+                "Heart",
+                "Eye"
+            ],
+            "example_words": [
+                "Pediatrics, encyclopedia, pedagogue",
+                "Manual, manipulate, emancipate",
+                "Cephalic, capital, caption",
+                "Ocular, binocular, optometrist",
+                "Cardiac, cordial, cardiologist"
+            ]
+        }
+    },
+    {
+        "word": "Phil",
+        "distractors": {
+            "meaning": [
+                "fear",
+                "hate",
+                "wisdom",
+                "life",
+                "study of"
+            ],
+            "example_words": [
+                "fill",
+                "phobia",
+                "file",
+                "phylum",
+                "physical"
+            ]
+        }
+    },
+    {
+        "word": "Phobia, phobe",
+        "distractors": {
+            "meaning": [
+                "A strong affinity or love for something.",
+                "A profound understanding or wisdom on a topic.",
+                "A type of plant that thrives in dry conditions.",
+                "A medical condition characterized by extreme fatigue.",
+                "A person who is exceptionally skilled in a particular craft."
+            ],
+            "example_words": [
+                "Philosophy",
+                "Bibliophile",
+                "Hydrophilic",
+                "Photogenic",
+                "Philanthropy"
+            ]
+        }
+    },
+    {
+        "word": "Port",
+        "distractors": {
+            "meaning": [
+                "A type of strong, dark beer.",
+                "The right side of a ship or aircraft.",
+                "A small, private garden.",
+                "An official document allowing travel.",
+                "A high-pitched musical sound."
+            ],
+            "example_words": [
+                "Fort",
+                "Pore",
+                "Part",
+                "Sport",
+                "Punt"
+            ]
+        }
+    },
+    {
+        "word": "Pos, posit",
+        "distractors": {
+            "meaning": [
+                "to ask or inquire",
+                "to deny or reject",
+                "to move quickly",
+                "to divide into parts",
+                "to hide or conceal"
+            ],
+            "example_words": [
+                "possible",
+                "postpone",
+                "possess",
+                "potion",
+                "posterity"
+            ]
+        }
+    },
+    {
+        "word": "Quot",
+        "distractors": {
+            "meaning": [
+                "to speak aloud",
+                "to divide into parts",
+                "to gather or collect",
+                "to set a limit",
+                "to show or display"
+            ],
+            "example_words": [
+                "inquire",
+                "quality",
+                "equator",
+                "sequel",
+                "frequent"
+            ]
+        }
+    },
+    {
+        "word": "Sal, sult, xult",
+        "distractors": {
+            "meaning": [
+                "to heal, health",
+                "to salt, preserve",
+                "to shine, light",
+                "to bind, connect",
+                "to cut, separate"
+            ],
+            "example_words": [
+                "salivate",
+                "consult",
+                "exalt",
+                "sustenance",
+                "exhume"
+            ]
+        }
+    },
+    {
+        "word": "Sav",
+        "distractors": {
+            "meaning": [
+                "To waste or squander resources carelessly",
+                "The act of smoothing a rough surface by scraping",
+                "A feeling of deep, inconsolable sorrow",
+                "To speak loudly and without clear thought",
+                "The quality of being bland or tasteless"
+            ],
+            "example_words": [
+                "Savage",
+                "Ravage",
+                "Lavender",
+                "Cavern",
+                "Slavic"
+            ]
+        }
+    },
+    {
+        "word": "Scal",
+        "distractors": {
+            "meaning": [
+                "To burn or injure with hot liquid or steam",
+                "A thin, flat plate, often overlapping, found on fish or reptiles",
+                "A standard of measurement or a graded series of levels",
+                "Relating to the head or the skin covering the cranium",
+                "To cut or shape something from a hard material"
+            ],
+            "example_words": [
+                "Scald",
+                "Scalp",
+                "Fiscal",
+                "Scallion",
+                "Scallop"
+            ]
+        }
+    },
+    {
+        "word": "Scrib, script",
+        "distractors": {
+            "meaning": [
+                "To read",
+                "To speak",
+                "To draw",
+                "To cut",
+                "To build"
+            ],
+            "example_words": [
+                "Scramble",
+                "Sculpt",
+                "Scroll",
+                "Sketch",
+                "Scholar"
+            ]
+        }
+    },
+    {
+        "word": "Sed, sess, sid",
+        "distractors": {
+            "meaning": [
+                "to stand",
+                "to lead",
+                "to follow",
+                "to speak",
+                "to see"
+            ],
+            "example_words": [
+                "cede",
+                "persuade",
+                "resilient",
+                "decide",
+                "seaside"
+            ]
+        }
+    },
+    {
+        "word": "Simul, sembl",
+        "distractors": {
+            "meaning": [
+                "To divide or separate",
+                "To make different or unique",
+                "To hide or disguise one's true feelings",
+                "To grow rapidly or expand",
+                "To speak eloquently or persuade"
+            ],
+            "example_words": [
+                "Simple",
+                "Symbol",
+                "Summon",
+                "Sample",
+                "Seminary"
+            ]
+        }
+    },
+    {
+        "word": "Son, sound",
+        "distractors": {
+            "meaning": [
+                "Child or offspring",
+                "To sleep",
+                "Sun or light",
+                "To see or look",
+                "To touch or feel"
+            ],
+            "example_words": [
+                "Person",
+                "Reason",
+                "Poison",
+                "Crimson",
+                "Lesson"
+            ]
+        }
+    },
+    {
+        "word": "Spond, spons",
+        "distractors": {
+            "meaning": [
+                "to hold or keep",
+                "to break or damage",
+                "to speak or articulate",
+                "to see or observe",
+                "to spread or scatter"
+            ],
+            "example_words": [
+                "spontaneous",
+                "ponder",
+                "expound",
+                "proponent",
+                "suspense"
+            ]
+        }
+    },
+    {
+        "word": "String, strict",
+        "distractors": {
+            "meaning": [
+                "Allowing much freedom; not severe.",
+                "Flexible and adaptable to change.",
+                "Vague and open to various interpretations.",
+                "Generous in giving or allowing.",
+                "Relaxed and informal in behavior."
+            ],
+            "example_words": [
+                "strait",
+                "strain",
+                "stride",
+                "stroll",
+                "stripe"
+            ]
+        }
+    },
+    {
+        "word": "Stru, struct",
+        "distractors": {
+            "meaning": [
+                "to break apart",
+                "to lead or guide",
+                "to see or observe",
+                "to place or set",
+                "to carry or bring"
+            ],
+            "example_words": [
+                "distort",
+                "extract",
+                "portrait",
+                "scripture",
+                "abstract"
+            ]
+        }
+    },
+    {
+        "word": "Tact, tang",
+        "distractors": {
+            "meaning": [
+                "To hold or grasp",
+                "To send or throw",
+                "To break or shatter",
+                "To see or look",
+                "To arrange in order"
+            ],
+            "example_words": [
+                "Tactic",
+                "Tangerine",
+                "Attack",
+                "Mustang",
+                "Stagnant"
+            ]
+        }
+    },
+    {
+        "word": "Tard",
+        "distractors": {
+            "meaning": [
+                "Arriving promptly",
+                "Moving swiftly",
+                "Being exceedingly diligent",
+                "Showing great enthusiasm",
+                "Acting without caution"
+            ],
+            "example_words": [
+                "Prompt",
+                "Expeditious",
+                "Agile",
+                "Punctual",
+                "Swift"
+            ]
+        }
+    },
+    {
+        "word": "Ten(fr. Tenedere)",
+        "distractors": {
+            "meaning": [
+                "To send or let go",
+                "To see or look",
+                "To carry or bear",
+                "To speak or say",
+                "To break or shatter"
+            ],
+            "example_words": [
+                "Interject",
+                "Portable",
+                "Centennial",
+                "Admit",
+                "Vindicate"
+            ]
+        }
+    },
+    {
+        "word": "Tomy",
+        "distractors": {
+            "meaning": [
+                "A suffix denoting the surgical repair or reshaping of a part.",
+                "A suffix indicating inflammation or infection.",
+                "A suffix meaning visual inspection or observation.",
+                "A suffix referring to the creation of a new permanent opening.",
+                "A suffix signifying the surgical removal of an organ or part."
+            ],
+            "example_words": [
+                "Anatomy",
+                "Microscopy",
+                "Rhinoplasty",
+                "Colostomy",
+                "Gastritis"
+            ]
+        }
+    },
+    {
+        "word": "Use, uti",
+        "distractors": {
+            "meaning": [
+                "to obtain",
+                "to enjoy",
+                "to follow",
+                "to speak",
+                "to suffer"
+            ],
+            "example_words": [
+                "frui",
+                "potiri",
+                "vesci",
+                "abuti",
+                "sequi"
+            ]
+        }
+    }
+]

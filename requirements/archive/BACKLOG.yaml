@@ -1,0 +1,53 @@
+# ACTIVE BACKLOG
+# This file contains all active and pending work items.
+# Completed items are moved to COMPLETED.yaml for historical reference.
+
+- id: "task_006"
+  title: "Quiz mode improvements"
+  type: "improvement"
+  status: "todo"
+  description: "General task to track overall improvements to the quiz mode experience."
+  acceptance_criteria:
+    - "All sub-tasks related to quiz mode are completed."
+  estimated_time: "0hr"
+  notes: "Parent task for all quiz-related items below."
+  completed_date: null
+
+- id: "task_010"
+  title: "Fix weekly_points not updating in quiz mode"
+  type: "bug"
+  status: "completed"
+  description: "The weekly leaderboard is not functioning correctly because weekly_points are never incremented when users complete quizzes. The quiz system (app/study/quiz/page.tsx, saveProgress function) only updates total_points but not weekly_points. This means the weekly leaderboard will always show 0 points or stale data for all users, even though total_points are being recorded correctly."
+  acceptance_criteria:
+    - "When a user earns points in quiz mode, both total_points AND weekly_points are incremented"
+    - "Weekly leaderboard displays accurate point totals that reflect recent quiz activity"
+    - "Points calculation logic remains consistent (10 points for first correct attempt, 5 for second, 0 otherwise)"
+    - "Verify that the weekly reset function (reset_weekly_points) is scheduled to run every Monday"
+    - "Test that weekly_points increments work across all quiz question types (definition, synonym, antonym)"
+  estimated_time: "2hrs"
+  actual_time: "10min"
+  notes: "Bug found in saveProgress function (quiz/page.tsx lines 420-433). Currently only updates total_points. Need to add weekly_points increment in the same update query. Also verify that DATABASE_SCHEMA.sql reset_weekly_points() function is properly scheduled in Supabase (may need Edge Function or cron job setup)."
+  completed_date: "2025-10-07"
+  deployment_url: "https://lexilab-dusky.vercel.app"
+  commit: "58d8dd0"
+
+- id: "task_011"
+  title: "Fix streak tracking - current_streak and longest_streak not updating"
+  type: "bug"
+  status: "completed"
+  description: "CRITICAL: The daily streak system is completely broken. The database has a streak tracking function (update_user_streak) and columns (current_streak, longest_streak, last_goal_completion), but the last_goal_completion timestamp is NEVER updated when users study. The function only runs on login (auth/callback/route.ts line 49), but it checks last_goal_completion to calculate streaks - which remains NULL or stale. This means: (1) Streaks never increment even when users study daily, (2) Users see 0 days streak on profile/leaderboard despite daily activity, (3) The motivational feature is completely non-functional."
+  acceptance_criteria:
+    - "When a user completes their daily goal (reaches daily_goal cards studied), last_goal_completion is updated to NOW()"
+    - "Streak calculation works correctly: increments if studied yesterday, resets if gap > 48 hours, maintains if studied today"
+    - "current_streak increments by 1 when user studies on consecutive days"
+    - "longest_streak updates to max(longest_streak, current_streak) when current streak increases"
+    - "Profile page displays accurate current_streak and longest_streak values"
+    - "Leaderboard shows correct current_streak for all users"
+    - "Streak persists across sessions and login/logout cycles"
+    - "Test edge cases: timezone changes, studying at midnight, 48-hour boundary conditions"
+  estimated_time: "4hrs"
+  actual_time: "25min"
+  notes: "ROOT CAUSE IDENTIFIED: update_user_streak() was designed for login checks, not goal completion. When called after goal completion, timestamp was <24h old, so function did nothing. SOLUTION: Moved streak calculation directly into checkAndUpdateDailyGoal() to update at goal-completion time. Now updates last_goal_completion, current_streak, and longest_streak atomically in single transaction."
+  completed_date: "2025-10-07"
+  deployment_url: "https://lexilab-dusky.vercel.app"
+  commit: "6f2eb07"

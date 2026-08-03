@@ -1,0 +1,4649 @@
+[
+    {
+        "word": "Feckless",
+        "distractors": {
+            "synonyms": [
+                "Frivolous",
+                "Lackadaisical",
+                "Indolent",
+                "Apathetic",
+                "Insipid",
+                "Vapid",
+                "Inept"
+            ],
+            "antonyms": [
+                "Meticulous",
+                "Punctilious",
+                "Resolute",
+                "Sagacious",
+                "Prudent",
+                "Vigilant",
+                "Astute"
+            ]
+        }
+    },
+    {
+        "word": "Misanthrope",
+        "distractors": {
+            "synonyms": [
+                "Hermit",
+                "Solitarian",
+                "Cynic",
+                "Skeptic",
+                "Recluse",
+                "Pessimist",
+                "Ascetic"
+            ],
+            "antonyms": [
+                "Optimist",
+                "Extrovert",
+                "Sociable",
+                "Benevolent",
+                "Gregarious",
+                "Convivial",
+                "Generous"
+            ]
+        }
+    },
+    {
+        "word": "Raiment",
+        "distractors": {
+            "synonyms": [
+                "Adornment",
+                "Encasement",
+                "Finery",
+                "Regalia",
+                "Vestige",
+                "Sheathing",
+                "Facade"
+            ],
+            "antonyms": [
+                "Exposure",
+                "Disrobe",
+                "Exfoliation",
+                "Deprivation",
+                "Barrenness",
+                "Denudation",
+                "Unadorned"
+            ]
+        }
+    },
+    {
+        "word": "Bucolic",
+        "distractors": {
+            "synonyms": [
+                "Pastoralist",
+                "Verdant",
+                "Serene",
+                "Arboreal",
+                "Unspoiled",
+                "Rusticating",
+                "Arcane"
+            ],
+            "antonyms": [
+                "Boisterous",
+                "Melancholy",
+                "Gaudy",
+                "Mundane",
+                "Austere",
+                "Turbulent",
+                "Opulent"
+            ]
+        }
+    },
+    {
+        "word": "Colloquial",
+        "distractors": {
+            "synonyms": [
+                "Articulate",
+                "Verbal",
+                "Rhetorical",
+                "Discursive",
+                "Lexical",
+                "Oratorical",
+                "Expressive"
+            ],
+            "antonyms": [
+                "Pedantic",
+                "Bombastic",
+                "Grandiloquent",
+                "Obscure",
+                "Esoteric",
+                "Ambiguous",
+                "Precise"
+            ]
+        }
+    },
+    {
+        "word": "Aphasia",
+        "distractors": {
+            "synonyms": [
+                "Amnesia",
+                "Dyslexia",
+                "Apraxia",
+                "Dysarthria",
+                "Anomia",
+                "Alexia",
+                "Agnosia"
+            ],
+            "antonyms": [
+                "Eloquence",
+                "Articulation",
+                "Clarity",
+                "Comprehension",
+                "Fluency",
+                "Verbalization",
+                "Lucidity"
+            ]
+        }
+    },
+    {
+        "word": "Cynosure",
+        "distractors": {
+            "synonyms": [
+                "Luminary",
+                "Paragon",
+                "Icon",
+                "Prodigy",
+                "Maven",
+                "Doyen",
+                "Standard-bearer"
+            ],
+            "antonyms": [
+                "Wallflower",
+                "Hermit",
+                "Nonentity",
+                "Pariah",
+                "Detractor",
+                "Bystander",
+                "Shadow"
+            ]
+        }
+    },
+    {
+        "word": "Vulpine",
+        "distractors": {
+            "synonyms": [
+                "Canine",
+                "Feline",
+                "Ursine",
+                "Equine",
+                "Bovine",
+                "Serpentine",
+                "Avian"
+            ],
+            "antonyms": [
+                "Honest",
+                "Blunt",
+                "Frank",
+                "Artless",
+                "Guileless",
+                "Naive",
+                "Sincere"
+            ]
+        }
+    },
+    {
+        "word": "Interloper",
+        "distractors": {
+            "synonyms": [
+                "Observer",
+                "Mediator",
+                "Participant",
+                "Spectator",
+                "Collaborator",
+                "Pioneer",
+                "Emissary"
+            ],
+            "antonyms": [
+                "Ally",
+                "Benefactor",
+                "Patron",
+                "Confidant",
+                "Comrade",
+                "Incumbent",
+                "Luminary"
+            ]
+        }
+    },
+    {
+        "word": "Capitulate",
+        "distractors": {
+            "synonyms": [
+                "Concede",
+                "Acquiesce",
+                "Relinquish",
+                "Yield",
+                "Abdicate",
+                "Succumb",
+                "Defer"
+            ],
+            "antonyms": [
+                "Contend",
+                "Defy",
+                "Oppose",
+                "Assail",
+                "Vindicate",
+                "Persist",
+                "Endure"
+            ]
+        }
+    },
+    {
+        "word": "Perspicacious",
+        "distractors": {
+            "synonyms": [
+                "Loquacious",
+                "Audacious",
+                "Veracious",
+                "Efficacious",
+                "Capacious",
+                "Mendacious",
+                "Vivacious"
+            ],
+            "antonyms": [
+                "Obsequious",
+                "Pernicious",
+                "Parsimonious",
+                "Pusillanimous",
+                "Ignominious",
+                "Supercilious",
+                "Laconic"
+            ]
+        }
+    },
+    {
+        "word": "Accrue",
+        "distractors": {
+            "definition": [
+                "To deduct expenses from an account.",
+                "To distribute evenly among several parties.",
+                "To allocate funds for a specific purpose.",
+                "To decrease gradually over a period.",
+                "To make a sudden, large payment."
+            ],
+            "synonyms": [
+                "Disburse",
+                "Diminish",
+                "Expend",
+                "Allocate",
+                "Subtract"
+            ],
+            "antonyms": [
+                "Amass",
+                "Gather",
+                "Collect",
+                "Accumulate",
+                "Hoard"
+            ]
+        }
+    },
+    {
+        "word": "Allay",
+        "distractors": {
+            "definition": [
+                "To make something worse or more intense.",
+                "To cause great excitement or agitation.",
+                "To bring together or unite.",
+                "To confirm or strengthen a belief.",
+                "To carefully plan or arrange."
+            ],
+            "synonyms": [
+                "Incite",
+                "Exacerbate",
+                "Intensify",
+                "Provoke",
+                "Aggregate"
+            ],
+            "antonyms": [
+                "Pacify",
+                "Relieve",
+                "Assuage",
+                "Comfort",
+                "Quell"
+            ]
+        }
+    },
+    {
+        "word": "Cacophonous",
+        "distractors": {
+            "definition": [
+                "Visually chaotic or disordered.",
+                "Having a strong, unpleasant odor.",
+                "Characterized by a lack of clarity or understanding.",
+                "Relating to a sudden, dramatic change.",
+                "Extremely quiet and subtle."
+            ],
+            "synonyms": [
+                "Melodious",
+                "Fragrant",
+                "Turbulent",
+                "Abrasive",
+                "Silent"
+            ],
+            "antonyms": [
+                "Serene",
+                "Symmetrical",
+                "Fragrant",
+                "Clear",
+                "Luminous"
+            ]
+        }
+    },
+    {
+        "word": "Moribund",
+        "distractors": {
+            "definition": [
+                "Gloomy or depressed in spirit.",
+                "Causing death or being fatal.",
+                "Extremely old and ancient.",
+                "Having a sickly or pale appearance.",
+                "Stubbornly resistant to change or authority."
+            ],
+            "synonyms": [
+                "Morbid",
+                "Somber",
+                "Lethargic",
+                "Stagnant",
+                "Pensive"
+            ],
+            "antonyms": [
+                "Immortal",
+                "Nascent",
+                "Cheerful",
+                "Energetic",
+                "Robust"
+            ]
+        }
+    },
+    {
+        "word": "Temporize",
+        "distractors": {
+            "definition": [
+                "To act impulsively without thinking.",
+                "To make a decision quickly and firmly.",
+                "To adjust to changing circumstances over time.",
+                "To establish a temporary solution to a problem.",
+                "To negotiate a peace treaty between warring factions."
+            ],
+            "synonyms": [
+                "Expedite",
+                "Decide",
+                "Hasten",
+                "Conclude",
+                "Advance"
+            ],
+            "antonyms": [
+                "Postpone",
+                "Hesitate",
+                "Procrastinate",
+                "Dilly-dally",
+                "Stall"
+            ]
+        }
+    },
+    {
+        "word": "Assiduous",
+        "distractors": {
+            "definition": [
+                "Characterized by great enthusiasm or eagerness.",
+                "Easily persuaded or influenced.",
+                "Done with great speed or haste.",
+                "Showing a lack of interest or concern.",
+                "Marked by deliberate deception or trickery."
+            ],
+            "synonyms": [
+                "Zealous",
+                "Capricious",
+                "Transient",
+                "Benevolent",
+                "Sagacious"
+            ],
+            "antonyms": [
+                "Perfunctory",
+                "Impetuous",
+                "Fickle",
+                "Lethargic",
+                "Erratic"
+            ]
+        }
+    },
+    {
+        "word": "Desiccate",
+        "distractors": {
+            "definition": [
+                "To soak thoroughly with liquid.",
+                "To preserve by pickling.",
+                "To break down into component parts.",
+                "To infuse with a strong flavor.",
+                "To coat with a protective layer."
+            ],
+            "synonyms": [
+                "Saturate",
+                "Hydrate",
+                "Decompose",
+                "Ferment",
+                "Condense"
+            ],
+            "antonyms": [
+                "Preserve",
+                "Condense",
+                "Fortify",
+                "Deconstruct",
+                "Contaminate"
+            ]
+        }
+    },
+    {
+        "word": "Vituperate",
+        "distractors": {
+            "definition": [
+                "To express strong approval or commendation.",
+                "To give a detailed and thorough explanation.",
+                "To make a difficult situation more severe.",
+                "To speak in a hesitant or ambiguous way.",
+                "To inspire with energy or enthusiasm."
+            ],
+            "synonyms": [
+                "Exonerate",
+                "Exacerbate",
+                "Extol",
+                "Enervate",
+                "Elucidate"
+            ],
+            "antonyms": [
+                "Censure",
+                "Criticize",
+                "Articulate",
+                "Mitigate",
+                "Advocate"
+            ]
+        }
+    },
+    {
+        "word": "Contingency",
+        "distractors": {
+            "definition": [
+                "A predetermined and inevitable outcome.",
+                "A fixed and unchangeable plan.",
+                "An immediate and essential need.",
+                "A deliberate and intentional decision.",
+                "A sudden and unexpected discovery."
+            ],
+            "synonyms": [
+                "Requirement",
+                "Certainty",
+                "Prediction",
+                "Obligation",
+                "Arrangement"
+            ],
+            "antonyms": [
+                "Flexibility",
+                "Indecision",
+                "Spontaneity",
+                "Irrelevance",
+                "Disorder"
+            ]
+        }
+    },
+    {
+        "word": "Captious",
+        "distractors": {
+            "definition": [
+                "Having a tendency to seize or capture forcefully.",
+                "Characterized by sudden and unpredictable changes in mood or behavior.",
+                "Easily deceived or tricked by clever arguments.",
+                "Relating to the act of holding prisoners or captives.",
+                "Expressing an opinion in an overly assertive or dogmatic manner."
+            ],
+            "synonyms": [
+                "Capricious",
+                "Perceptive",
+                "Skeptical",
+                "Vindictive",
+                "Meticulous"
+            ],
+            "antonyms": [
+                "Complacent",
+                "Obsequious",
+                "Magnanimous",
+                "Acquiescent",
+                "Optimistic"
+            ]
+        }
+    },
+    {
+        "word": "Emanate",
+        "distractors": {
+            "definition": [
+                "To absorb or take in a substance.",
+                "To merge or combine distinct elements.",
+                "To solidify or become fixed in place.",
+                "To conceal or hold back from observation.",
+                "To strengthen or intensify an existing condition."
+            ],
+            "synonyms": [
+                "Absorb",
+                "Contain",
+                "Collect",
+                "Withhold",
+                "Suppress"
+            ],
+            "antonyms": [
+                "Radiate",
+                "Project",
+                "Disperse",
+                "Originate",
+                "Exude"
+            ]
+        }
+    },
+    {
+        "word": "Lassitude",
+        "distractors": {
+            "definition": [
+                "A sudden feeling of intense excitement.",
+                "A state of extreme mental clarity and focus.",
+                "A strong desire for adventure and travel.",
+                "A condition of heightened anxiety or nervousness.",
+                "A feeling of deep satisfaction and contentment."
+            ],
+            "synonyms": [
+                "Alacrity",
+                "Vigor",
+                "Exuberance",
+                "Agitation",
+                "Fervor"
+            ],
+            "antonyms": [
+                "Indolence",
+                "Apathy",
+                "Listlessness",
+                "Sluggishness",
+                "Melancholy"
+            ]
+        }
+    },
+    {
+        "word": "Nepotism",
+        "distractors": {
+            "definition": [
+                "A political system where leadership is inherited within a family.",
+                "The practice of bribing officials to gain an unfair advantage.",
+                "Favoritism shown towards those with higher social status or wealth.",
+                "The act of discriminating against individuals based on their race or gender.",
+                "Excessive loyalty to one's own country, often leading to prejudice against others."
+            ],
+            "synonyms": [
+                "Bribery",
+                "Discrimination",
+                "Exploitation",
+                "Sycophancy",
+                "Usurpation"
+            ],
+            "antonyms": [
+                "Accountability",
+                "Diligence",
+                "Transparency",
+                "Integrity",
+                "Autonomy"
+            ]
+        }
+    },
+    {
+        "word": "Diaphanous",
+        "distractors": {
+            "definition": [
+                "Easily broken or shattered due to extreme fragility.",
+                "Having a dense, impenetrable quality that blocks all light.",
+                "Characterized by a strong, pungent aroma.",
+                "Reflecting light brilliantly, creating a dazzling effect.",
+                "Extremely resistant to wear and tear; durable."
+            ],
+            "synonyms": [
+                "Opaque",
+                "Robust",
+                "Vibrant",
+                "Coarse",
+                "Luminescent"
+            ],
+            "antonyms": [
+                "Sheer",
+                "Translucent",
+                "Gossamer",
+                "Brittle",
+                "Porous"
+            ]
+        }
+    },
+    {
+        "word": "Complacent",
+        "distractors": {
+            "definition": [
+                "Feeling intense regret or remorse for past mistakes.",
+                "Displaying a strong desire to achieve more and continuously improve.",
+                "Being overly critical of one's own abilities and achievements.",
+                "Showing extreme caution and meticulousness to avoid any errors.",
+                "Eager to please others and avoid any form of conflict or disagreement."
+            ],
+            "synonyms": [
+                "Content",
+                "Satisfied",
+                "Relaxed",
+                "Apathetic",
+                "Carefree"
+            ],
+            "antonyms": [
+                "Anxious",
+                "Dissatisfied",
+                "Ambitious",
+                "Humble",
+                "Energetic"
+            ]
+        }
+    },
+    {
+        "word": "Complaisant",
+        "distractors": {
+            "definition": [
+                "Expressing dissatisfaction or criticism frequently.",
+                "Known for being overly confident or self-important.",
+                "Reluctant to agree or cooperate with others.",
+                "Characterized by a lack of interest or enthusiasm.",
+                "Having a tendency to avoid social interactions."
+            ],
+            "synonyms": [
+                "Protesting",
+                "Demanding",
+                "Obstinate",
+                "Belligerent",
+                "Uncaring"
+            ],
+            "antonyms": [
+                "Agreeable",
+                "Polite",
+                "Submissive",
+                "Accommodating",
+                "Benevolent"
+            ]
+        }
+    },
+    {
+        "word": "Propinquity",
+        "distractors": {
+            "definition": [
+                "A strong inclination or natural tendency to behave in a certain way.",
+                "The quality of being overly talkative, especially on trivial matters.",
+                "A feeling of deep-seated resentment or ill will.",
+                "The formal rejection of a belief, claim, or course of action.",
+                "An abundance or large quantity of something."
+            ],
+            "synonyms": [
+                "Propensity",
+                "Prosperity",
+                "Antiquity",
+                "Inequity",
+                "Serendipity"
+            ],
+            "antonyms": [
+                "Proximity",
+                "Affinity",
+                "Contiguity",
+                "Congruity",
+                "Adjacency"
+            ]
+        }
+    },
+    {
+        "word": "Exculpatory",
+        "distractors": {
+            "definition": [
+                "Evidence tending to prove guilt.",
+                "Relating to the act of making a formal accusation.",
+                "Serving to confirm or establish blame.",
+                "Indicating a person's involvement in a crime.",
+                "Pertaining to a confession of wrongdoing."
+            ],
+            "synonyms": [
+                "Incriminating",
+                "Accusatory",
+                "Condemnatory",
+                "Culpable",
+                "Punitive"
+            ],
+            "antonyms": [
+                "Vindicating",
+                "Absolving",
+                "Acquitting",
+                "Pardoning",
+                "Justifying"
+            ]
+        }
+    },
+    {
+        "word": "Ductile",
+        "distractors": {
+            "definition": [
+                "Able to be dissolved in liquid.",
+                "Easily broken or shattered.",
+                "Capable of being hammered or pressed into shape without breaking.",
+                "Able to return to its original shape after being stretched.",
+                "Having a rough or uneven surface."
+            ],
+            "synonyms": [
+                "Rigid",
+                "Brittle",
+                "Porous",
+                "Transparent",
+                "Corrosive"
+            ],
+            "antonyms": [
+                "Soft",
+                "Shiny",
+                "Elastic",
+                "Porous",
+                "Translucent"
+            ]
+        }
+    },
+    {
+        "word": "Concomitant",
+        "distractors": {
+            "definition": [
+                "Existing in a state of mutual dependence or reciprocity.",
+                "Occurring as a direct consequence or result of an action.",
+                "Characterized by a sudden and unexpected appearance.",
+                "Relating to events that happen simultaneously but are entirely unrelated.",
+                "A fundamental or essential part of something, rather than an accompanying one."
+            ],
+            "synonyms": [
+                "Subsequent",
+                "Incidental",
+                "Fundamental",
+                "Prevalent",
+                "Consecutive"
+            ],
+            "antonyms": [
+                "Primary",
+                "Intrinsic",
+                "Solitary",
+                "Foregoing",
+                "Interdependent"
+            ]
+        }
+    },
+    {
+        "word": "Importune",
+        "distractors": {
+            "definition": [
+                "To bring goods or services into a country from abroad for sale.",
+                "To delay or postpone an action or decision.",
+                "To explain or clarify something in detail.",
+                "To praise someone excessively or insincerely.",
+                "To acknowledge and accept a difficult situation."
+            ],
+            "synonyms": [
+                "Insist",
+                "Coax",
+                "Solicit",
+                "Urge",
+                "Compel"
+            ],
+            "antonyms": [
+                "Deter",
+                "Dismiss",
+                "Ignore",
+                "Appease",
+                "Concede"
+            ]
+        }
+    },
+    {
+        "word": "Pretentious",
+        "distractors": {
+            "definition": [
+                "Having or showing a strong desire and determination to succeed.",
+                "Extremely careful and precise about details.",
+                "Inclined to be silent or uncommunicative in speech.",
+                "Possessing a natural skill for a particular activity.",
+                "Feeling or showing deep and solemn respect."
+            ],
+            "synonyms": [
+                "Authentic",
+                "Precocious",
+                "Intelligent",
+                "Sincere",
+                "Cautious"
+            ],
+            "antonyms": [
+                "Arrogant",
+                "Pompous",
+                "Insignificant",
+                "Conventional",
+                "Pensive"
+            ]
+        }
+    },
+    {
+        "word": "Unadulterated",
+        "distractors": {
+            "definition": [
+                "Lacking maturity or sophistication.",
+                "Having an unknown or mysterious origin.",
+                "Relating to a person who has not yet reached legal adulthood.",
+                "Something that is overly complicated and difficult to follow.",
+                "A state of being unaccustomed to new surroundings."
+            ],
+            "synonyms": [
+                "Naive",
+                "Simple",
+                "Candid",
+                "Unblemished",
+                "Fundamental"
+            ],
+            "antonyms": [
+                "Sophisticated",
+                "Complex",
+                "Artificial",
+                "Mature",
+                "Ornate"
+            ]
+        }
+    },
+    {
+        "word": "Equanimity",
+        "distractors": {
+            "definition": [
+                "A feeling of intense joy or exhilaration.",
+                "The state of being highly energetic and active.",
+                "A strong desire for fairness and justice.",
+                "The ability to quickly adapt to new environments.",
+                "A sudden feeling of panic or anxiety."
+            ],
+            "synonyms": [
+                "Alacrity",
+                "Sagacity",
+                "Fervor",
+                "Foresight",
+                "Ambition"
+            ],
+            "antonyms": [
+                "Apathy",
+                "Indifference",
+                "Lethargy",
+                "Melancholy",
+                "Ennui"
+            ]
+        }
+    },
+    {
+        "word": "Contravene",
+        "distractors": {
+            "definition": [
+                "To gather together for a meeting",
+                "To come between parties in a dispute",
+                "To strengthen or reinforce a position",
+                "To express strong disapproval or protest",
+                "To provide evidence or support for an argument"
+            ],
+            "synonyms": [
+                "Intervene",
+                "Convene",
+                "Concur",
+                "Covenant",
+                "Contemplate"
+            ],
+            "antonyms": [
+                "Justify",
+                "Challenge",
+                "Disavow",
+                "Undermine",
+                "Recant"
+            ]
+        }
+    },
+    {
+        "word": "Tutelage",
+        "distractors": {
+            "definition": [
+                "A formal speech or address delivered to an audience.",
+                "The act of traveling to different places to learn about them.",
+                "A state of mental confusion or uncertainty.",
+                "A legal document that distributes property after death.",
+                "The official attitude or policy of a government."
+            ],
+            "synonyms": [
+                "Tribute",
+                "Altitude",
+                "Tumult",
+                "Servitude",
+                "Gratitude"
+            ],
+            "antonyms": [
+                "Subordination",
+                "Apprenticeship",
+                "Dominion",
+                "Compliance",
+                "Ignorance"
+            ]
+        }
+    },
+    {
+        "word": "Licentious",
+        "distractors": {
+            "definition": [
+                "Having an official permit to operate or sell a product.",
+                "Possessing great knowledge or scholarly insight.",
+                "Acting in a secretive or stealthy manner.",
+                "Characterized by excessive and foolish talkativeness.",
+                "Relating to the creation and enforcement of laws."
+            ],
+            "synonyms": [
+                "Cautious",
+                "Sophisticated",
+                "Lawful",
+                "Meticulous",
+                "Generous"
+            ],
+            "antonyms": [
+                "Lascivious",
+                "Debauched",
+                "Forbidden",
+                "Rebellious",
+                "Ambiguous"
+            ]
+        }
+    },
+    {
+        "word": "Immanent",
+        "distractors": {
+            "definition": [
+                "Existing outside or independent of the material world.",
+                "Present everywhere at the same time.",
+                "Temporarily residing in a spiritual form.",
+                "A quality that can be easily changed or removed.",
+                "Something that is received or bestowed from an external source."
+            ],
+            "synonyms": [
+                "Eminent",
+                "Pervasive",
+                "Omnipresent",
+                "Apparent",
+                "Permanent"
+            ],
+            "antonyms": [
+                "Fleeting",
+                "Superficial",
+                "Changeable",
+                "Detached",
+                "Observable"
+            ]
+        }
+    },
+    {
+        "word": "Imminent",
+        "distractors": {
+            "definition": [
+                "Likely to occur frequently or repeatedly.",
+                "Difficult to prevent or avoid entirely.",
+                "Happening in the distant and uncertain future.",
+                "Possessing a strong and influential presence.",
+                "Capable of being observed or understood easily."
+            ],
+            "synonyms": [
+                "Sudden",
+                "Constant",
+                "Unavoidable",
+                "Lingering",
+                "Persistent"
+            ],
+            "antonyms": [
+                "Enduring",
+                "Minor",
+                "Unpredictable",
+                "Delayed",
+                "Finished"
+            ]
+        }
+    },
+    {
+        "word": "Dictum",
+        "distractors": {
+            "definition": [
+                "A secret agreement between two parties.",
+                "A lengthy, detailed legal document.",
+                "The act of speaking continuously and loudly.",
+                "A command given by a military leader.",
+                "A sudden, strong feeling or impulse."
+            ],
+            "synonyms": [
+                "Query",
+                "Plea",
+                "Rumor",
+                "Debate",
+                "Gossip"
+            ],
+            "antonyms": [
+                "Conjecture",
+                "Hesitation",
+                "Whisper",
+                "Query",
+                "Disagreement"
+            ]
+        }
+    },
+    {
+        "word": "Abeyance",
+        "distractors": {
+            "definition": [
+                "A strong feeling of dislike or aversion.",
+                "The act of giving up a position, right, or claim.",
+                "A sudden, violent, and often temporary change in a situation.",
+                "The highest point or climax of something.",
+                "A legal claim to another's property as security for a debt."
+            ],
+            "synonyms": [
+                "Persistence",
+                "Activity",
+                "Resumption",
+                "Expedition",
+                "Maintenance"
+            ],
+            "antonyms": [
+                "Hesitation",
+                "Disruption",
+                "Deviation",
+                "Stabilization",
+                "Reinforcement"
+            ]
+        }
+    },
+    {
+        "word": "Obeisance",
+        "distractors": {
+            "definition": [
+                "A sudden, strong feeling of fear or dread.",
+                "A state of complete exhaustion or weariness.",
+                "The act of giving up a position of power or authority.",
+                "A deep and complex understanding of a subject.",
+                "A formal agreement between two or more parties."
+            ],
+            "synonyms": [
+                "Flattery",
+                "Compliance",
+                "Adulation",
+                "Subservience",
+                "Servility"
+            ],
+            "antonyms": [
+                "Apathy",
+                "Indifference",
+                "Hesitation",
+                "Reluctance",
+                "Disagreement"
+            ]
+        }
+    },
+    {
+        "word": "Incorporeal",
+        "distractors": {
+            "definition": [
+                "Unable to be corrected or reformed",
+                "To combine or unite into one body or whole",
+                "Relating to the internal organs of the body",
+                "Having a strong and healthy physical form",
+                "Improper or incorrect in behavior or language"
+            ],
+            "synonyms": [
+                "Immortal",
+                "Invisible",
+                "Imaginary",
+                "Infinite",
+                "Incorrect"
+            ],
+            "antonyms": [
+                "Spiritual",
+                "Mortal",
+                "Visible",
+                "Correct",
+                "Complete"
+            ]
+        }
+    },
+    {
+        "word": "Exhume",
+        "distractors": {
+            "definition": [
+                "To banish someone from their native country.",
+                "To praise someone highly after their death.",
+                "To breathe out a large amount of air.",
+                "To give off a strong and unpleasant smell.",
+                "To place a body into a grave or tomb."
+            ],
+            "synonyms": [
+                "Examine",
+                "Bury",
+                "Condemn",
+                "Extinguish",
+                "Reveal"
+            ],
+            "antonyms": [
+                "Unearth",
+                "Disinter",
+                "Discover",
+                "Conceal",
+                "Animate"
+            ]
+        }
+    },
+    {
+        "word": "Discrete",
+        "distractors": {
+            "definition": [
+                "Continuously connected or flowing.",
+                "Hidden from view or secret.",
+                "Widely dispersed or scattered.",
+                "Composed of identical and uniform parts.",
+                "Growing or changing in a smooth, unnoticeable way."
+            ],
+            "synonyms": [
+                "Continuous",
+                "Integrated",
+                "Hidden",
+                "Uniform",
+                "Abundant"
+            ],
+            "antonyms": [
+                "Separate",
+                "Individual",
+                "Distinct",
+                "Secretive",
+                "Similar"
+            ]
+        }
+    },
+    {
+        "word": "Discreet",
+        "distractors": {
+            "definition": [
+                "Loud and attention-seeking in one's actions",
+                "Openly displaying one's feelings without reservation",
+                "Having distinct and separate parts",
+                "Acting without thought or planning",
+                "Quick to anger or upset by minor things"
+            ],
+            "synonyms": [
+                "Ostentatious",
+                "Reckless",
+                "Garrulous",
+                "Boisterous",
+                "Impulsive"
+            ],
+            "antonyms": [
+                "Reserved",
+                "Prudent",
+                "Tactful",
+                "Subtle",
+                "Circumspect"
+            ]
+        }
+    },
+    {
+        "word": "Sonority",
+        "distractors": {
+            "definition": [
+                "The ability of a material to reflect sound waves efficiently.",
+                "A state of complete silence or absence of noise.",
+                "The study of sound and its properties.",
+                "The clarity and distinctness of spoken words.",
+                "A sudden, loud, and jarring noise."
+            ],
+            "synonyms": [
+                "Clarity",
+                "Volume",
+                "Articulation",
+                "Pitch",
+                "Rhythm"
+            ],
+            "antonyms": [
+                "Silence",
+                "Discord",
+                "Monotony",
+                "Harshness",
+                "Faintness"
+            ]
+        }
+    },
+    {
+        "word": "Jurisprudence",
+        "distractors": {
+            "definition": [
+                "The enforcement of laws by a judicial body.",
+                "The practice of negotiating legal settlements.",
+                "A system of government based on religious principles.",
+                "The legislative process of creating new statutes.",
+                "The study of international relations and treaties."
+            ],
+            "synonyms": [
+                "Legislation",
+                "Adjudication",
+                "Litigation",
+                "Regulation",
+                "Pleading"
+            ],
+            "antonyms": [
+                "Anarchy",
+                "Lawlessness",
+                "Arbitrariness",
+                "Disregard for law",
+                "Impunity"
+            ]
+        }
+    },
+    {
+        "word": "Redolent",
+        "distractors": {
+            "definition": [
+                "Having a reddish color or hue.",
+                "Lacking any distinct smell or aroma.",
+                "Causing a feeling of deep regret.",
+                "Easily broken or shattered.",
+                "Marked by slowness or inactivity."
+            ],
+            "synonyms": [
+                "Odorless",
+                "Putrid",
+                "Insipid",
+                "Faint",
+                "Muted"
+            ],
+            "antonyms": [
+                "Fragrant",
+                "Aromatic",
+                "Evocative",
+                "Suggestive",
+                "Perfumed"
+            ]
+        }
+    },
+    {
+        "word": "Educe",
+        "distractors": {
+            "definition": [
+                "To bring to an end or terminate.",
+                "To make something simpler or less complex.",
+                "To combine different elements into a unified whole.",
+                "To replace an old idea or method with a new one.",
+                "To introduce a new concept or principle."
+            ],
+            "synonyms": [
+                "Instill",
+                "Suppress",
+                "Implant",
+                "Conceal",
+                "Disseminate"
+            ],
+            "antonyms": [
+                "Infer",
+                "Deduce",
+                "Elicit",
+                "Extract",
+                "Derive"
+            ]
+        }
+    },
+    {
+        "word": "Preempt",
+        "distractors": {
+            "definition": [
+                "To postpone an action or decision.",
+                "To encourage others to take the first step.",
+                "To mediate a dispute between parties.",
+                "To carefully plan future events without acting.",
+                "To ignore a potential problem until it arises."
+            ],
+            "synonyms": [
+                "Permit",
+                "Follow",
+                "Concede",
+                "Propose",
+                "Instigate"
+            ],
+            "antonyms": [
+                "Forestall",
+                "Override",
+                "Impede",
+                "Anticipate",
+                "Supersede"
+            ]
+        }
+    },
+    {
+        "word": "Subterfuge",
+        "distractors": {
+            "definition": [
+                "An underground passage used for concealment or escape.",
+                "A forceful seizure of governmental control.",
+                "The act of openly confronting an adversary.",
+                "A state of great confusion and disorder.",
+                "A feeling of deep sympathy for another's suffering."
+            ],
+            "synonyms": [
+                "Confrontation",
+                "Benevolence",
+                "Coercion",
+                "Negotiation",
+                "Endurance"
+            ],
+            "antonyms": [
+                "Trickery",
+                "Chaos",
+                "Silence",
+                "Deceit",
+                "Mystery"
+            ]
+        }
+    },
+    {
+        "word": "Miscegenation",
+        "distractors": {
+            "definition": [
+                "A government policy promoting racial purity within a nation.",
+                "The practice of separating people based on their ethnic background or race.",
+                "The belief that one's own race is superior to all others.",
+                "The process of cultural assimilation among different social groups.",
+                "Marriage between individuals of different social or economic classes."
+            ],
+            "synonyms": [
+                "Segregation",
+                "Discrimination",
+                "Bigotry",
+                "Exclusion",
+                "Homogeneity"
+            ],
+            "antonyms": [
+                "Assimilation",
+                "Tolerance",
+                "Unison",
+                "Diversity",
+                "Coexistence"
+            ]
+        }
+    },
+    {
+        "word": "Unwonted",
+        "distractors": {
+            "definition": [
+                "Not showing proper respect",
+                "Lacking enthusiasm or spirit",
+                "Done without careful thought",
+                "Feeling uncertain or hesitant",
+                "Not having enough of something"
+            ],
+            "synonyms": [
+                "Unnecessary",
+                "Unreliable",
+                "Unrestrained",
+                "Unwavering",
+                "Unconcerned"
+            ],
+            "antonyms": [
+                "Predictable",
+                "Adequate",
+                "Obvious",
+                "Required",
+                "Accepted"
+            ]
+        }
+    },
+    {
+        "word": "Redundancy",
+        "distractors": {
+            "definition": [
+                "A state of being extremely important or crucial.",
+                "The process of simplifying complex information.",
+                "A feeling of being overwhelmed by too much information.",
+                "The act of making something more efficient and streamlined.",
+                "A sudden and unexpected shortage of resources."
+            ],
+            "synonyms": [
+                "Conciseness",
+                "Brevity",
+                "Essentiality",
+                "Uniqueness",
+                "Scarcity"
+            ],
+            "antonyms": [
+                "Superfluity",
+                "Duplication",
+                "Excess",
+                "Repetition",
+                "Surplus"
+            ]
+        }
+    },
+    {
+        "word": "Abjure",
+        "distractors": {
+            "definition": [
+                "To make a solemn promise or oath.",
+                "To strongly urge or command someone.",
+                "To grant pardon or forgiveness.",
+                "To extol or praise enthusiastically.",
+                "To affirm a belief publicly."
+            ],
+            "synonyms": [
+                "Avow",
+                "Espouse",
+                "Affirm",
+                "Uphold",
+                "Profess"
+            ],
+            "antonyms": [
+                "Forswear",
+                "Recant",
+                "Disavow",
+                "Censure",
+                "Repudiate"
+            ]
+        }
+    },
+    {
+        "word": "Tenacious",
+        "distractors": {
+            "definition": [
+                "Easily influenced or swayed by others.",
+                "Quick to abandon a task or goal.",
+                "Characterized by a lack of firmness or resolve.",
+                "Tending to avoid conflict or confrontation.",
+                "Possessing a keen sense of observation."
+            ],
+            "synonyms": [
+                "Malleable",
+                "Pliant",
+                "Vacillating",
+                "Erratic",
+                "Acquiescent"
+            ],
+            "antonyms": [
+                "Arrogant",
+                "Aloof",
+                "Frivolous",
+                "Obsequious",
+                "Garrulous"
+            ]
+        }
+    },
+    {
+        "word": "Nefarious",
+        "distractors": {
+            "definition": [
+                "Extremely cautious and careful in decision-making.",
+                "Having a charming and persuasive manner.",
+                "Lacking in energy or enthusiasm; sluggish.",
+                "Characterized by great financial wealth or prosperity.",
+                "Tending to inspire awe or admiration."
+            ],
+            "synonyms": [
+                "Noble",
+                "Benevolent",
+                "Virtuous",
+                "Exemplary",
+                "Righteous"
+            ],
+            "antonyms": [
+                "Ambiguous",
+                "Dubious",
+                "Capricious",
+                "Vague",
+                "Opaque"
+            ]
+        }
+    },
+    {
+        "word": "Phlegmatic",
+        "distractors": {
+            "definition": [
+                "Easily agitated or upset.",
+                "Characterized by a quick temper.",
+                "Having an overly enthusiastic personality.",
+                "Prone to impulsive and reckless behavior.",
+                "Displaying a strong desire for attention."
+            ],
+            "synonyms": [
+                "Animated",
+                "Fervent",
+                "Turbulent",
+                "Passionate",
+                "Vivacious"
+            ],
+            "antonyms": [
+                "Apathetic",
+                "Indifferent",
+                "Composed",
+                "Stoic",
+                "Unresponsive"
+            ]
+        }
+    },
+    {
+        "word": "Exigency",
+        "distractors": {
+            "definition": [
+                "A feeling of intense longing or desire.",
+                "A detailed and thorough explanation of a complex topic.",
+                "A state of emotional calm and peacefulness.",
+                "An unnecessary or superfluous item or action.",
+                "A sudden, strong feeling of relief after a period of stress."
+            ],
+            "synonyms": [
+                "Apathy",
+                "Equanimity",
+                "Superfluity",
+                "Elation",
+                "Indolence"
+            ],
+            "antonyms": [
+                "Emergency",
+                "Necessity",
+                "Cruciality",
+                "Predicament",
+                "Imminence"
+            ]
+        }
+    },
+    {
+        "word": "Adjudicate",
+        "distractors": {
+            "definition": [
+                "To declare something publicly and formally.",
+                "To carefully analyze evidence and arguments.",
+                "To mediate a dispute between two parties.",
+                "To recommend a course of action after investigation.",
+                "To formally establish a new law or rule."
+            ],
+            "synonyms": [
+                "Mediate",
+                "Legislate",
+                "Advocate",
+                "Negotiate",
+                "Contemplate"
+            ],
+            "antonyms": [
+                "Confuse",
+                "Disregard",
+                "Postpone",
+                "Abstain",
+                "Incite"
+            ]
+        }
+    },
+    {
+        "word": "Undulant",
+        "distractors": {
+            "definition": [
+                "Moving with a jerky, irregular motion.",
+                "Characterized by a sudden, intense burst of energy.",
+                "Having a rough, abrasive surface.",
+                "Emitting a low, continuous hum.",
+                "Changing rapidly and unpredictably."
+            ],
+            "synonyms": [
+                "Vibrating",
+                "Fluctuating",
+                "Glimmering",
+                "Pulsating",
+                "Shifting"
+            ],
+            "antonyms": [
+                "Abrupt",
+                "Unwavering",
+                "Rigid",
+                "Stagnant",
+                "Stationary"
+            ]
+        }
+    },
+    {
+        "word": "Peripatetic",
+        "distractors": {
+            "definition": [
+                "Feeling or expressing sorrow or pity",
+                "Extremely careful and precise about details",
+                "Relating to the outer boundary or edge of an area",
+                "Engaged in deep philosophical thought while remaining still",
+                "A follower of Plato's philosophical school"
+            ],
+            "synonyms": [
+                "Pathetic",
+                "Pedantic",
+                "Perfunctory",
+                "Pensive",
+                "Peripheral"
+            ],
+            "antonyms": [
+                "Energetic",
+                "Spontaneous",
+                "Indolent",
+                "Dogmatic",
+                "Exuberant"
+            ]
+        }
+    },
+    {
+        "word": "Emolument",
+        "distractors": {
+            "definition": [
+                "A deeply felt emotional connection or bond.",
+                "A state of being overly emotional or sentimental.",
+                "The act of preparing a body for burial or preservation.",
+                "A sudden, strong feeling of excitement or enthusiasm.",
+                "A formal document granting a special right or privilege."
+            ],
+            "synonyms": [
+                "Obligation",
+                "Prestige",
+                "Endorsement",
+                "Sanction",
+                "Turbulence"
+            ],
+            "antonyms": [
+                "Gratuity",
+                "Stipend",
+                "Perquisite",
+                "Accrual",
+                "Remuneration"
+            ]
+        }
+    },
+    {
+        "word": "Refulgent",
+        "distractors": {
+            "definition": [
+                "To be widely known and respected.",
+                "Having an unpleasant, stale odor.",
+                "Characterized by extreme poverty or squalor.",
+                "Exhibiting a strong, unyielding will.",
+                "Marked by deep thought or contemplation."
+            ],
+            "synonyms": [
+                "Magnificent",
+                "Opulent",
+                "Exquisite",
+                "Profound",
+                "Sagacious"
+            ],
+            "antonyms": [
+                "Squalid",
+                "Morose",
+                "Vapid",
+                "Pernicious",
+                "Turbulent"
+            ]
+        }
+    },
+    {
+        "word": "Amnesty",
+        "distractors": {
+            "definition": [
+                "A formal declaration of war between nations.",
+                "A legal process for reviewing judicial decisions.",
+                "A period of compulsory military service for citizens.",
+                "The act of granting diplomatic immunity to foreign officials.",
+                "A government's policy of economic sanctions against another country."
+            ],
+            "synonyms": [
+                "Indictment",
+                "Conviction",
+                "Persecution",
+                "Reprimand",
+                "Sentence"
+            ],
+            "antonyms": [
+                "Absolution",
+                "Clemency",
+                "Pardon",
+                "Reconciliation",
+                "Acquittal"
+            ]
+        }
+    },
+    {
+        "word": "Sardonic",
+        "distractors": {
+            "definition": [
+                "Expressing sincere regret or apology.",
+                "Characterized by excessive flattery or praise.",
+                "Pertaining to a state of profound sadness or melancholy.",
+                "Indicating a feeling of deep respect and admiration.",
+                "Relating to a tendency to be overly trusting and naive."
+            ],
+            "synonyms": [
+                "Amiable",
+                "Sincere",
+                "Optimistic",
+                "Benevolent",
+                "Grateful"
+            ],
+            "antonyms": [
+                "Caustic",
+                "Acrimonious",
+                "Scathing",
+                "Cynical",
+                "Derisive"
+            ]
+        }
+    },
+    {
+        "word": "Peruse",
+        "distractors": {
+            "definition": [
+                "To glance over quickly and superficially.",
+                "To write a detailed summary of a text.",
+                "To memorize a passage word for word.",
+                "To debate a topic vigorously in a group.",
+                "To illustrate a concept with visual aids."
+            ],
+            "synonyms": [
+                "Skim",
+                "Scan",
+                "Glance",
+                "Annotate",
+                "Recite"
+            ],
+            "antonyms": [
+                "Compose",
+                "Forget",
+                "Simplify",
+                "Fabricate",
+                "Conceal"
+            ]
+        }
+    },
+    {
+        "word": "Pontificate",
+        "distractors": {
+            "definition": [
+                "To construct a temporary bridge or walkway.",
+                "To formally introduce a new law or policy.",
+                "To engage in deep, introspective meditation.",
+                "To make a solemn promise or vow.",
+                "To carefully examine and analyze a complex issue."
+            ],
+            "synonyms": [
+                "Collaborate",
+                "Investigate",
+                "Mediate",
+                "Proclaim",
+                "Deliberate"
+            ],
+            "antonyms": [
+                "Inquire",
+                "Understate",
+                "Conciliate",
+                "Endorse",
+                "Apologize"
+            ]
+        }
+    },
+    {
+        "word": "Wizened",
+        "distractors": {
+            "definition": [
+                "Full of wisdom; very knowledgeable.",
+                "Having magical powers; enchanted.",
+                "Energetic and lively despite old age.",
+                "Possessing a keen sense of humor.",
+                "Bright and shiny; polished."
+            ],
+            "synonyms": [
+                "Wise",
+                "Agile",
+                "Vibrant",
+                "Luminous",
+                "Robust"
+            ],
+            "antonyms": [
+                "Naive",
+                "Energetic",
+                "Flourishing",
+                "Enlightened",
+                "Unblemished"
+            ]
+        }
+    },
+    {
+        "word": "Philanthropy",
+        "distractors": {
+            "definition": [
+                "The study of human societies and cultures.",
+                "A system of philosophical thought focusing on moral principles.",
+                "The practice of predicting future events through supernatural means.",
+                "A deep appreciation for art and beauty.",
+                "The systematic collection and classification of objects."
+            ],
+            "synonyms": [
+                "Diligence",
+                "Prudence",
+                "Optimism",
+                "Resilience",
+                "Fortitude"
+            ],
+            "antonyms": [
+                "Indifference",
+                "Apathy",
+                "Pessimism",
+                "Timidity",
+                "Skepticism"
+            ]
+        }
+    },
+    {
+        "word": "Abstruse",
+        "distractors": {
+            "definition": [
+                "Easily understood by all; simple.",
+                "Relating to a sudden, violent upheaval.",
+                "Characterized by superficiality or shallowness.",
+                "Acting with great skill and cleverness.",
+                "Having a tendency to avoid social contact."
+            ],
+            "synonyms": [
+                "Clear",
+                "Apparent",
+                "Shallow",
+                "Straightforward",
+                "Commonplace"
+            ],
+            "antonyms": [
+                "Complicated",
+                "Mysterious",
+                "Obscure",
+                "Profound",
+                "Incomprehensible"
+            ]
+        }
+    },
+    {
+        "word": "Postprandial",
+        "distractors": {
+            "definition": [
+                "occurring before a meal",
+                "related to the main course of a meal",
+                "describing a state of hunger",
+                "pertaining to the preparation of food",
+                "happening during the act of eating"
+            ],
+            "synonyms": [
+                "preprandial",
+                "digestive",
+                "gastronomic",
+                "satiated",
+                "alimentary"
+            ],
+            "antonyms": [
+                "fasting",
+                "hungry",
+                "nourishing",
+                "gourmet",
+                "gastric"
+            ]
+        }
+    },
+    {
+        "word": "Extirpation",
+        "distractors": {
+            "definition": [
+                "The careful cultivation of rare plant species.",
+                "The process of extracting a component from a mixture.",
+                "The detailed examination of an object's outer surface.",
+                "The act of extending one's influence over a territory.",
+                "The gradual decay and deterioration of an organism."
+            ],
+            "synonyms": [
+                "Preservation",
+                "Restoration",
+                "Cultivation",
+                "Extraction",
+                "Dispersal"
+            ],
+            "antonyms": [
+                "Annihilation",
+                "Obliteration",
+                "Extermination",
+                "Decimation",
+                "Demolition"
+            ]
+        }
+    },
+    {
+        "word": "Nubile",
+        "distractors": {
+            "definition": [
+                "Relating to clouds or overcast skies.",
+                "Having a noble or aristocratic character.",
+                "Agile and flexible, able to move quickly and easily.",
+                "Inexperienced or new to a particular activity.",
+                "Vague or lacking a distinct form."
+            ],
+            "synonyms": [
+                "Innocent",
+                "Delicate",
+                "Juvenile",
+                "Naive",
+                "Cherubic"
+            ],
+            "antonyms": [
+                "Sophisticated",
+                "Worldly",
+                "Opinionated",
+                "Reserved",
+                "Betrothed"
+            ]
+        }
+    },
+    {
+        "word": "Vacuous",
+        "distractors": {
+            "definition": [
+                "Full of intense emotion or passion.",
+                "Characterized by excessive talkativeness without substance.",
+                "Displaying great intellectual depth and insight.",
+                "Easily deceived or manipulated due to naivety.",
+                "Prone to sudden and unpredictable changes in mood."
+            ],
+            "synonyms": [
+                "Gregarious",
+                "Profound",
+                "Verbose",
+                "Sardonic",
+                "Apathetic"
+            ],
+            "antonyms": [
+                "Shallow",
+                "Frivolous",
+                "Ponderous",
+                "Obtuse",
+                "Voluminous"
+            ]
+        }
+    },
+    {
+        "word": "Asperity",
+        "distractors": {
+            "definition": [
+                "A state of profound intellectual insight.",
+                "A feeling of deep and sincere regret.",
+                "A sudden, unpredictable change in direction.",
+                "A lack of clarity or transparency.",
+                "A condition of extreme financial hardship."
+            ],
+            "synonyms": [
+                "Acumen",
+                "Agitation",
+                "Ambiguity",
+                "Adversity",
+                "Animosity"
+            ],
+            "antonyms": [
+                "Prosperity",
+                "Docility",
+                "Equanimity",
+                "Alacrity",
+                "Reverence"
+            ]
+        }
+    },
+    {
+        "word": "Pusillanimous",
+        "distractors": {
+            "definition": [
+                "Excessively talkative, especially on trivial matters.",
+                "Having an insatiable desire for power or control.",
+                "Characterized by extreme care and precision in details.",
+                "Given to complaining or grumbling constantly.",
+                "Showing great generosity and forgiveness, especially toward a rival."
+            ],
+            "synonyms": [
+                "Magnanimous",
+                "Parsimonious",
+                "Ubiquitous",
+                "Gregarious",
+                "Querulous"
+            ],
+            "antonyms": [
+                "Belligerent",
+                "Meticulous",
+                "Sagacious",
+                "Capricious",
+                "Obsequious"
+            ]
+        }
+    },
+    {
+        "word": "Iconoclast",
+        "distractors": {
+            "definition": [
+                "A person who meticulously preserves ancient religious artifacts.",
+                "An expert in the field of religious history and symbolism.",
+                "A leader who inspires unwavering devotion among their followers.",
+                "Someone who strictly adheres to established traditions and beliefs.",
+                "An individual known for their exceptional skill in creating religious art."
+            ],
+            "synonyms": [
+                "Conformist",
+                "Admirer",
+                "Traditionalist",
+                "Follower",
+                "Devotee"
+            ],
+            "antonyms": [
+                "Dissenter",
+                "Rebel",
+                "Maverick",
+                "Nonconformist",
+                "Critic"
+            ]
+        }
+    },
+    {
+        "word": "Foist",
+        "distractors": {
+            "definition": [
+                "To lift or raise something heavy with great effort",
+                "To boast loudly and publicly about one's achievements",
+                "To create a counterfeit item with the intent to deceive",
+                "To clench one's hand tightly into a ball, often in anger",
+                "To prevent or hinder the progress of a plan or person"
+            ],
+            "synonyms": [
+                "Hoist",
+                "Steal",
+                "Request",
+                "Celebrate",
+                "Conceal"
+            ],
+            "antonyms": [
+                "Impose",
+                "Suggest",
+                "Complain",
+                "Abandon",
+                "Relinquish"
+            ]
+        }
+    },
+    {
+        "word": "Castigate",
+        "distractors": {
+            "definition": [
+                "To investigate a situation thoroughly",
+                "To remove someone from a group or society",
+                "To predict the future using formal methods",
+                "To build a large and fortified structure",
+                "To officially approve or sanction"
+            ],
+            "synonyms": [
+                "Exacerbate",
+                "Capitulate",
+                "Elucidate",
+                "Mitigate",
+                "Instigate"
+            ],
+            "antonyms": [
+                "Ignore",
+                "Pacify",
+                "Vindicate",
+                "Console",
+                "Deliberate"
+            ]
+        }
+    },
+    {
+        "word": "Calumniate",
+        "distractors": {
+            "definition": [
+                "To praise someone excessively for their achievements.",
+                "To meticulously analyze a complex problem.",
+                "To provide financial assistance to those in need.",
+                "To offer a sincere apology for a past offense.",
+                "To cause great joy or amusement through performance."
+            ],
+            "synonyms": [
+                "Applaud",
+                "Laud",
+                "Commend",
+                "Exalt",
+                "Vindicate"
+            ],
+            "antonyms": [
+                "Denigrate",
+                "Disparage",
+                "Censure",
+                "Condemn",
+                "Reprimand"
+            ]
+        }
+    },
+    {
+        "word": "Remonstrance",
+        "distractors": {
+            "definition": [
+                "A formal expression of gratitude or thanks.",
+                "A nostalgic recollection of past events.",
+                "A sudden, strong feeling of relief.",
+                "A detailed explanation or analysis of a complex issue.",
+                "A legal document requesting a review of a court decision."
+            ],
+            "synonyms": [
+                "Acclaim",
+                "Endorsement",
+                "Commendation",
+                "Sanction",
+                "Ratification"
+            ],
+            "antonyms": [
+                "Complaint",
+                "Dispute",
+                "Denunciation",
+                "Censure",
+                "Reproach"
+            ]
+        }
+    },
+    {
+        "word": "Incursion",
+        "distractors": {
+            "definition": [
+                "A subtle, non-aggressive entry into a restricted area.",
+                "A prolonged military occupation of conquered territory.",
+                "A formal agreement between two opposing forces to cease hostilities.",
+                "The peaceful migration of a population into a new region.",
+                "A diplomatic mission aimed at preventing international conflict."
+            ],
+            "synonyms": [
+                "Ceasefire",
+                "Diplomacy",
+                "Exodus",
+                "Fortification",
+                "Conciliation"
+            ],
+            "antonyms": [
+                "Assault",
+                "Aggression",
+                "Invasion",
+                "Foray",
+                "Encroachment"
+            ]
+        }
+    },
+    {
+        "word": "Exonerate",
+        "distractors": {
+            "definition": [
+                "To make something appear more important or significant.",
+                "To punish someone severely for a wrongdoing.",
+                "To remove a burden or difficulty from someone.",
+                "To provide evidence that someone is guilty of a crime.",
+                "To praise someone highly for an achievement."
+            ],
+            "synonyms": [
+                "Implicate",
+                "Censure",
+                "Reprimand",
+                "Forgive",
+                "Condone"
+            ],
+            "antonyms": [
+                "Commend",
+                "Deter",
+                "Mitigate",
+                "Obfuscate",
+                "Punish"
+            ]
+        }
+    },
+    {
+        "word": "Complicity",
+        "distractors": {
+            "definition": [
+                "The state of being completely absorbed in thought or meditation.",
+                "A condition of perfect harmony and agreement among a group.",
+                "The act of openly resisting or challenging an established authority.",
+                "The quality of being remarkably simple and easy to understand.",
+                "A feeling of intense gratitude or thankfulness."
+            ],
+            "synonyms": [
+                "Partnership",
+                "Alliance",
+                "Unanimity",
+                "Harmony",
+                "Association"
+            ],
+            "antonyms": [
+                "Aloofness",
+                "Dissension",
+                "Autonomy",
+                "Purity",
+                "Nonchalance"
+            ]
+        }
+    },
+    {
+        "word": "Decimate",
+        "distractors": {
+            "definition": [
+                "To divide into ten equal parts.",
+                "To make a precise and final decision.",
+                "To celebrate a ten-year milestone.",
+                "To remove the uppermost layer of something.",
+                "To meticulously count every tenth item."
+            ],
+            "synonyms": [
+                "Disperse",
+                "Dilute",
+                "Subdue",
+                "Weaken",
+                "Fragment"
+            ],
+            "antonyms": [
+                "Eradicate",
+                "Obliterate",
+                "Annihilate",
+                "Undermine",
+                "Suppress"
+            ]
+        }
+    },
+    {
+        "word": "Sedulous",
+        "distractors": {
+            "definition": [
+                "Tending to cause sleep or drowsiness.",
+                "Easily persuaded or influenced.",
+                "Marked by a lack of energy or enthusiasm.",
+                "Characterized by excessive pride or arrogance.",
+                "Full of sudden, intense emotion or passion."
+            ],
+            "synonyms": [
+                "Energetic",
+                "Meticulous",
+                "Zealous",
+                "Vigilant",
+                "Spirited"
+            ],
+            "antonyms": [
+                "Hasty",
+                "Frivolous",
+                "Impulsive",
+                "Capricious",
+                "Perfunctory"
+            ]
+        }
+    },
+    {
+        "word": "Magniloquent",
+        "distractors": {
+            "definition": [
+                "Speaking in a modest, understated, or simple manner.",
+                "Using language that is intentionally ambiguous or evasive.",
+                "Characterized by an inability to articulate thoughts clearly.",
+                "Expressing oneself with extreme brevity and conciseness.",
+                "Having a tendency to speak only when absolutely necessary."
+            ],
+            "synonyms": [
+                "Eloquent",
+                "Articulate",
+                "Loquacious",
+                "Succinct",
+                "Reticent"
+            ],
+            "antonyms": [
+                "Verbose",
+                "Ornate",
+                "Ponderous",
+                "Inarticulate",
+                "Garrulous"
+            ]
+        }
+    },
+    {
+        "word": "Fractious",
+        "distractors": {
+            "definition": [
+                "Easily broken or shattered.",
+                "Characterized by a strong desire for wealth.",
+                "Full of boundless energy and enthusiasm.",
+                "Tending to be overly meticulous or precise.",
+                "Marked by extreme secrecy or stealth."
+            ],
+            "synonyms": [
+                "Fragile",
+                "Fickle",
+                "Furtive",
+                "Fastidious",
+                "Factious"
+            ],
+            "antonyms": [
+                "Industrious",
+                "Benevolent",
+                "Jovial",
+                "Punctilious",
+                "Gregarious"
+            ]
+        }
+    },
+    {
+        "word": "Conjugal",
+        "distractors": {
+            "definition": [
+                "Pertaining to a legal contract or agreement.",
+                "Describing a close, non-romantic friendship.",
+                "Relating to the shared ancestry or lineage of a family.",
+                "Associated with formal ceremonies or rituals.",
+                "Indicating a deep spiritual or emotional bond between individuals."
+            ],
+            "synonyms": [
+                "Fraternal",
+                "Familial",
+                "Amatory",
+                "Domestic",
+                "Communal"
+            ],
+            "antonyms": [
+                "Solitary",
+                "Independent",
+                "Individualistic",
+                "Unilateral",
+                "Impersonal"
+            ]
+        }
+    },
+    {
+        "word": "Desuetude",
+        "distractors": {
+            "definition": [
+                "A state of extreme poverty or destitution.",
+                "The act of persuading someone to abandon a course of action.",
+                "A feeling of profound sadness or melancholy.",
+                "A formal legal proceeding or lawsuit.",
+                "A dessert-like confection made from sweetened fruit."
+            ],
+            "synonyms": [
+                "Decrepitude",
+                "Destitution",
+                "Solitude",
+                "Depravity",
+                "Despair"
+            ],
+            "antonyms": [
+                "Prominence",
+                "Innovation",
+                "Vigor",
+                "Restoration",
+                "Celebration"
+            ]
+        }
+    },
+    {
+        "word": "Specious",
+        "distractors": {
+            "definition": [
+                "Having a lot of space; roomy",
+                "Relating to a particular species or type",
+                "Valuable or precious, like a rare coin",
+                "Extremely detailed and specific",
+                "Speaking in a hesitant or uncertain manner"
+            ],
+            "synonyms": [
+                "Spacious",
+                "Suspicious",
+                "Persuasive",
+                "Special",
+                "Sincere"
+            ],
+            "antonyms": [
+                "Vague",
+                "Complicated",
+                "Unpopular",
+                "Inaccurate",
+                "Negative"
+            ]
+        }
+    },
+    {
+        "word": "Miscreant",
+        "distractors": {
+            "definition": [
+                "A person who is often misunderstood or misinterpreted.",
+                "Someone who makes frequent errors or mistakes.",
+                "An individual who lacks proper social graces or etiquette.",
+                "A person who holds unorthodox or heretical beliefs.",
+                "One who is exceptionally skilled at a particular craft or art."
+            ],
+            "synonyms": [
+                "Benefactor",
+                "Innovator",
+                "Eccentric",
+                "Mentor",
+                "Luminary"
+            ],
+            "antonyms": [
+                "Advocate",
+                "Critic",
+                "Follower",
+                "Conformist",
+                "Visionary"
+            ]
+        }
+    },
+    {
+        "word": "Ignominious",
+        "distractors": {
+            "definition": [
+                "Causing widespread admiration and respect.",
+                "Displaying a lack of knowledge or education.",
+                "Characterized by an intense desire for wealth.",
+                "Relating to a secret or hidden undertaking.",
+                "Marked by excessive pride or self-importance."
+            ],
+            "synonyms": [
+                "Illustrious",
+                "Benevolent",
+                "Resplendent",
+                "Clandestine",
+                "Assiduous"
+            ],
+            "antonyms": [
+                "Lamentable",
+                "Pernicious",
+                "Reprehensible",
+                "Miserable",
+                "Obscure"
+            ]
+        }
+    },
+    {
+        "word": "Credulous",
+        "distractors": {
+            "definition": [
+                "Inclined to doubt or question everything.",
+                "Having a strong belief or faith in a particular doctrine.",
+                "Careful and precise in one's actions and judgments.",
+                "Relating to the establishment or maintenance of financial credit.",
+                "Demanding absolute proof or evidence before accepting an idea."
+            ],
+            "synonyms": [
+                "Skeptical",
+                "Wary",
+                "Astute",
+                "Discerning",
+                "Cynical"
+            ],
+            "antonyms": [
+                "Trusting",
+                "Na\u00efve",
+                "Optimistic",
+                "Accepting",
+                "Unquestioning"
+            ]
+        }
+    },
+    {
+        "word": "Enervate",
+        "distractors": {
+            "definition": [
+                "To fill with great enthusiasm and vigor.",
+                "To make a situation more complicated or difficult.",
+                "To provide with a source of power or strength.",
+                "To stimulate and excite the senses.",
+                "To cause confusion or bewilderment."
+            ],
+            "synonyms": [
+                "Invigorate",
+                "Bolster",
+                "Exacerbate",
+                "Animate",
+                "Fortify"
+            ],
+            "antonyms": [
+                "Ameliorate",
+                "Propel",
+                "Sustain",
+                "Rectify",
+                "Cultivate"
+            ]
+        }
+    },
+    {
+        "word": "Diffident",
+        "distractors": {
+            "definition": [
+                "Tending to scatter or spread widely.",
+                "Marked by great enthusiasm or zeal.",
+                "Easily deceived or tricked.",
+                "Showing careful and wise judgment.",
+                "Expressing strong disapproval or criticism."
+            ],
+            "synonyms": [
+                "Ebullient",
+                "Gregarious",
+                "Audacious",
+                "Assertive",
+                "Arrogant"
+            ],
+            "antonyms": [
+                "Reserved",
+                "Humble",
+                "Cautious",
+                "Apprehensive",
+                "Reticent"
+            ]
+        }
+    },
+    {
+        "word": "Superfluous",
+        "distractors": {
+            "definition": [
+                "Of exceptional quality or extent.",
+                "Possessing great power or influence.",
+                "Having a shallow or superficial understanding.",
+                "Flowing smoothly or continuously.",
+                "Extremely complex and difficult to understand."
+            ],
+            "synonyms": [
+                "Superior",
+                "Superficial",
+                "Abundant",
+                "Copious",
+                "Elaborate"
+            ],
+            "antonyms": [
+                "Inadequate",
+                "Minimal",
+                "Simple",
+                "Redundant",
+                "Ordinary"
+            ]
+        }
+    },
+    {
+        "word": "Impecunious",
+        "distractors": {
+            "definition": [
+                "Not subject to change or variation; constant.",
+                "Unable to be pleased or satisfied; insatiable.",
+                "Having no flaws or defects; perfect.",
+                "Lacking moral principles; unprincipled.",
+                "Acting or done quickly without thought or care; impulsive."
+            ],
+            "synonyms": [
+                "Impetuous",
+                "Impeccable",
+                "Imperious",
+                "Imperturbable",
+                "Impudent"
+            ],
+            "antonyms": [
+                "Indolent",
+                "Infallible",
+                "Implicit",
+                "Ingenious",
+                "Invulnerable"
+            ]
+        }
+    },
+    {
+        "word": "Indignant",
+        "distractors": {
+            "definition": [
+                "Feeling great joy or pleasure.",
+                "Showing extreme shyness or modesty.",
+                "Characterized by a lack of interest or enthusiasm.",
+                "Eager to please or gain approval.",
+                "Deeply regretful or remorseful."
+            ],
+            "synonyms": [
+                "Melancholy",
+                "Blissful",
+                "Triumphant",
+                "Apprehensive",
+                "Complacent"
+            ],
+            "antonyms": [
+                "Outraged",
+                "Resentful",
+                "Furious",
+                "Exasperated",
+                "Hostile"
+            ]
+        }
+    },
+    {
+        "word": "Indigent",
+        "distractors": {
+            "definition": [
+                "A person who is lazy and avoids work.",
+                "Someone who is extremely wealthy but stingy.",
+                "A person who is highly skilled in a particular craft.",
+                "One who is rebellious and disobedient to authority.",
+                "A person who is always complaining."
+            ],
+            "synonyms": [
+                "Profligate",
+                "Miserly",
+                "Extravagant",
+                "Avaricious",
+                "Ostentatious"
+            ],
+            "antonyms": [
+                "Benevolent",
+                "Content",
+                "Industrious",
+                "Frugal",
+                "Charitable"
+            ]
+        }
+    },
+    {
+        "word": "Lugubrious",
+        "distractors": {
+            "definition": [
+                "Characterized by excessive cheerfulness",
+                "Having a dazzling or brilliant quality",
+                "Marked by awkwardness or clumsiness in movement",
+                "Inclined to talk excessively and tediously",
+                "Overly concerned with minor details and precision"
+            ],
+            "synonyms": [
+                "Jovial",
+                "Vivacious",
+                "Boisterous",
+                "Effervescent",
+                "Gregarious"
+            ],
+            "antonyms": [
+                "Taciturn",
+                "Ambiguous",
+                "Perfunctory",
+                "Fastidious",
+                "Ephemeral"
+            ]
+        }
+    },
+    {
+        "word": "Plethora",
+        "distractors": {
+            "definition": [
+                "A sudden, strong feeling of excitement.",
+                "A hidden or secret supply of resources.",
+                "A state of extreme mental confusion.",
+                "An urgent and critical decision.",
+                "A small, insufficient quantity of something."
+            ],
+            "synonyms": [
+                "Scarcity",
+                "Dearth",
+                "Paucity",
+                "Shortage",
+                "Lack"
+            ],
+            "antonyms": [
+                "Abundance",
+                "Profusion",
+                "Surplus",
+                "Plenitude",
+                "Copiousness"
+            ]
+        }
+    },
+    {
+        "word": "Interdict",
+        "distractors": {
+            "definition": [
+                "To introduce or initiate a new policy",
+                "To mediate a conflict between parties",
+                "To interpret ambiguous legal documents",
+                "To predict an outcome based on evidence",
+                "To make a formal request or appeal"
+            ],
+            "synonyms": [
+                "Sanction",
+                "Advocate",
+                "Endorse",
+                "Facilitate",
+                "Ratify"
+            ],
+            "antonyms": [
+                "Dispute",
+                "Question",
+                "Challenge",
+                "Censure",
+                "Inquire"
+            ]
+        }
+    },
+    {
+        "word": "Schism",
+        "distractors": {
+            "definition": [
+                "A formal treaty or agreement between two opposing groups.",
+                "A deep, narrow gorge with steep, rocky sides.",
+                "A philosophical principle regarding the nature of existence.",
+                "A sudden, overwhelming feeling of panic or dread.",
+                "A system of government controlled by a religious body."
+            ],
+            "synonyms": [
+                "Consensus",
+                "Alliance",
+                "Conspiracy",
+                "Heresy",
+                "Debate"
+            ],
+            "antonyms": [
+                "Rupture",
+                "Disagreement",
+                "Faction",
+                "Stalemate",
+                "Indifference"
+            ]
+        }
+    },
+    {
+        "word": "Meretricious",
+        "distractors": {
+            "definition": [
+                "Extremely careful and precise.",
+                "Relating to or characteristic of a mother.",
+                "Characterized by deep thought or contemplation.",
+                "Easily deceived or cheated; gullible.",
+                "Having a strong desire for wealth and possessions."
+            ],
+            "synonyms": [
+                "Meticulous",
+                "Beneficial",
+                "Authentic",
+                "Prudent",
+                "Scrupulous"
+            ],
+            "antonyms": [
+                "Showy",
+                "Tawdry",
+                "Ostentatious",
+                "Gaudy",
+                "Specious"
+            ]
+        }
+    },
+    {
+        "word": "Tenet",
+        "distractors": {
+            "definition": [
+                "A person who occupies land or property by lease or rent.",
+                "The general meaning, sense, or impression of something spoken or written.",
+                "A long, narrow piece of land extending out into a body of water.",
+                "A strong personal opinion or conviction, often held without firm evidence.",
+                "The period during which an office or position is held."
+            ],
+            "synonyms": [
+                "Opinion",
+                "Hypothesis",
+                "Regulation",
+                "Custom",
+                "Assumption"
+            ],
+            "antonyms": [
+                "Doubt",
+                "Skepticism",
+                "Heresy",
+                "Renunciation",
+                "Disagreement"
+            ]
+        }
+    },
+    {
+        "word": "Predilection",
+        "distractors": {
+            "definition": [
+                "A strong feeling of dislike or aversion towards something.",
+                "A state of being hesitant or undecided.",
+                "A tendency to anticipate future events.",
+                "A sudden, unexpected turn of events.",
+                "A formal accusation or condemnation."
+            ],
+            "synonyms": [
+                "Detachment",
+                "Aversion",
+                "Indifference",
+                "Impartiality",
+                "Hesitation"
+            ],
+            "antonyms": [
+                "Penchant",
+                "Propensity",
+                "Inclination",
+                "Partiality",
+                "Fondness"
+            ]
+        }
+    },
+    {
+        "word": "Pedantic",
+        "distractors": {
+            "definition": [
+                "Concerned with grand theories rather than specific facts.",
+                "Showing an exaggerated sense of self-importance or arrogance.",
+                "Characterized by a lack of emotional expression or apathy.",
+                "Having a strong inclination towards charitable acts.",
+                "Easily confused or prone to making errors."
+            ],
+            "synonyms": [
+                "Eloquent",
+                "Altruistic",
+                "Spontaneous",
+                "Optimistic",
+                "Proficient"
+            ],
+            "antonyms": [
+                "Ambiguous",
+                "Cautious",
+                "Impartial",
+                "Gregarious",
+                "Convivial"
+            ]
+        }
+    },
+    {
+        "word": "Efficacious",
+        "distractors": {
+            "definition": [
+                "Having a profound emotional impact.",
+                "Characterized by a strong desire to please others.",
+                "Able to be easily understood or explained.",
+                "Showing great attention to detail.",
+                "Requiring little effort or resources."
+            ],
+            "synonyms": [
+                "Efficient",
+                "Energetic",
+                "Expedient",
+                "Empowering",
+                "Exact"
+            ],
+            "antonyms": [
+                "Incompetent",
+                "Deficient",
+                "Obsolete",
+                "Erroneous",
+                "Cumbersome"
+            ]
+        }
+    },
+    {
+        "word": "Opprobrium",
+        "distractors": {
+            "definition": [
+                "A feeling of intense joy or elation.",
+                "A state of complete mental clarity and understanding.",
+                "An act of extreme generosity or benevolence.",
+                "A sudden, strong desire or impulse.",
+                "A formal agreement or treaty between nations."
+            ],
+            "synonyms": [
+                "Lamentation",
+                "Tribulation",
+                "Animosity",
+                "Dejection",
+                "Remorse"
+            ],
+            "antonyms": [
+                "Contentment",
+                "Jubilation",
+                "Affluence",
+                "Prosperity",
+                "Benevolence"
+            ]
+        }
+    },
+    {
+        "word": "Venal",
+        "distractors": {
+            "definition": [
+                "Relating to veins or the venous system.",
+                "Deserving of punishment or criticism.",
+                "Characterized by a strong desire for revenge.",
+                "Able to be bought or sold; marketable.",
+                "Having a tendency to cause harm or evil."
+            ],
+            "synonyms": [
+                "Vindictive",
+                "Pernicious",
+                "Culpable",
+                "Spiteful",
+                "Callous"
+            ],
+            "antonyms": [
+                "Benevolent",
+                "Magnanimous",
+                "Sagacious",
+                "Diligent",
+                "Altruistic"
+            ]
+        }
+    },
+    {
+        "word": "Venial",
+        "distractors": {
+            "definition": [
+                "Deserving of severe condemnation.",
+                "Causing significant and lasting harm.",
+                "Relating to the sale of goods or services.",
+                "Requiring immediate and drastic intervention.",
+                "Characterized by a persistent lack of moral principles."
+            ],
+            "synonyms": [
+                "Egregious",
+                "Grave",
+                "Criminal",
+                "Unforgivable",
+                "Corrupt"
+            ],
+            "antonyms": [
+                "Innocent",
+                "Pristine",
+                "Flawless",
+                "Exemplary",
+                "Righteous"
+            ]
+        }
+    },
+    {
+        "word": "Misogyny",
+        "distractors": {
+            "definition": [
+                "A strong dislike or prejudice against foreigners.",
+                "An irrational fear or hatred of men.",
+                "The belief that one gender is inherently superior to the other.",
+                "A deep-seated aversion to marriage or commitment.",
+                "Hostility towards people of other religions or beliefs."
+            ],
+            "synonyms": [
+                "Xenophobia",
+                "Misandry",
+                "Bigotry",
+                "Racism",
+                "Chauvinism"
+            ],
+            "antonyms": [
+                "Philanthropy",
+                "Altruism",
+                "Empathy",
+                "Benevolence",
+                "Equality"
+            ]
+        }
+    },
+    {
+        "word": "Overt",
+        "distractors": {
+            "definition": [
+                "Done in a hidden or secret way.",
+                "Marked by subtle hints rather than direct statements.",
+                "Characterized by excessive enthusiasm or emotion.",
+                "Requiring great effort or physical exertion.",
+                "Easily persuaded or influenced."
+            ],
+            "synonyms": [
+                "Covert",
+                "Subtle",
+                "Implicit",
+                "Ambiguous",
+                "Cryptic"
+            ],
+            "antonyms": [
+                "Vague",
+                "Indirect",
+                "Obscure",
+                "Reserved",
+                "Elusive"
+            ]
+        }
+    },
+    {
+        "word": "Absolve",
+        "distractors": {
+            "definition": [
+                "To declare someone guilty of a fault or crime.",
+                "To impose a punishment or penalty on an offender.",
+                "To take full responsibility for a mistake or error.",
+                "To make a difficult situation easier to manage.",
+                "To strongly criticize someone for their actions."
+            ],
+            "synonyms": [
+                "Condemn",
+                "Blame",
+                "Punish",
+                "Accuse",
+                "Reprove"
+            ],
+            "antonyms": [
+                "Exonerate",
+                "Acquit",
+                "Pardon",
+                "Mitigate",
+                "Justify"
+            ]
+        }
+    },
+    {
+        "word": "Vociferous",
+        "distractors": {
+            "definition": [
+                "Fierce and savagely aggressive.",
+                "Eating or wanting large quantities of food.",
+                "Having a pleasant or melodious singing voice.",
+                "Speaking in a secretive or conspiratorial whisper.",
+                "Inclined to talk a great deal; talkative."
+            ],
+            "synonyms": [
+                "Eloquent",
+                "Garrulous",
+                "Ferocious",
+                "Aggressive",
+                "Persuasive"
+            ],
+            "antonyms": [
+                "Polite",
+                "Shy",
+                "Agreeable",
+                "Harmonious",
+                "Inarticulate"
+            ]
+        }
+    },
+    {
+        "word": "Querulous",
+        "distractors": {
+            "definition": [
+                "Tending to ask questions or raise doubts; inquisitive.",
+                "Extremely talkative and chatty, especially on trivial matters.",
+                "Shaky or trembling, as from nervousness or weakness.",
+                "Possessing a brave and noble spirit; courageous.",
+                "Feeling or showing deep and solemn respect."
+            ],
+            "synonyms": [
+                "Inquisitive",
+                "Cautious",
+                "Boisterous",
+                "Eloquent",
+                "Pensive"
+            ],
+            "antonyms": [
+                "Silent",
+                "Taciturn",
+                "Obedient",
+                "Dubious",
+                "Lethargic"
+            ]
+        }
+    },
+    {
+        "word": "Obsequious",
+        "distractors": {
+            "definition": [
+                "Showing a lack of respect or reverence.",
+                "Characterized by a strong desire to dominate others.",
+                "Having an intense and often uncritical admiration.",
+                "Reluctant to express one's true feelings or opinions.",
+                "Quick to take offense or easily irritated."
+            ],
+            "synonyms": [
+                "Aloof",
+                "Belligerent",
+                "Imperious",
+                "Skeptical",
+                "Benevolent"
+            ],
+            "antonyms": [
+                "Submissive",
+                "Compliant",
+                "Meek",
+                "Docile",
+                "Yielding"
+            ]
+        }
+    },
+    {
+        "word": "Puissant",
+        "distractors": {
+            "definition": [
+                "Easily swayed or influenced by others.",
+                "Displaying keen intelligence and wit in conversation.",
+                "Having a delicate or fragile physical constitution.",
+                "Characterized by a reserved and humble demeanor.",
+                "Possessing subtle and hidden charm or appeal."
+            ],
+            "synonyms": [
+                "Sagacious",
+                "Affluent",
+                "Eloquent",
+                "Venerable",
+                "Dexterous"
+            ],
+            "antonyms": [
+                "Boisterous",
+                "Ostentatious",
+                "Innocuous",
+                "Meticulous",
+                "Furtive"
+            ]
+        }
+    },
+    {
+        "word": "Admonitory",
+        "distractors": {
+            "definition": [
+                "Expressing enthusiastic praise or admiration.",
+                "Relating to financial or monetary matters.",
+                "Required by rules or laws; mandatory.",
+                "Tending to cause disagreement or argument.",
+                "Serving to observe and keep a record of something."
+            ],
+            "synonyms": [
+                "Complimentary",
+                "Laudatory",
+                "Approving",
+                "Encouraging",
+                "Supportive"
+            ],
+            "antonyms": [
+                "Cautionary",
+                "Reproving",
+                "Warning",
+                "Rebuking",
+                "Scolding"
+            ]
+        }
+    },
+    {
+        "word": "Acuity",
+        "distractors": {
+            "definition": [
+                "A strong aversion or dislike towards something.",
+                "The ability to recover quickly from difficulties.",
+                "A state of intense and prolonged suffering.",
+                "The quality of being easily influenced or persuaded.",
+                "The act of making something clear or easy to understand."
+            ],
+            "synonyms": [
+                "Apathy",
+                "Lethargy",
+                "Bluntness",
+                "Confusion",
+                "Indifference"
+            ],
+            "antonyms": [
+                "Discernment",
+                "Sagacity",
+                "Keenness",
+                "Astuteness",
+                "Perceptiveness"
+            ]
+        }
+    },
+    {
+        "word": "Obsequies",
+        "distractors": {
+            "definition": [
+                "A display of excessive obedience or servility.",
+                "A ceremony marking a significant personal achievement.",
+                "A formal declaration of principles or beliefs.",
+                "The act of delaying or postponing an important decision.",
+                "A period of extended fasting and penance."
+            ],
+            "synonyms": [
+                "Homage",
+                "Adulation",
+                "Veneration",
+                "Eulogy",
+                "Deference"
+            ],
+            "antonyms": [
+                "Inauguration",
+                "Festivity",
+                "Commencement",
+                "Jubilation",
+                "Rebirth"
+            ]
+        }
+    },
+    {
+        "word": "Perquisite",
+        "distractors": {
+            "definition": [
+                "A mandatory tax or levy imposed by the government.",
+                "A sudden, strong feeling of excitement or joy.",
+                "A minor flaw or imperfection in an otherwise perfect item.",
+                "A formal request or demand for something.",
+                "A difficult or challenging task that requires significant effort."
+            ],
+            "synonyms": [
+                "Obligation",
+                "Detriment",
+                "Impediment",
+                "Hardship",
+                "Liability"
+            ],
+            "antonyms": [
+                "Bonus",
+                "Gratuity",
+                "Allowance",
+                "Fringe benefit",
+                "Entitlement"
+            ]
+        }
+    },
+    {
+        "word": "Surrogate",
+        "distractors": {
+            "definition": [
+                "A sudden, strong desire or impulse.",
+                "To overcome with a feeling of great awe or wonder.",
+                "A person who is excessively talkative about trivial matters.",
+                "To give up a right, claim, or privilege voluntarily.",
+                "A severe and sudden destructive event."
+            ],
+            "synonyms": [
+                "Delegate",
+                "Representative",
+                "Appointee",
+                "Successor",
+                "Assistant"
+            ],
+            "antonyms": [
+                "Predecessor",
+                "Originator",
+                "Commander",
+                "Opponent",
+                "Beneficiary"
+            ]
+        }
+    },
+    {
+        "word": "Anodyne",
+        "distractors": {
+            "definition": [
+                "A potent stimulant that excites the senses.",
+                "A statement intended to provoke strong disagreement or controversy.",
+                "A feeling of intense and sudden physical pain.",
+                "A complex and often confusing philosophical concept.",
+                "A substance that causes severe allergic reactions or discomfort."
+            ],
+            "synonyms": [
+                "Pungent",
+                "Caustic",
+                "Belligerent",
+                "Provocative",
+                "Abrasive"
+            ],
+            "antonyms": [
+                "Tranquil",
+                "Calming",
+                "Sedative",
+                "Gentle",
+                "Soothing"
+            ]
+        }
+    },
+    {
+        "word": "Superannuated",
+        "distractors": {
+            "definition": [
+                "Possessing exceptional intelligence or skill.",
+                "Receiving a yearly bonus or award for service.",
+                "Having supernatural or paranormal abilities.",
+                "Extremely wise and respected due to advanced age.",
+                "A type of celestial body that has exhausted its fuel."
+            ],
+            "synonyms": [
+                "Superfluous",
+                "Venerable",
+                "Superior",
+                "Superlative",
+                "Mature"
+            ],
+            "antonyms": [
+                "Subordinate",
+                "Inferior",
+                "Inexperienced",
+                "Essential",
+                "Temporary"
+            ]
+        }
+    },
+    {
+        "word": "Poignant",
+        "distractors": {
+            "definition": [
+                "Causing a strong feeling of anger or frustration.",
+                "Characterized by extreme cleverness or intellectual depth.",
+                "Producing a sharp, irritating sensation, especially of smell.",
+                "Marked by a complete lack of feeling or emotional response.",
+                "Indicative of great enthusiasm and lively spirits."
+            ],
+            "synonyms": [
+                "Joyful",
+                "Indifferent",
+                "Confusing",
+                "Amusing",
+                "Unimportant"
+            ],
+            "antonyms": [
+                "Touching",
+                "Sorrowful",
+                "Moving",
+                "Heartbreaking",
+                "Melancholy"
+            ]
+        }
+    },
+    {
+        "word": "Wreak",
+        "distractors": {
+            "definition": [
+                "To twist or distort out of natural shape.",
+                "To mend or restore something broken.",
+                "To construct or build something new.",
+                "To gather or harvest a crop.",
+                "To carefully arrange or organize items."
+            ],
+            "synonyms": [
+                "Repair",
+                "Prevent",
+                "Alleviate",
+                "Soothe",
+                "Conserve"
+            ],
+            "antonyms": [
+                "Inflict",
+                "Cause",
+                "Perpetrate",
+                "Unleash",
+                "Exacerbate"
+            ]
+        }
+    },
+    {
+        "word": "Apposite",
+        "distractors": {
+            "definition": [
+                "Relating to an opposing or contrasting idea.",
+                "Having a strong desire or craving for something.",
+                "Marked by indifference or a lack of emotion.",
+                "Characterized by careful and thorough attention to detail.",
+                "Skillful or quick in learning; naturally talented."
+            ],
+            "synonyms": [
+                "Opposite",
+                "Apathetic",
+                "Precise",
+                "Adept",
+                "Punctual"
+            ],
+            "antonyms": [
+                "Opposed",
+                "Indifferent",
+                "Inexpert",
+                "Ambiguous",
+                "Extravagant"
+            ]
+        }
+    },
+    {
+        "word": "Chary",
+        "distractors": {
+            "definition": [
+                "Eager to please; amiable.",
+                "Full of charm and charisma.",
+                "Given to excessive talking; garrulous.",
+                "Generous and benevolent.",
+                "Having a strong, distinctive flavor."
+            ],
+            "synonyms": [
+                "Benevolent",
+                "Charming",
+                "Bold",
+                "Talkative",
+                "Enthusiastic"
+            ],
+            "antonyms": [
+                "Cautious",
+                "Wary",
+                "Guarded",
+                "Hesitant",
+                "Suspicious"
+            ]
+        }
+    },
+    {
+        "word": "Munificent",
+        "distractors": {
+            "definition": [
+                "Relating to a city or its governing body.",
+                "Extremely beautiful and impressive in appearance.",
+                "Holding a position of great power or influence.",
+                "Possessing exceptional intelligence or talent.",
+                "Expressing sorrow or grief in a formal way."
+            ],
+            "synonyms": [
+                "Magnificent",
+                "Meticulous",
+                "Affluent",
+                "Eloquent",
+                "Prudent"
+            ],
+            "antonyms": [
+                "Generous",
+                "Bountiful",
+                "Lavish",
+                "Wasteful",
+                "Humble"
+            ]
+        }
+    },
+    {
+        "word": "Prodigal",
+        "distractors": {
+            "definition": [
+                "Showing great skill or talent.",
+                "Having an excessive desire for wealth.",
+                "Reluctant to spend money or use resources.",
+                "Acting in a cautious and careful manner.",
+                "Quick to forgive or show mercy."
+            ],
+            "synonyms": [
+                "Frugal",
+                "Thrifty",
+                "Economical",
+                "Parsimonious",
+                "Stingy"
+            ],
+            "antonyms": [
+                "Wasteful",
+                "Extravagant",
+                "Profligate",
+                "Spendthrift",
+                "Lavish"
+            ]
+        }
+    },
+    {
+        "word": "Cognoscenti",
+        "distractors": {
+            "definition": [
+                "Individuals who are highly opinionated but lack deep understanding.",
+                "A group of people sharing common ideas or beliefs.",
+                "Those who are just beginning to explore a new subject.",
+                "People known for their innovative and original thinking.",
+                "A secret society dedicated to the preservation of ancient traditions."
+            ],
+            "synonyms": [
+                "Amateurs",
+                "Apprentices",
+                "Dabblers",
+                "Neophytes",
+                "Laypersons"
+            ],
+            "antonyms": [
+                "Curators",
+                "Educators",
+                "Academics",
+                "Historians",
+                "Artisans"
+            ]
+        }
+    },
+    {
+        "word": "Benignant",
+        "distractors": {
+            "definition": [
+                "Tending to cause severe harm or damage",
+                "Characterized by strong, unyielding resolve",
+                "Marked by extreme poverty or destitution",
+                "Having a tendency to deceive or mislead others",
+                "Strictly adhering to moral or religious principles"
+            ],
+            "synonyms": [
+                "Malignant",
+                "Indignant",
+                "Rigorous",
+                "Acrimonious",
+                "Duplicitous"
+            ],
+            "antonyms": [
+                "Gracious",
+                "Compassionate",
+                "Philanthropic",
+                "Lenient",
+                "Propitious"
+            ]
+        }
+    },
+    {
+        "word": "Demur",
+        "distractors": {
+            "definition": [
+                "To enthusiastically agree to a proposal.",
+                "To make a solemn promise or vow.",
+                "To speak with great confidence and authority.",
+                "To move quickly and decisively toward a goal.",
+                "To carefully consider options without expressing an opinion."
+            ],
+            "synonyms": [
+                "Assent",
+                "Concur",
+                "Affirm",
+                "Sanction",
+                "Comply"
+            ],
+            "antonyms": [
+                "Object",
+                "Balk",
+                "Quibble",
+                "Protest",
+                "Scruple"
+            ]
+        }
+    },
+    {
+        "word": "Demure",
+        "distractors": {
+            "definition": [
+                "Bold and assertive in manner.",
+                "Loud and attention-seeking.",
+                "Ostentatiously showy or flashy.",
+                "Having an air of sophisticated confidence.",
+                "Quick to anger; easily irritated."
+            ],
+            "synonyms": [
+                "Audacious",
+                "Flamboyant",
+                "Gregarious",
+                "Haughty",
+                "Boisterous"
+            ],
+            "antonyms": [
+                "Meek",
+                "Timid",
+                "Reticent",
+                "Submissive",
+                "Aloof"
+            ]
+        }
+    },
+    {
+        "word": "Erudite",
+        "distractors": {
+            "definition": [
+                "A person who is highly skilled in physical combat.",
+                "Someone who is prone to making hasty or ill-considered decisions.",
+                "Characterized by excessive pride or arrogance.",
+                "Relating to the study of ancient artifacts and civilizations.",
+                "Having a tendency to isolate oneself from social interaction."
+            ],
+            "synonyms": [
+                "Articulate",
+                "Eloquent",
+                "Perceptive",
+                "Discerning",
+                "Insightful"
+            ],
+            "antonyms": [
+                "Frivolous",
+                "Imprudent",
+                "Gullible",
+                "Uncouth",
+                "Pedantic"
+            ]
+        }
+    },
+    {
+        "word": "Plenary",
+        "distractors": {
+            "definition": [
+                "Pertaining to a detailed plan or blueprint.",
+                "Relating to a preliminary or preparatory stage.",
+                "Describing a situation of severe shortage or scarcity.",
+                "Characterized by a solemn and formal oath or promise.",
+                "A meeting or assembly held irregularly or on an as-needed basis."
+            ],
+            "synonyms": [
+                "Partial",
+                "Fragmentary",
+                "Limited",
+                "Provisional",
+                "Perfunctory"
+            ],
+            "antonyms": [
+                "Absolute",
+                "Comprehensive",
+                "Unanimous",
+                "Mandatory",
+                "Integral"
+            ]
+        }
+    },
+    {
+        "word": "Cognition",
+        "distractors": {
+            "definition": [
+                "The capacity for intense emotional experience.",
+                "An involuntary physical reaction to a stimulus.",
+                "The ability to form deep social bonds and connections.",
+                "The study of the physical structure and organs of the brain.",
+                "A sudden, unreasoned insight or gut feeling."
+            ],
+            "synonyms": [
+                "Emotion",
+                "Sensation",
+                "Intuition",
+                "Empathy",
+                "Instinct"
+            ],
+            "antonyms": [
+                "Apathy",
+                "Physicality",
+                "Forgetfulness",
+                "Distraction",
+                "Impulsivity"
+            ]
+        }
+    },
+    {
+        "word": "Ebullient",
+        "distractors": {
+            "definition": [
+                "Showing intense and often angry emotion.",
+                "Characterized by a strong desire to avoid activity or exertion.",
+                "Having a tendency to be melancholy or depressed.",
+                "Marked by deep thought or serious reflection.",
+                "Displaying a calm and composed demeanor even under pressure."
+            ],
+            "synonyms": [
+                "Turbulent",
+                "Fervent",
+                "Belligerent",
+                "Impulsive",
+                "Boisterous"
+            ],
+            "antonyms": [
+                "Indifferent",
+                "Taciturn",
+                "Complacent",
+                "Stoic",
+                "Pensive"
+            ]
+        }
+    },
+    {
+        "word": "Tortuous",
+        "distractors": {
+            "definition": [
+                "Causing extreme pain or suffering",
+                "Related to a legal wrongdoing or civil wrong",
+                "Moving in a slow and sluggish manner, like a tortoise",
+                "Characterized by a harsh and grating sound",
+                "Excessively emotional or sentimental"
+            ],
+            "synonyms": [
+                "Painful",
+                "Agonizing",
+                "Difficult",
+                "Slow",
+                "Cruel"
+            ],
+            "antonyms": [
+                "Pleasant",
+                "Easy",
+                "Fast",
+                "Honest",
+                "Kind"
+            ]
+        }
+    },
+    {
+        "word": "Sacrosanct",
+        "distractors": {
+            "definition": [
+                "Too complex or abstract to be understood by ordinary people.",
+                "Capable of being easily influenced or changed.",
+                "Relating to a sacred oath or promise.",
+                "Marked by extreme or excessive devotion to a cause.",
+                "Requiring a sacrifice or offering to appease."
+            ],
+            "synonyms": [
+                "Pious",
+                "Venerable",
+                "Unquestionable",
+                "Reverent",
+                "Consecrated"
+            ],
+            "antonyms": [
+                "Irreverent",
+                "Blasphemous",
+                "Materialistic",
+                "Temporal",
+                "Unethical"
+            ]
+        }
+    },
+    {
+        "word": "Husbandry",
+        "distractors": {
+            "definition": [
+                "The state of being married.",
+                "The art of maintaining a comfortable home.",
+                "The careful management of a household budget.",
+                "A formal agreement or contract.",
+                "The traditional duties of a husband."
+            ],
+            "synonyms": [
+                "Matrimony",
+                "Domesticity",
+                "Frugality",
+                "Homemaking",
+                "Partnership"
+            ],
+            "antonyms": [
+                "Divorce",
+                "Disunity",
+                "Extravagance",
+                "Indifference",
+                "Selfishness"
+            ]
+        }
+    },
+    {
+        "word": "Renege",
+        "distractors": {
+            "definition": [
+                "To restore something to its original condition.",
+                "To express deep regret or remorse for an action.",
+                "To formally acknowledge a debt or obligation.",
+                "To complain loudly and persistently about a situation.",
+                "To delay making a decision or taking action."
+            ],
+            "synonyms": [
+                "Endorse",
+                "Affirm",
+                "Commend",
+                "Negotiate",
+                "Instigate"
+            ],
+            "antonyms": [
+                "Forgive",
+                "Overlook",
+                "Postpone",
+                "Inquire",
+                "Dismiss"
+            ]
+        }
+    },
+    {
+        "word": "Exacerbate",
+        "distractors": {
+            "definition": [
+                "To lessen the intensity of a conflict or problem.",
+                "To carefully analyze and understand a complex issue.",
+                "To bring a difficult situation to a swift and definitive end.",
+                "To introduce a new element that complicates a process.",
+                "To restore something to its original, unblemished state."
+            ],
+            "synonyms": [
+                "Alleviate",
+                "Mitigate",
+                "Ameliorate",
+                "Rectify",
+                "Remedy"
+            ],
+            "antonyms": [
+                "Intensify",
+                "Aggravate",
+                "Complicate",
+                "Magnify",
+                "Perpetuate"
+            ]
+        }
+    },
+    {
+        "word": "Voluble",
+        "distractors": {
+            "definition": [
+                "Easily influenced or swayed by others.",
+                "Capable of being rolled or turned smoothly.",
+                "Full of energy and enthusiasm; vibrant.",
+                "Having a strong, deep, and resonant sound.",
+                "Characterized by a strong desire to acquire wealth."
+            ],
+            "synonyms": [
+                "Articulate",
+                "Eloquent",
+                "Expressive",
+                "Persuasive",
+                "Animated"
+            ],
+            "antonyms": [
+                "Mute",
+                "Contemplative",
+                "Hesitant",
+                "Diffident",
+                "Stoic"
+            ]
+        }
+    },
+    {
+        "word": "Sensuous",
+        "distractors": {
+            "definition": [
+                "Pertaining to deep emotional or sentimental experiences.",
+                "Primarily concerned with rational thought and intellectual pursuits.",
+                "Highly responsive to external stimuli; easily affected or offended.",
+                "Characterized by a strong desire for physical pleasure and gratification.",
+                "Based on observation or experience rather than theory."
+            ],
+            "synonyms": [
+                "Emotional",
+                "Intellectual",
+                "Sensitive",
+                "Sentimental",
+                "Perceptive"
+            ],
+            "antonyms": [
+                "Insensitive",
+                "Unimaginative",
+                "Dispassionate",
+                "Apathetic",
+                "Practical"
+            ]
+        }
+    },
+    {
+        "word": "Calumny",
+        "distractors": {
+            "definition": [
+                "A sudden and disastrous event.",
+                "A feeling of deep regret or guilt.",
+                "Excessive pride or self-confidence.",
+                "Intense hatred or hostility.",
+                "A formal accusation of a crime."
+            ],
+            "synonyms": [
+                "Invective",
+                "Animosity",
+                "Conspiracy",
+                "Reproach",
+                "Censure"
+            ],
+            "antonyms": [
+                "Slander",
+                "Defamation",
+                "Aspersion",
+                "Vilification",
+                "Obloquy"
+            ]
+        }
+    },
+    {
+        "word": "Fecund",
+        "distractors": {
+            "definition": [
+                "Relating to financial matters or money",
+                "Extremely happy and joyful",
+                "Lacking in seriousness or importance",
+                "Secretive and done in a clandestine manner",
+                "Having a foul or rotten smell"
+            ],
+            "synonyms": [
+                "Feeble",
+                "Secondary",
+                "Barren",
+                "Sterile",
+                "Moribund"
+            ],
+            "antonyms": [
+                "Fruitful",
+                "Prolific",
+                "Productive",
+                "Abundant",
+                "Vibrant"
+            ]
+        }
+    },
+    {
+        "word": "Niggling",
+        "distractors": {
+            "definition": [
+                "A profound and complex philosophical concept.",
+                "A feeling of intense joy or exhilaration.",
+                "Describing something vast and immeasurable.",
+                "An action performed with great precision and care.",
+                "A grand and important detail or concern."
+            ],
+            "synonyms": [
+                "Momentous",
+                "Significant",
+                "Substantial",
+                "Crucial",
+                "Profound"
+            ],
+            "antonyms": [
+                "Bothersome",
+                "Irritating",
+                "Petty",
+                "Trivial",
+                "Fussy"
+            ]
+        }
+    },
+    {
+        "word": "Ubiquitous",
+        "distractors": {
+            "definition": [
+                "Difficult to find or locate.",
+                "Appearing suddenly and without warning.",
+                "Extremely rare or uncommon.",
+                "Existing only in specific, isolated places.",
+                "Having a profound and lasting impact."
+            ],
+            "synonyms": [
+                "Ephemeral",
+                "Obscure",
+                "Sporadic",
+                "Isolated",
+                "Conspicuous"
+            ],
+            "antonyms": [
+                "Pervasive",
+                "Prevalent",
+                "Omnipresent",
+                "Widespread",
+                "Frequent"
+            ]
+        }
+    },
+    {
+        "word": "Surfeit",
+        "distractors": {
+            "definition": [
+                "A sudden and severe shortage of a necessary commodity.",
+                "A feeling of deep satisfaction or contentment.",
+                "The act of carefully measuring and distributing resources.",
+                "A formal and elaborate meal for many people.",
+                "A state of complete physical or mental exhaustion."
+            ],
+            "synonyms": [
+                "Forfeit",
+                "Benefit",
+                "Requirement",
+                "Comfort",
+                "Summit"
+            ],
+            "antonyms": [
+                "Abundance",
+                "Surplus",
+                "Minimum",
+                "Simplicity",
+                "Foundation"
+            ]
+        }
+    },
+    {
+        "word": "Explicate",
+        "distractors": {
+            "definition": [
+                "To make something more complex or difficult to understand.",
+                "To express strong condemnation or disapproval of something.",
+                "To hint at or suggest something indirectly.",
+                "To remove an object or idea from its original context.",
+                "To praise or glorify someone or something enthusiastically."
+            ],
+            "synonyms": [
+                "Imply",
+                "Complicate",
+                "Conceal",
+                "Criticize",
+                "Hypothesize"
+            ],
+            "antonyms": [
+                "Articulate",
+                "Summarize",
+                "Synthesize",
+                "Validate",
+                "Conclude"
+            ]
+        }
+    },
+    {
+        "word": "Meliorate",
+        "distractors": {
+            "definition": [
+                "To make something worse or more unpleasant.",
+                "To combine different elements into a new whole.",
+                "To delay or postpone an action.",
+                "To analyze something thoroughly and critically.",
+                "To recall or remember past events."
+            ],
+            "synonyms": [
+                "Mitigate",
+                "Elaborate",
+                "Mediate",
+                "Fabricate",
+                "Elevate"
+            ],
+            "antonyms": [
+                "Diminish",
+                "Neglect",
+                "Obscure",
+                "Cease",
+                "Impede"
+            ]
+        }
+    },
+    {
+        "word": "Paucity",
+        "distractors": {
+            "definition": [
+                "A state of extreme poverty or destitution",
+                "An overwhelming abundance or excess of something",
+                "The quality of being overly sentimental or emotional",
+                "A feeling of peacefulness and tranquility",
+                "The characteristic of being related to a city"
+            ],
+            "synonyms": [
+                "Plethora",
+                "Poverty",
+                "Audacity",
+                "Simplicity",
+                "Profusion"
+            ],
+            "antonyms": [
+                "Scarcity",
+                "Dearth",
+                "Deficiency",
+                "Hardship",
+                "Complexity"
+            ]
+        }
+    },
+    {
+        "word": "Accoutrements",
+        "distractors": {
+            "definition": [
+                "Formal accusations or charges against a person",
+                "The act of becoming familiar with a new situation",
+                "Financial accounts or records of transactions",
+                "Loud and disruptive quarrels or arguments",
+                "A collection of valuable artistic or historical objects"
+            ],
+            "synonyms": [
+                "Fundamentals",
+                "Liabilities",
+                "Garments",
+                "Sentiments",
+                "Accomplishments"
+            ],
+            "antonyms": [
+                "Paraphernalia",
+                "Appendages",
+                "Burdens",
+                "Disadvantages",
+                "Minimalism"
+            ]
+        }
+    },
+    {
+        "word": "Tangential",
+        "distractors": {
+            "definition": [
+                "Directly related and essential to the core subject.",
+                "Forming a right angle at the point of contact.",
+                "Moving in a curved path away from a central point.",
+                "Having a strong and immediate impact on a situation.",
+                "Representing the main or most important part of something."
+            ],
+            "synonyms": [
+                "Crucial",
+                "Pivotal",
+                "Fundamental",
+                "Integral",
+                "Essential"
+            ],
+            "antonyms": [
+                "Peripheral",
+                "Incidental",
+                "Digressive",
+                "Extraneous",
+                "Marginal"
+            ]
+        }
+    },
+    {
+        "word": "Germane",
+        "distractors": {
+            "definition": [
+                "Originating from the country of Germany.",
+                "Extremely precise and accurate in detail.",
+                "Of a noble or distinguished lineage.",
+                "Characterized by meticulous cleanliness and purity.",
+                "Noteworthy or significant due to its impact."
+            ],
+            "synonyms": [
+                "Consequential",
+                "Fundamental",
+                "Meticulous",
+                "Profound",
+                "Auspicious"
+            ],
+            "antonyms": [
+                "Trivial",
+                "Obscure",
+                "Superficial",
+                "Contradictory",
+                "Intricate"
+            ]
+        }
+    },
+    {
+        "word": "Dilatory",
+        "distractors": {
+            "definition": [
+                "Tending to cause division or disagreement.",
+                "Showing a critical or disrespectful attitude.",
+                "Displaying great wealth or extravagance.",
+                "Exhibiting a strong desire to help others.",
+                "Characterized by a lack of sincerity."
+            ],
+            "synonyms": [
+                "Expeditious",
+                "Industrious",
+                "Vigilant",
+                "Punctilious",
+                "Decisive"
+            ],
+            "antonyms": [
+                "Leisurely",
+                "Sluggish",
+                "Hesitant",
+                "Procrastinating",
+                "Languid"
+            ]
+        }
+    },
+    {
+        "word": "Accede",
+        "distractors": {
+            "definition": [
+                "To refuse to comply with a demand.",
+                "To go before or precede something.",
+                "To make a formal proposal or offer.",
+                "To withdraw from an agreement or alliance.",
+                "To challenge or dispute a claim."
+            ],
+            "synonyms": [
+                "Decline",
+                "Reject",
+                "Protest",
+                "Forbid",
+                "Contend"
+            ],
+            "antonyms": [
+                "Consent",
+                "Concur",
+                "Assent",
+                "Comply",
+                "Endorse"
+            ]
+        }
+    },
+    {
+        "word": "Concatenation",
+        "distractors": {
+            "definition": [
+                "The process of breaking down complex structures into simpler components.",
+                "A system for categorizing items based on shared characteristics.",
+                "The act of creating a single, unified entity from disparate elements.",
+                "The arrangement of items in a random or haphazard manner.",
+                "The practice of combining multiple ideas into a single coherent concept."
+            ],
+            "synonyms": [
+                "Amalgamation",
+                "Consolidation",
+                "Integration",
+                "Compilation",
+                "Fusion"
+            ],
+            "antonyms": [
+                "Dispersal",
+                "Isolation",
+                "Segregation",
+                "Fractionation",
+                "Disintegration"
+            ]
+        }
+    },
+    {
+        "word": "Truculent",
+        "distractors": {
+            "definition": [
+                "Prone to excessive flattery or servility.",
+                "Having a profound sense of remorse or regret.",
+                "Characterized by deep thought and reflection.",
+                "Showing a lack of practical experience or worldly wisdom.",
+                "Eager to learn or acquire knowledge; inquisitive."
+            ],
+            "synonyms": [
+                "Vindictive",
+                "Querulous",
+                "Capricious",
+                "Sardonic",
+                "Dogmatic"
+            ],
+            "antonyms": [
+                "Apathetic",
+                "Indolent",
+                "Dispassionate",
+                "Diffident",
+                "Complacent"
+            ]
+        }
+    },
+    {
+        "word": "Imbibe",
+        "distractors": {
+            "definition": [
+                "To refuse to drink any liquids.",
+                "To expel or discharge a substance.",
+                "To cause something to become firm or rigid.",
+                "To give an opinion or advice on a subject.",
+                "To introduce a new law or regulation."
+            ],
+            "synonyms": [
+                "Expel",
+                "Reject",
+                "Dispense",
+                "Exude",
+                "Foresake"
+            ],
+            "antonyms": [
+                "Consume",
+                "Quaff",
+                "Sip",
+                "Guzzle",
+                "Assimilate"
+            ]
+        }
+    },
+    {
+        "word": "Disparage",
+        "distractors": {
+            "definition": [
+                "To distribute unevenly or unfairly.",
+                "To act with great courage or bravery.",
+                "To praise excessively or flatter.",
+                "To separate into distinct or different parts.",
+                "To carefully examine something in detail."
+            ],
+            "synonyms": [
+                "Appreciate",
+                "Commend",
+                "Validate",
+                "Elevate",
+                "Endorse"
+            ],
+            "antonyms": [
+                "Belittle",
+                "Denigrate",
+                "Criticize",
+                "Condemn",
+                "Undermine"
+            ]
+        }
+    },
+    {
+        "word": "Adumbrate",
+        "distractors": {
+            "definition": [
+                "To clarify or make more precise.",
+                "To confirm or verify a statement.",
+                "To illuminate brightly or highlight.",
+                "To provide a detailed and complete description.",
+                "To emphasize or stress a point forcefully."
+            ],
+            "synonyms": [
+                "Elucidate",
+                "Substantiate",
+                "Manifest",
+                "Corroborate",
+                "Illuminate"
+            ],
+            "antonyms": [
+                "Obscure",
+                "Conceal",
+                "Amplify",
+                "Contradict",
+                "Confound"
+            ]
+        }
+    },
+    {
+        "word": "Eclectic",
+        "distractors": {
+            "definition": [
+                "Relating to a specialized field of knowledge.",
+                "Characterized by a strong adherence to traditional methods.",
+                "Having a singular, unwavering focus on one subject.",
+                "Pertaining to something selected with great care for its quality.",
+                "Describing a person who is indecisive or hesitant."
+            ],
+            "synonyms": [
+                "Specific",
+                "Monochromatic",
+                "Rigid",
+                "Exact",
+                "Elaborate"
+            ],
+            "antonyms": [
+                "Inclusive",
+                "Unconventional",
+                "Sophisticated",
+                "Artistic",
+                "Elaborate"
+            ]
+        }
+    },
+    {
+        "word": "Veracity",
+        "distractors": {
+            "definition": [
+                "The state of being easily persuaded or convinced.",
+                "A strong, often unwavering, belief in something.",
+                "The quality of being morally upright and principled.",
+                "The ability to express oneself clearly and articulately.",
+                "A formal declaration or oath confirming a statement."
+            ],
+            "synonyms": [
+                "Credulity",
+                "Ingenuity",
+                "Perspicacity",
+                "Audacity",
+                "Equanimity"
+            ],
+            "antonyms": [
+                "Transparency",
+                "Reliability",
+                "Fidelity",
+                "Ambiguity",
+                "Hypocrisy"
+            ]
+        }
+    },
+    {
+        "word": "Incipient",
+        "distractors": {
+            "definition": [
+                "Fully formed or complete.",
+                "Hidden or barely perceptible.",
+                "Rapidly accelerating in growth.",
+                "Already past its prime.",
+                "Difficult to understand or grasp."
+            ],
+            "synonyms": [
+                "Advanced",
+                "Concluded",
+                "Obscure",
+                "Dominant",
+                "Flourishing"
+            ],
+            "antonyms": [
+                "Nascent",
+                "Emerging",
+                "Potential",
+                "Latent",
+                "Underlying"
+            ]
+        }
+    },
+    {
+        "word": "Egress",
+        "distractors": {
+            "definition": [
+                "The process of entering a confined space.",
+                "A sudden, forceful entry or invasion.",
+                "The act of gathering information or data.",
+                "A state of being completely enclosed or shut in.",
+                "The act of moving steadily forward or progressing."
+            ],
+            "synonyms": [
+                "Entrance",
+                "Ingress",
+                "Passage",
+                "Access",
+                "Arrival"
+            ],
+            "antonyms": [
+                "Exit",
+                "Departure",
+                "Outgo",
+                "Retreat",
+                "Conclusion"
+            ]
+        }
+    },
+    {
+        "word": "Anomaly",
+        "distractors": {
+            "definition": [
+                "A state of complete disorder or confusion.",
+                "A hidden meaning or underlying message.",
+                "A sudden and unexpected turn of events.",
+                "A standard by which something is judged or measured.",
+                "A severe or critical judgment."
+            ],
+            "synonyms": [
+                "Novelty",
+                "Uniqueness",
+                "Originality",
+                "Distinction",
+                "Variety"
+            ],
+            "antonyms": [
+                "Simplicity",
+                "Harmony",
+                "Clarity",
+                "Abundance",
+                "Certainty"
+            ]
+        }
+    },
+    {
+        "word": "Felicitous",
+        "distractors": {
+            "definition": [
+                "Marked by a lack of clarity or distinctness.",
+                "Tending to be overly talkative and verbose.",
+                "Characterized by unexpected good fortune or luck.",
+                "Feeling or showing extreme tiredness or exhaustion.",
+                "Having a tendency to cause arguments or controversy."
+            ],
+            "synonyms": [
+                "Fortuitous",
+                "Jubilant",
+                "Magnanimous",
+                "Gregarious",
+                "Benevolent"
+            ],
+            "antonyms": [
+                "Mournful",
+                "Disgruntled",
+                "Malicious",
+                "Ambiguous",
+                "Inconsequential"
+            ]
+        }
+    },
+    {
+        "word": "Abrogate",
+        "distractors": {
+            "definition": [
+                "To introduce a new law or custom.",
+                "To strengthen or confirm a legal agreement.",
+                "To make something publicly known or official.",
+                "To negotiate a detailed contract.",
+                "To interpret a legal document."
+            ],
+            "synonyms": [
+                "Promulgate",
+                "Ratify",
+                "Legislate",
+                "Enforce",
+                "Amend"
+            ],
+            "antonyms": [
+                "Invalidate",
+                "Revoke",
+                "Nullify",
+                "Dismantle",
+                "Dispute"
+            ]
+        }
+    },
+    {
+        "word": "Intransigent",
+        "distractors": {
+            "definition": [
+                "Easily swayed by others' opinions or arguments.",
+                "Characterized by a lack of clarity or precision in thought.",
+                "Quick to forgive and forget past grievances.",
+                "Prone to excessive doubt or hesitation.",
+                "Always seeking to avoid conflict or disagreement."
+            ],
+            "synonyms": [
+                "Amenable",
+                "Pliant",
+                "Conformist",
+                "Conciliatory",
+                "Acquiescent"
+            ],
+            "antonyms": [
+                "Uncompromising",
+                "Unwavering",
+                "Unyielding",
+                "Resolute",
+                "Dogged"
+            ]
+        }
+    },
+    {
+        "word": "Exhortation",
+        "distractors": {
+            "definition": [
+                "A formal declaration of an intention to withdraw from an agreement.",
+                "A detailed explanation or interpretation of a complex text or idea.",
+                "A state of intense emotional release or catharsis.",
+                "The act of seeking forgiveness or making amends for a wrong.",
+                "A sudden, strong feeling of joy or elation."
+            ],
+            "synonyms": [
+                "Condemnation",
+                "Intercession",
+                "Proclamation",
+                "Denunciation",
+                "Reprimand"
+            ],
+            "antonyms": [
+                "Approbation",
+                "Acquiescence",
+                "Apathy",
+                "Consent",
+                "Rebuke"
+            ]
+        }
+    },
+    {
+        "word": "Ascribe",
+        "distractors": {
+            "definition": [
+                "To write or engrave words onto a surface.",
+                "To sign up for a publication or service.",
+                "To give an order or recommendation.",
+                "To provide a detailed account or portrayal.",
+                "To carefully examine or investigate."
+            ],
+            "synonyms": [
+                "Describe",
+                "Prescribe",
+                "Inscribe",
+                "Subscribe",
+                "Proscribe"
+            ],
+            "antonyms": [
+                "Disregard",
+                "Withhold",
+                "Detach",
+                "Conceal",
+                "Reject"
+            ]
+        }
+    },
+    {
+        "word": "Inure",
+        "distractors": {
+            "definition": [
+                "To make something permanent or lasting.",
+                "To make strong or resilient against external forces.",
+                "To grant a specific right or privilege legally.",
+                "To ignite or initiate a new process or idea.",
+                "To hold back or prevent from happening."
+            ],
+            "synonyms": [
+                "Endure",
+                "Fortify",
+                "Obligate",
+                "Instigate",
+                "Sanction"
+            ],
+            "antonyms": [
+                "Strengthen",
+                "Encourage",
+                "Protect",
+                "Comfort",
+                "Revitalize"
+            ]
+        }
+    },
+    {
+        "word": "Morass",
+        "distractors": {
+            "definition": [
+                "A state of deep sadness or gloom",
+                "A large, imposing mountain range",
+                "A feeling of moral superiority over others",
+                "A type of intricate, decorative fossil",
+                "A formal and solemn promise or pledge"
+            ],
+            "synonyms": [
+                "Clarity",
+                "Structure",
+                "Abyss",
+                "Plateau",
+                "Fortress"
+            ],
+            "antonyms": [
+                "Quagmire",
+                "Confusion",
+                "Swamp",
+                "Complexity",
+                "Tangle"
+            ]
+        }
+    }
+]

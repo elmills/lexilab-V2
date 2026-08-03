@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "github-server": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github@latest"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "supabase": {
+      "command": "npx",
+      "args": ["@supabase/mcp-server"],
+      "env": {
+        "SUPABASE_FEATURE_GROUPS": "auth,database",
+        "SUPABASE_DISABLE_SCHEMA_INTROSPECTION": "true"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-04-23T15:43:21.959Z",
+  "supabase_url": "https://rdcrgavxobkpjgnjucis.supabase.co",
+  "tables": {
+    "literary_names": 328,
+    "badges": 0,
+    "content_items": 535,
+    "distractors": 6203,
+    "users": 28,
+    "user_progress": 3026,
+    "user_badges": 0,
+    "study_sessions": 0,
+    "feedback": 0
+  },
+  "total_rows": 10120,
+  "version": "1.0.0"
+}

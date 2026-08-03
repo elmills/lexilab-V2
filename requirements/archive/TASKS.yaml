@@ -1,0 +1,1205 @@
+# LexiLab Implementation Tasks - COMPLETE 116 TASK LIST
+# Machine-readable task breakdown for autonomous execution
+# Maps directly to requirements document Section 8.1
+
+project:
+  name: "LexiLab"
+  version: "1.0.0-MVP"
+  total_tasks: 116
+  estimated_duration: "2-3 weeks"
+  priority: "URGENT - School year already started"
+
+phases:
+  - phase_id: 1
+    name: "Foundation & Setup"
+    description: "Project setup, database schema, authentication, data import"
+    checkpoint: "checkpoint_phase1.md"
+    estimated_duration: "3-4 days"
+    priority: "critical"
+    task_count: 31
+    tasks:
+      # ========== PROJECT SETUP (Tasks 1-5) ==========
+      - id: "task_001"
+        name: "Create Supabase account and project"
+        dependencies: []
+        estimated_time: "10min"
+        priority: "critical"
+        success_criteria:
+          - "Can log into Supabase dashboard"
+          - "Project visible at app.supabase.com"
+        test: "Can log into Supabase dashboard and see project"
+
+      - id: "task_002"
+        name: "Create GitHub repository"
+        dependencies: []
+        estimated_time: "5min"
+        priority: "critical"
+        success_criteria:
+          - "Repository exists on GitHub"
+          - "Repository is accessible"
+        test: "Repository exists and is accessible"
+
+      - id: "task_003"
+        name: "Deploy Next.js Supabase Starter template from Vercel"
+        dependencies: ["task_001", "task_002"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Template deployed successfully"
+          - "Accessible at temporary Vercel URL"
+        test: "Template deployed and accessible at temporary Vercel URL"
+
+      - id: "task_004"
+        name: "Configure environment variables (SUPABASE_URL, SUPABASE_ANON_KEY)"
+        dependencies: ["task_001", "task_003"]
+        estimated_time: "10min"
+        priority: "critical"
+        success_criteria:
+          - "Environment variables configured in Vercel"
+          - "App connects to Supabase without errors"
+        test: "App connects to Supabase without errors"
+
+      - id: "task_005"
+        name: "Install all project dependencies (npm install)"
+        dependencies: ["task_003"]
+        estimated_time: "5min"
+        priority: "critical"
+        success_criteria:
+          - "No dependency errors"
+          - "App runs locally with npm run dev"
+        test: "No dependency errors, app runs locally with npm run dev"
+
+      # ========== DATABASE SCHEMA (Tasks 6-15) ==========
+      - id: "task_006"
+        name: "Create users table in Supabase"
+        dependencies: ["task_001"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Table exists with all required columns"
+          - "Columns: id, google_user_id, nickname, avatar, last_studied_week, total_points, level, current_streak, longest_streak, daily_goal, leaderboard_opt_in, dark_mode, audio_enabled, created_at, last_login_at"
+        test: "Table exists with columns: id, google_user_id, nickname, avatar, last_studied_week, total_points, level, current_streak, longest_streak, daily_goal, leaderboard_opt_in, dark_mode, audio_enabled, created_at, last_login_at"
+
+      - id: "task_007"
+        name: "Create content_items table in Supabase"
+        dependencies: ["task_001"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Table exists with all required columns"
+          - "Columns: id, week, category, word, definition, synonyms, antonyms, derivatives, example, created_at"
+        test: "Table exists with columns: id, week, category, word, definition, synonyms, antonyms, derivatives, example, created_at"
+
+      - id: "task_008"
+        name: "Create user_progress table in Supabase"
+        dependencies: ["task_001"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Table exists with all required columns"
+          - "Columns: id, user_id, content_item_id, attempts, correct, incorrect, mastery_level, last_reviewed_at, next_review_due, created_at, updated_at"
+        test: "Table exists with columns: id, user_id, content_item_id, attempts, correct, incorrect, mastery_level, last_reviewed_at, next_review_due, created_at, updated_at"
+
+      - id: "task_009"
+        name: "Create literary_names table in Supabase"
+        dependencies: ["task_001"]
+        estimated_time: "10min"
+        priority: "critical"
+        success_criteria:
+          - "Table exists with columns: id, name, source, description, category"
+        test: "Table exists with columns: id, name, source, description, category"
+
+      - id: "task_010"
+        name: "Create badges table in Supabase"
+        dependencies: ["task_001"]
+        estimated_time: "10min"
+        priority: "medium"
+        success_criteria:
+          - "Table exists with columns: id, name, description, icon, category, points_reward"
+        test: "Table exists with columns: id, name, description, icon, category, points_reward"
+
+      - id: "task_011"
+        name: "Create user_badges table in Supabase"
+        dependencies: ["task_010"]
+        estimated_time: "10min"
+        priority: "medium"
+        success_criteria:
+          - "Table exists with columns: id, user_id, badge_id, earned_at"
+        test: "Table exists with columns: id, user_id, badge_id, earned_at"
+
+      - id: "task_012"
+        name: "Add indexes to database tables"
+        dependencies: ["task_006", "task_007", "task_008"]
+        estimated_time: "20min"
+        priority: "critical"
+        success_criteria:
+          - "Indexes exist on users.google_user_id"
+          - "Indexes exist on users.nickname"
+          - "Indexes exist on users.total_points"
+          - "Indexes exist on content_items.week"
+          - "Indexes exist on content_items.category"
+          - "Indexes exist on user_progress.user_id"
+          - "Indexes exist on user_progress.next_review_due"
+        test: "Indexes exist on users.google_user_id, users.nickname, users.total_points, content_items.week, content_items.category, user_progress.user_id, user_progress.next_review_due"
+
+      - id: "task_013"
+        name: "Configure Row-Level Security policies for users table"
+        dependencies: ["task_006"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Users can only read/update their own profile"
+        test: "Users can only read/update their own profile"
+
+      - id: "task_014"
+        name: "Configure Row-Level Security policies for user_progress table"
+        dependencies: ["task_008"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Users can only access their own progress data"
+        test: "Users can only access their own progress data"
+
+      - id: "task_015"
+        name: "Configure Row-Level Security policies for content_items table"
+        dependencies: ["task_007"]
+        estimated_time: "10min"
+        priority: "critical"
+        success_criteria:
+          - "All users can read content"
+          - "No one can modify content"
+        test: "All users can read content, no one can modify"
+
+      # ========== AUTHENTICATION (Tasks 16-23) ==========
+      - id: "task_016"
+        name: "Configure Google OAuth provider in Supabase Auth settings"
+        dependencies: ["task_001"]
+        estimated_time: "10min"
+        priority: "critical"
+        success_criteria:
+          - "Google OAuth option appears in Supabase Auth settings"
+        test: "Google OAuth option appears in Supabase Auth settings"
+
+      - id: "task_017"
+        name: "Create Google Cloud Console project for OAuth credentials"
+        dependencies: []
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "OAuth client ID and secret generated"
+        test: "OAuth client ID and secret generated"
+        notes: "HUMAN REQUIRED - Must be done manually by user"
+
+      - id: "task_018"
+        name: "Add OAuth credentials to Supabase"
+        dependencies: ["task_016", "task_017"]
+        estimated_time: "5min"
+        priority: "critical"
+        success_criteria:
+          - "Credentials saved in Supabase Auth settings"
+        test: "Credentials saved in Supabase Auth settings"
+
+      - id: "task_019"
+        name: "Build login page with Sign in with Google button"
+        dependencies: ["task_018"]
+        estimated_time: "30min"
+        priority: "critical"
+        success_criteria:
+          - "Button renders and redirects to Google OAuth consent screen"
+        test: "Button renders and redirects to Google OAuth consent screen"
+
+      - id: "task_020"
+        name: "Implement OAuth callback handling"
+        dependencies: ["task_019"]
+        estimated_time: "30min"
+        priority: "critical"
+        success_criteria:
+          - "After Google login, user redirected back to app with session"
+        test: "After Google login, user redirected back to app with session"
+
+      - id: "task_021"
+        name: "Create session management logic"
+        dependencies: ["task_020"]
+        estimated_time: "20min"
+        priority: "critical"
+        success_criteria:
+          - "User session persists across page refreshes"
+        test: "User session persists across page refreshes"
+
+      - id: "task_022"
+        name: "Build logout functionality"
+        dependencies: ["task_021"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "Clicking logout clears session and redirects to login"
+        test: "Clicking logout clears session and redirects to login"
+
+      - id: "task_023"
+        name: "Add authentication redirect logic (protected routes)"
+        dependencies: ["task_021"]
+        estimated_time: "20min"
+        priority: "critical"
+        success_criteria:
+          - "Unauthenticated users redirected to login page"
+        test: "Unauthenticated users redirected to login page"
+
+      # ========== DATA IMPORT (Tasks 24-31) ==========
+      - id: "task_024"
+        name: "Write CSV parsing script using Papaparse"
+        dependencies: ["task_005"]
+        estimated_time: "30min"
+        priority: "critical"
+        success_criteria:
+          - "Script reads all three CSV files without errors"
+        test: "Script reads all three CSV files without errors"
+
+      - id: "task_025"
+        name: "Transform vocabulary CSV data to content_items format"
+        dependencies: ["task_024"]
+        estimated_time: "20min"
+        priority: "critical"
+        success_criteria:
+          - "Script outputs 180 vocabulary items with correct schema"
+        test: "Script outputs 180 vocabulary items with correct schema"
+
+      - id: "task_026"
+        name: "Transform roots CSV data to content_items format"
+        dependencies: ["task_024"]
+        estimated_time: "20min"
+        priority: "critical"
+        success_criteria:
+          - "Script outputs 181 root items with correct schema"
+        test: "Script outputs 181 root items with correct schema"
+
+      - id: "task_027"
+        name: "Transform literary terms CSV data to content_items format"
+        dependencies: ["task_024"]
+        estimated_time: "20min"
+        priority: "critical"
+        success_criteria:
+          - "Script outputs 176 literary term items with correct schema"
+        test: "Script outputs 176 literary term items with correct schema"
+
+      - id: "task_028"
+        name: "Insert all content items into Supabase content_items table"
+        dependencies: ["task_025", "task_026", "task_027", "task_007"]
+        estimated_time: "15min"
+        priority: "critical"
+        success_criteria:
+          - "537 total rows exist in content_items table"
+        test: "537 total rows exist in content_items table"
+
+      - id: "task_029"
+        name: "Create literary names seed data (100+ names)"
+        dependencies: ["task_009"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Data structure with 100+ first names and 100+ last names created"
+        test: "Data structure with 100+ first names and 100+ last names created"
+
+      - id: "task_030"
+        name: "Insert literary names into literary_names table"
+        dependencies: ["task_029"]
+        estimated_time: "10min"
+        priority: "high"
+        success_criteria:
+          - "100+ rows exist in literary_names table"
+        test: "100+ rows exist in literary_names table"
+
+      - id: "task_031"
+        name: "Verify data integrity in Supabase dashboard"
+        dependencies: ["task_028", "task_030"]
+        estimated_time: "15min"
+        priority: "high"
+        success_criteria:
+          - "Spot-check 10 random content items for correct data"
+        test: "Spot-check 10 random content items for correct data"
+
+  - phase_id: 2
+    name: "Week Selection & User Profile"
+    description: "Week selector with memory, nickname system, avatar selection"
+    checkpoint: "checkpoint_phase2.md"
+    estimated_duration: "2-3 days"
+    priority: "high"
+    task_count: 19
+    tasks:
+      # ========== WEEK SELECTION SYSTEM (Tasks 32-38) ==========
+      - id: "task_032"
+        name: "Create week selector dropdown component"
+        dependencies: ["task_007", "task_028"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Dropdown displays weeks 1-36"
+        test: "Dropdown displays weeks 1-36"
+
+      - id: "task_033"
+        name: "Add click handler to select week"
+        dependencies: ["task_032"]
+        estimated_time: "20min"
+        priority: "high"
+        success_criteria:
+          - "Clicking week updates selected week state"
+        test: "Clicking week updates selected week state"
+
+      - id: "task_034"
+        name: "Fetch user's last studied week from database on load"
+        dependencies: ["task_033", "task_006"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "App defaults to user's last studied week value"
+        test: "App defaults to user's last studied week value"
+
+      - id: "task_035"
+        name: "Update last studied week in database when user changes selection"
+        dependencies: ["task_034"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Database last_studied_week updates when user selects new week"
+        test: "Database last_studied_week updates when user selects new week"
+
+      - id: "task_036"
+        name: "Add visual completion indicators for weeks"
+        dependencies: ["task_035", "task_008"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "Weeks with progress show different styling than incomplete weeks"
+        test: "Weeks with progress show different styling than incomplete weeks"
+
+      - id: "task_037"
+        name: "Build category filter (Vocabulary, Roots, Literary Terms)"
+        dependencies: ["task_032"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Clicking category filters content to selected category"
+        test: "Clicking category filters content to selected category"
+
+      - id: "task_038"
+        name: "Create nine-weeks period filter (Quarters 1-4)"
+        dependencies: ["task_032"]
+        estimated_time: "30min"
+        priority: "low"
+        success_criteria:
+          - "Selecting quarter filters to weeks 1-9, 10-18, 19-27, or 28-36"
+        test: "Selecting quarter filters to weeks 1-9, 10-18, 19-27, or 28-36"
+        notes: "POST-MVP - Can be deferred"
+
+      # ========== USER PROFILE & NICKNAME SYSTEM (Tasks 39-50) ==========
+      - id: "task_039"
+        name: "Create nickname input field with 30 character limit"
+        dependencies: ["task_006"]
+        estimated_time: "20min"
+        priority: "high"
+        success_criteria:
+          - "Input prevents typing beyond 30 characters"
+        test: "Input prevents typing beyond 30 characters"
+
+      - id: "task_040"
+        name: "Implement profanity filter on nickname input"
+        dependencies: ["task_039"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Entering profanity shows error message"
+        test: "Entering profanity shows error message"
+
+      - id: "task_041"
+        name: "Check nickname uniqueness against database"
+        dependencies: ["task_039"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Entering existing nickname shows 'already taken' error"
+        test: "Entering existing nickname shows already taken error"
+
+      - id: "task_042"
+        name: "Build auto-generated nickname function"
+        dependencies: ["task_030"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Function returns format FirstName LastName from literary names"
+        test: "Function returns format FirstName LastName from literary names"
+
+      - id: "task_043"
+        name: "Handle nickname collisions (add numeric suffix if duplicate)"
+        dependencies: ["task_042"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "If generated nickname exists, suffix added (e.g., Atticus Finch 47)"
+        test: "If generated nickname exists, suffix added (e.g., Atticus Finch 47)"
+
+      - id: "task_044"
+        name: "Create nickname selection UI (custom or auto-generate)"
+        dependencies: ["task_039", "task_042"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "UI shows both input field and Surprise me! button"
+        test: "UI shows both input field and Surprise me! button"
+
+      - id: "task_045"
+        name: "Save nickname to users table"
+        dependencies: ["task_044"]
+        estimated_time: "20min"
+        priority: "high"
+        success_criteria:
+          - "Nickname persists after save and displays on refresh"
+        test: "Nickname persists after save and displays on refresh"
+
+      - id: "task_046"
+        name: "Build avatar selector grid with 20-30 predefined avatars"
+        dependencies: ["task_006"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "Grid displays all avatar options"
+        test: "Grid displays all avatar options"
+
+      - id: "task_047"
+        name: "Implement avatar selection and save to database"
+        dependencies: ["task_046"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Selected avatar saves to users.avatar and displays on profile"
+        test: "Selected avatar saves to users.avatar and displays on profile"
+
+      - id: "task_048"
+        name: "Create user profile page displaying nickname, avatar, stats"
+        dependencies: ["task_045", "task_047"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "Profile page shows nickname, avatar, total points, level, streak"
+        test: "Profile page shows nickname, avatar, total points, level, streak"
+
+      - id: "task_049"
+        name: "Add nickname change functionality (limit once per month)"
+        dependencies: ["task_045"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "Attempting to change nickname twice in same month shows error"
+        test: "Attempting to change nickname twice in same month shows error"
+
+      - id: "task_050"
+        name: "Add leaderboard opt-in/opt-out toggle"
+        dependencies: ["task_048"]
+        estimated_time: "20min"
+        priority: "medium"
+        success_criteria:
+          - "Toggle updates users.leaderboard_opt_in value"
+        test: "Toggle updates users.leaderboard_opt_in value"
+
+  - phase_id: 3
+    name: "Study Modes"
+    description: "Flashcard mode, quiz modes, spiral review, progress tracking"
+    checkpoint: "checkpoint_phase3.md"
+    estimated_duration: "3-4 days"
+    priority: "high"
+    task_count: 27
+    tasks:
+      # ========== FLASHCARD MODE (Tasks 51-59) ==========
+      - id: "task_051"
+        name: "Create flashcard component with front/back structure"
+        dependencies: ["task_028"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "Component renders with word on front, definition on back"
+        test: "Component renders with word on front, definition on back"
+
+      - id: "task_052"
+        name: "Implement CSS flip animation"
+        dependencies: ["task_051"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Clicking card flips smoothly from front to back"
+        test: "Clicking card flips smoothly from front to back"
+
+      - id: "task_053"
+        name: "Add tap-to-flip functionality"
+        dependencies: ["task_052"]
+        estimated_time: "20min"
+        priority: "high"
+        success_criteria:
+          - "Tapping anywhere on card triggers flip"
+        test: "Tapping anywhere on card triggers flip"
+
+      - id: "task_054"
+        name: "Implement swipe left gesture (mark for review)"
+        dependencies: ["task_053"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Swiping left on card advances to next card and marks for review"
+        test: "Swiping left on card advances to next card and marks for review"
+
+      - id: "task_055"
+        name: "Implement swipe right gesture (mark as known)"
+        dependencies: ["task_053"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Swiping right on card advances to next card and marks as known"
+        test: "Swiping right on card advances to next card and marks as known"
+
+      - id: "task_056"
+        name: "Load content from Supabase based on selected week"
+        dependencies: ["task_035", "task_051"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Selecting Week 5 loads only Week 5 content"
+        test: "Selecting Week 5 loads only Week 5 content"
+
+      - id: "task_057"
+        name: "Filter content by selected category"
+        dependencies: ["task_037", "task_056"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Selecting Vocabulary shows only vocabulary items"
+        test: "Selecting Vocabulary shows only vocabulary items"
+
+      - id: "task_058"
+        name: "Display progress indicator (e.g., 15/50 cards)"
+        dependencies: ["task_056"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Indicator updates correctly as user progresses through cards"
+        test: "Indicator updates correctly as user progresses through cards"
+
+      - id: "task_059"
+        name: "Add Know It / Need Review buttons as alternative to swipe"
+        dependencies: ["task_054", "task_055"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Clicking buttons has same effect as swipe gestures"
+        test: "Clicking buttons has same effect as swipe gestures"
+
+      # ========== QUIZ MODE (Tasks 60-67) ==========
+      - id: "task_060"
+        name: "Create multiple choice quiz UI with 4 answer options"
+        dependencies: ["task_028"]
+        estimated_time: "1.5hr"
+        priority: "high"
+        success_criteria:
+          - "Quiz displays 1 correct answer and 3 incorrect options"
+        test: "Quiz displays 1 correct answer and 3 incorrect options"
+
+      - id: "task_061"
+        name: "Randomize answer order for multiple choice"
+        dependencies: ["task_060"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Correct answer appears in different positions across questions"
+        test: "Correct answer appears in different positions across questions"
+
+      - id: "task_062"
+        name: "Build true/false quiz UI"
+        dependencies: ["task_028"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Quiz displays true/false buttons"
+        test: "Quiz displays true/false buttons"
+
+      - id: "task_063"
+        name: "Implement answer validation for multiple choice"
+        dependencies: ["task_060"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Selecting correct answer shows success message"
+        test: "Selecting correct answer shows success message"
+
+      - id: "task_064"
+        name: "Implement answer validation for true/false"
+        dependencies: ["task_062"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Selecting correct answer shows success message"
+        test: "Selecting correct answer shows success message"
+
+      - id: "task_065"
+        name: "Display immediate feedback after answer selection"
+        dependencies: ["task_063", "task_064"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Correct answer highlighted, explanation shown"
+        test: "Correct answer highlighted, explanation shown"
+
+      - id: "task_066"
+        name: "Track quiz attempts in user_progress table"
+        dependencies: ["task_065", "task_008"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "Database records increase in attempts, correct, incorrect columns"
+        test: "Database records increase in attempts, correct, incorrect columns"
+
+      - id: "task_067"
+        name: "Calculate and display quiz results (score, accuracy)"
+        dependencies: ["task_066"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "End of quiz shows You scored 8/10 (80%)"
+        test: "End of quiz shows You scored 8/10 (80%)"
+
+      # ========== SPIRAL REVIEW (Tasks 68-71) ==========
+      - id: "task_068"
+        name: "Write function to select ~10% of questions from weeks prior to current week"
+        dependencies: ["task_060", "task_062"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "If user studying Week 10, ~1 question comes from Weeks 1-9"
+        test: "If user studying Week 10, ~1 question comes from Weeks 1-9"
+
+      - id: "task_069"
+        name: "Add visual indicator (badge/icon) for spiral review questions"
+        dependencies: ["task_068"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Spiral review questions display distinct icon or label"
+        test: "Spiral review questions display distinct icon or label"
+
+      - id: "task_070"
+        name: "Ensure no duplicate questions in same session"
+        dependencies: ["task_068"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Running quiz 3 times doesn't show same spiral question twice"
+        test: "Running quiz 3 times doesn't show same spiral question twice"
+
+      - id: "task_071"
+        name: "Weight spiral review toward recently studied weeks"
+        dependencies: ["task_068"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "More spiral questions from Week 9 than Week 1 when studying Week 10"
+        test: "More spiral questions from Week 9 than Week 1 when studying Week 10"
+
+      # ========== PROGRESS TRACKING (Tasks 72-77) ==========
+      - id: "task_072"
+        name: "Calculate mastery level based on accuracy"
+        dependencies: ["task_066"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Word with 90% accuracy shows Proficient mastery level"
+        test: "Word with 90% accuracy shows Proficient mastery level"
+
+      - id: "task_073"
+        name: "Update user_progress table after each question"
+        dependencies: ["task_066"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Database row updates immediately after answer submitted"
+        test: "Database row updates immediately after answer submitted"
+
+      - id: "task_074"
+        name: "Display mastery status indicator per word (color-coded badges)"
+        dependencies: ["task_072"]
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "Words show different colors for New, Learning, Developing, Proficient, Mastered"
+        test: "Words show different colors for New, Learning, Developing, Proficient, Mastered"
+
+      - id: "task_075"
+        name: "Build progress dashboard showing total words studied"
+        dependencies: ["task_073"]
+        estimated_time: "1.5hr"
+        priority: "high"
+        success_criteria:
+          - "Dashboard displays correct count of words studied across all categories"
+        test: "Dashboard displays correct count of words studied across all categories"
+
+      - id: "task_076"
+        name: "Add mastery breakdown visualization (pie chart or bar graph)"
+        dependencies: ["task_075"]
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "Chart accurately reflects distribution of mastery levels"
+        test: "Chart accurately reflects distribution of mastery levels"
+
+      - id: "task_077"
+        name: "Show weekly completion status (grid or list view)"
+        dependencies: ["task_036"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "Grid shows checkmarks for completed weeks"
+        test: "Grid shows checkmarks for completed weeks"
+
+  - phase_id: 4
+    name: "Gamification"
+    description: "Points, levels, streaks, leaderboards"
+    checkpoint: "checkpoint_phase4.md"
+    estimated_duration: "2 days"
+    priority: "medium"
+    task_count: 8
+    tasks:
+      # ========== GAMIFICATION (Tasks 78-85) ==========
+      - id: "task_078"
+        name: "Implement point calculation (10 pts correct, 5 pts second try, etc.)"
+        dependencies: ["task_066"]
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "Points awarded correctly based on attempt number"
+        test: "Points awarded correctly based on attempt number"
+
+      - id: "task_079"
+        name: "Update users.total_points after each question"
+        dependencies: ["task_078"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "Total points increase immediately in database"
+        test: "Total points increase immediately in database"
+
+      - id: "task_080"
+        name: "Calculate level based on total points (1-6)"
+        dependencies: ["task_079"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "User with 1,250 points shows Level 3"
+        test: "User with 1,250 points shows Level 3"
+
+      - id: "task_081"
+        name: "Display points and level in UI (top-right corner)"
+        dependencies: ["task_080"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "Points and level visible on all pages"
+        test: "Points and level visible on all pages"
+
+      - id: "task_082"
+        name: "Track daily streak in users.current_streak"
+        dependencies: ["task_006"]
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "Logging in consecutive days increments streak counter"
+        test: "Logging in consecutive days increments streak counter"
+
+      - id: "task_083"
+        name: "Display streak counter on dashboard"
+        dependencies: ["task_082"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "Streak counter shows correct value"
+        test: "Streak counter shows correct value"
+
+      - id: "task_084"
+        name: "Build weekly leaderboard query (top 10 users by weekly points)"
+        dependencies: ["task_079"]
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "Leaderboard shows correct ranking with nicknames and avatars"
+        test: "Leaderboard shows correct ranking with nicknames and avatars"
+
+      - id: "task_085"
+        name: "Build all-time leaderboard query (top 50 users by total points)"
+        dependencies: ["task_079"]
+        estimated_time: "45min"
+        priority: "low"
+        success_criteria:
+          - "Leaderboard shows correct ranking with nicknames and avatars"
+        test: "Leaderboard shows correct ranking with nicknames and avatars"
+
+  - phase_id: 5
+    name: "Accessibility & Polish"
+    description: "Text-to-speech, dark mode, accessibility, testing"
+    checkpoint: "checkpoint_phase5.md"
+    estimated_duration: "2-3 days"
+    priority: "medium"
+    task_count: 21
+    tasks:
+      # ========== ACCESSIBILITY & MULTI-MODAL LEARNING (Tasks 86-92) ==========
+      - id: "task_086"
+        name: "Implement Web Speech API for text-to-speech"
+        dependencies: ["task_051"]
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "Clicking audio button reads word aloud"
+        test: "Clicking audio button reads word aloud"
+
+      - id: "task_087"
+        name: "Add audio button to flashcard interface"
+        dependencies: ["task_086"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "Button appears on all flashcards"
+        test: "Button appears on all flashcards"
+
+      - id: "task_088"
+        name: "Test TTS on Chrome (Android) and Safari (iOS)"
+        dependencies: ["task_086"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "Audio plays correctly on both browsers"
+        test: "Audio plays correctly on both browsers"
+
+      - id: "task_089"
+        name: "Add fallback message if TTS not supported"
+        dependencies: ["task_086"]
+        estimated_time: "20min"
+        priority: "medium"
+        success_criteria:
+          - "Unsupported browser shows Audio not available message"
+        test: "Unsupported browser shows Audio not available message"
+
+      - id: "task_090"
+        name: "Implement color-coding for categories (blue/green/purple)"
+        dependencies: ["task_037"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "Vocabulary items always appear in blue theme"
+        test: "Vocabulary items always appear in blue theme"
+
+      - id: "task_091"
+        name: "Ensure minimum touch target size (44x44px)"
+        dependencies: []
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "All buttons meet minimum size on mobile devices"
+        test: "All buttons meet minimum size on mobile devices"
+
+      - id: "task_092"
+        name: "Verify WCAG 2.1 AA color contrast compliance"
+        dependencies: []
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "Text meets 4.5:1 contrast ratio minimum"
+        test: "Text meets 4.5:1 contrast ratio minimum"
+
+      # ========== TESTING (Tasks 93-103) ==========
+      - id: "task_093"
+        name: "Test on Chrome desktop browser"
+        dependencies: ["task_067", "task_081"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "All features work without errors"
+        test: "All features work without errors"
+
+      - id: "task_094"
+        name: "Test on Chrome Android browser"
+        dependencies: ["task_067", "task_081"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "All features work on Android mobile device"
+        test: "All features work on Android mobile device"
+
+      - id: "task_095"
+        name: "Test on Safari iOS browser"
+        dependencies: ["task_067", "task_081"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "All features work on iPhone"
+        test: "All features work on iPhone"
+
+      - id: "task_096"
+        name: "Test on Firefox browser"
+        dependencies: ["task_067", "task_081"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "All features work without errors"
+        test: "All features work without errors"
+
+      - id: "task_097"
+        name: "Test OAuth flow end-to-end (new user registration)"
+        dependencies: ["task_020", "task_044"]
+        estimated_time: "20min"
+        priority: "high"
+        success_criteria:
+          - "New user can sign in with Google and create profile"
+        test: "New user can sign in with Google and create profile"
+
+      - id: "task_098"
+        name: "Test OAuth flow for returning user (login)"
+        dependencies: ["task_021"]
+        estimated_time: "15min"
+        priority: "high"
+        success_criteria:
+          - "Returning user can log in and see previous progress"
+        test: "Returning user can log in and see previous progress"
+
+      - id: "task_099"
+        name: "Test session persistence"
+        dependencies: ["task_021"]
+        estimated_time: "15min"
+        priority: "high"
+        success_criteria:
+          - "Closing and reopening browser maintains logged-in session"
+        test: "Closing and reopening browser maintains logged-in session"
+
+      - id: "task_100"
+        name: "Test logout functionality"
+        dependencies: ["task_022"]
+        estimated_time: "10min"
+        priority: "high"
+        success_criteria:
+          - "Logout clears session and redirects to login page"
+        test: "Logout clears session and redirects to login page"
+
+      - id: "task_101"
+        name: "Test offline mode with Service Worker"
+        dependencies: ["task_067"]
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "Disconnecting internet allows continued study (with sync on reconnect)"
+        test: "Disconnecting internet allows continued study (with sync on reconnect)"
+        notes: "POST-MVP - Can be deferred"
+
+      - id: "task_102"
+        name: "Verify page load time (<2 seconds on 4G)"
+        dependencies: []
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Page loads within 2 seconds on mobile network"
+        test: "Page loads within 2 seconds on mobile network"
+
+      - id: "task_103"
+        name: "Fix all critical bugs identified during testing"
+        dependencies: ["task_093", "task_094", "task_095", "task_096"]
+        estimated_time: "Variable"
+        priority: "high"
+        success_criteria:
+          - "All P0/P1 bugs resolved"
+        test: "All P0/P1 bugs resolved"
+
+  - phase_id: 6
+    name: "Deployment & Launch"
+    description: "Production deployment, custom domain, documentation"
+    checkpoint: "checkpoint_phase6.md"
+    estimated_duration: "1-2 days"
+    priority: "high"
+    task_count: 10
+    tasks:
+      # ========== DEPLOYMENT (Tasks 104-116) ==========
+      - id: "task_104"
+        name: "Connect GitHub repository to Vercel"
+        dependencies: ["task_002", "task_003"]
+        estimated_time: "10min"
+        priority: "high"
+        success_criteria:
+          - "Pushing to main branch triggers automatic deployment"
+        test: "Pushing to main branch triggers automatic deployment"
+
+      - id: "task_105"
+        name: "Deploy to production Vercel environment"
+        dependencies: ["task_104"]
+        estimated_time: "15min"
+        priority: "high"
+        success_criteria:
+          - "App accessible at Vercel-provided URL"
+        test: "App accessible at Vercel-provided URL"
+
+      - id: "task_106"
+        name: "Configure custom domain (LexiLab.blueboatsolutions.com)"
+        dependencies: ["task_105"]
+        estimated_time: "20min"
+        priority: "high"
+        success_criteria:
+          - "App accessible at custom domain"
+        test: "App accessible at custom domain"
+        notes: "HUMAN REQUIRED - DNS configuration"
+
+      - id: "task_107"
+        name: "Verify SSL certificate is active"
+        dependencies: ["task_106"]
+        estimated_time: "5min"
+        priority: "high"
+        success_criteria:
+          - "Site loads with HTTPS (padlock icon in browser)"
+        test: "Site loads with HTTPS (padlock icon in browser)"
+
+      - id: "task_108"
+        name: "Configure production environment variables"
+        dependencies: ["task_105"]
+        estimated_time: "10min"
+        priority: "high"
+        success_criteria:
+          - "Production app connects to correct Supabase project"
+        test: "Production app connects to correct Supabase project"
+
+      - id: "task_109"
+        name: "Test production deployment thoroughly"
+        dependencies: ["task_107", "task_108"]
+        estimated_time: "45min"
+        priority: "high"
+        success_criteria:
+          - "Complete user flow works on production URL"
+        test: "Complete user flow works on production URL"
+
+      - id: "task_110"
+        name: "Set up error monitoring (Sentry or similar)"
+        dependencies: ["task_105"]
+        estimated_time: "30min"
+        priority: "medium"
+        success_criteria:
+          - "Intentional error appears in monitoring dashboard"
+        test: "Intentional error appears in monitoring dashboard"
+        notes: "POST-MVP - Can be deferred"
+
+      - id: "task_111"
+        name: "Configure automated database backups in Supabase"
+        dependencies: ["task_001"]
+        estimated_time: "15min"
+        priority: "medium"
+        success_criteria:
+          - "Backup schedule visible in Supabase dashboard"
+        test: "Backup schedule visible in Supabase dashboard"
+
+      - id: "task_112"
+        name: "Create user onboarding tutorial (first-time user guide)"
+        dependencies: ["task_044"]
+        estimated_time: "1.5hr"
+        priority: "high"
+        success_criteria:
+          - "New users see tutorial on first login"
+        test: "New users see tutorial on first login"
+
+      - id: "task_113"
+        name: "Write in-app help documentation"
+        dependencies: []
+        estimated_time: "1hr"
+        priority: "high"
+        success_criteria:
+          - "Help page accessible and displays correct content"
+        test: "Help page accessible and displays correct content"
+
+      - id: "task_114"
+        name: "Create FAQ section"
+        dependencies: []
+        estimated_time: "1hr"
+        priority: "medium"
+        success_criteria:
+          - "FAQ page answers common questions"
+        test: "FAQ page answers common questions"
+
+      - id: "task_115"
+        name: "Set up feedback submission form"
+        dependencies: []
+        estimated_time: "45min"
+        priority: "medium"
+        success_criteria:
+          - "Submitting feedback sends to designated email/database"
+        test: "Submitting feedback sends to designated email/database"
+
+      - id: "task_116"
+        name: "Announce launch to students with login instructions"
+        dependencies: ["task_109", "task_112", "task_113"]
+        estimated_time: "30min"
+        priority: "high"
+        success_criteria:
+          - "Students receive email/announcement with URL and instructions"
+        test: "Students receive email/announcement with URL and instructions"
+        notes: "HUMAN REQUIRED - Announcement/communication"
+
+# Priority mapping
+priority_legend:
+  critical: "Must complete for MVP to function"
+  high: "Essential for MVP user experience"
+  medium: "Important but can be refined post-MVP"
+  low: "Nice-to-have, can be deferred to v1.1"
+
+# Phase checkpoints
+checkpoints:
+  checkpoint_phase1:
+    name: "Foundation Complete"
+    validation:
+      - "All 6 database tables exist"
+      - "RLS policies active"
+      - "OAuth login works"
+      - "537 content items seeded"
+    
+  checkpoint_phase2:
+    name: "Week Selection & Profile Complete"
+    validation:
+      - "Week selector remembers last studied week"
+      - "Nickname system works (custom + auto-generated)"
+      - "Avatar selection works"
+      
+  checkpoint_phase3:
+    name: "Study Modes Complete"
+    validation:
+      - "Flashcards work with flip animation"
+      - "Multiple choice quiz works"
+      - "True/false quiz works"
+      - "Spiral review appears (~10%)"
+      - "Progress saves to database"
+      
+  checkpoint_phase4:
+    name: "Gamification Complete"
+    validation:
+      - "Points calculate correctly"
+      - "Levels display correctly"
+      - "Streaks track correctly"
+      - "Leaderboard works"
+      
+  checkpoint_phase5:
+    name: "Polish Complete"
+    validation:
+      - "Text-to-speech works"
+      - "Accessibility tests pass"
+      - "All browsers tested"
+      - "Critical bugs fixed"
+      
+  checkpoint_phase6:
+    name: "Production Launch"
+    validation:
+      - "Deployed to LexiLab.blueboatsolutions.com"
+      - "SSL active"
+      - "Full user flow works"
+      - "Documentation complete"
+
+# Execution notes
+execution_notes:
+  - "Total 116 tasks across 6 phases"
+  - "Tasks marked POST-MVP can be deferred (tasks 38, 101, 110)"
+  - "Tasks marked HUMAN REQUIRED need manual intervention (tasks 17, 106, 116)"
+  - "Follow dependencies strictly"
+  - "Update PROGRESS.md after each task"
+  - "Run checkpoint after each phase"
+  - "Stop immediately if checkpoint fails 3 times"
